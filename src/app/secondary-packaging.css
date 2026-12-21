@@ -1,0 +1,36 @@
+.secondary-packaging { padding-block: 4.5rem; border-top: 1px solid var(--line); }
+.packaging-heading { display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: end; margin-bottom: 3.5rem; }
+.packaging-heading h2 { margin: 1.5rem 0 0; font-size: 3.75rem; font-weight: 400; line-height: 1.08; letter-spacing: -.055em; }
+.packaging-heading h2 span { color: var(--muted); }
+.packaging-heading > p { max-width: 28rem; margin: 0; color: var(--muted); font-size: 1.125rem; line-height: 1.8; }
+.packaging-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3.5rem 2rem; }
+.packaging-card { min-width: 0; }
+.packaging-image { position: relative; aspect-ratio: 4 / 3; margin: 0 0 1.25rem; background: #f7f7f5; overflow: hidden; }
+.packaging-image img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
+.packaging-image--hanging-strip { padding: 1rem; }
+.packaging-image--display-jar, .packaging-image--gashapon-machine { background: #faf8f2; }
+.packaging-copy { min-width: 0; }
+.packaging-index { margin: 0 0 .6rem; color: var(--muted); font-size: .75rem; letter-spacing: .12em; }
+.packaging-copy h3 { margin: 0; font-size: 1.7rem; font-weight: 400; letter-spacing: -.04em; line-height: 1.2; }
+.packaging-project { display: flex; justify-content: flex-end; border-top: 1px solid var(--line); margin-top: 3.5rem; padding-top: 2rem; }
+.packaging-project .text-link { flex-shrink: 0; }
+@media (max-width: 1100px) {
+  .packaging-heading { gap: 2rem; }
+  .packaging-heading h2 { font-size: 3rem; }
+  .packaging-grid { gap: 3rem 1.5rem; }
+  .packaging-copy h3 { font-size: 1.5rem; }
+}
+@media (max-width: 760px) {
+  .secondary-packaging { padding-block: 2.75rem; }
+  .packaging-heading { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; margin-bottom: 2rem; }
+  .packaging-heading h2 { font-size: 2.75rem; }
+  .packaging-heading > p { font-size: 1rem; }
+  .packaging-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 1rem; }
+  .packaging-image { margin-bottom: .9rem; }
+  .packaging-image--hanging-strip { padding: .5rem; }
+  .packaging-copy h3 { font-size: 1.25rem; }
+  .packaging-project { margin-top: 2.5rem; }
+}
+@media (max-width: 480px) {
+  .packaging-grid { grid-template-columns: minmax(0, 1fr); }
+}

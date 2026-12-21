@@ -1,0 +1,93 @@
+/* An open, editorial treatment within the site's existing paper/ink system. */
+.about-mission { padding-block: 4rem 6rem; border-top: 1px solid var(--line); }
+.about-mission-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 24rem); gap: 6rem; align-items: start; }
+.about-mission-copy { min-width: 0; }
+.about-mission-copy h2 { max-width: 13ch; margin: 0; font-size: 4rem; font-weight: 400; line-height: 1.06; letter-spacing: -.055em; text-wrap: balance; }
+.about-mission-statements { margin-top: 3rem; }
+.about-mission-statement { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1.5rem; padding-block: 1.5rem; border-top: 1px solid var(--line); }
+.about-mission-statement:last-child { padding-bottom: 0; }
+.about-mission-statement h3 { margin: .3rem 0 0; font-size: .8125rem; line-height: 1.6; font-weight: 400; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+.about-mission-statement p { margin: 0; max-width: 39rem; font-size: 1.125rem; line-height: 1.7; color: var(--muted); }
+.about-philosophy strong { color: var(--ink); }
+.about-philosophy p + p { margin-top: 0.375rem; }
+.about-mission-statement:first-child p { font-size: 1.375rem; color: var(--ink); letter-spacing: -.02em; }
+.about-leadership { min-width: 0; margin: .375rem 0 0; }
+.about-leadership img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 35%; }
+.about-leadership figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.about-leadership-name { font-size: 1.5rem; letter-spacing: -.035em; line-height: 1.3; }
+.about-leadership-role { font-size: .8125rem; letter-spacing: .1em; color: var(--muted); }
+
+.about-milestones { padding-block: 5rem; }
+.about-milestones-header { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 4rem; }
+.about-milestones-header h2 { margin: 0; max-width: 12ch; color: var(--ink); font-size: 4.5rem; font-weight: 400; line-height: 1.05; letter-spacing: -.055em; text-wrap: balance; }
+.about-milestones-header p { max-width: 22rem; margin: 0 0 .375rem auto; color: var(--muted); font-size: 1.125rem; line-height: 1.7; }
+.about-timeline {
+  --timeline-accent: #0a777d;
+  --timeline-gap: 2rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--timeline-gap);
+  margin: 4.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.about-timeline li { position: relative; min-width: 0; padding-top: 2.25rem; }
+.about-timeline li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: calc(100% + var(--timeline-gap));
+  height: 2px;
+  background: var(--timeline-accent);
+  transform: translateY(-50%);
+}
+.about-timeline li::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 50%;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid var(--timeline-accent);
+  border-radius: 50%;
+  background: var(--paper);
+  transform: translate(-50%, -50%);
+}
+.about-timeline li:last-child::before { background: var(--timeline-accent); }
+.about-timeline h3 { margin: 0; color: var(--ink); font-size: 1.5rem; font-weight: 500; line-height: 1.2; letter-spacing: -.03em; }
+.about-timeline-year { display: block; margin-bottom: .5rem; color: var(--timeline-accent); font-size: 2.5rem; font-weight: 600; }
+.about-timeline p { margin: .75rem 0 0; color: var(--muted); font-size: 1rem; line-height: 1.65; }
+
+@media (min-width: 761px) and (max-width: 1100px) {
+  .about-mission-layout { grid-template-columns: minmax(0, 1fr) 16rem; gap: 3rem; }
+  .about-mission-copy h2 { font-size: 3rem; }
+  .about-mission-statement { grid-template-columns: minmax(0, 1fr); gap: .625rem; }
+  .about-mission-statement h3 { margin: 0; }
+  .about-milestones-header h2 { font-size: 3.5rem; }
+  .about-timeline { --timeline-gap: 3rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-timeline li:nth-child(even)::after { display: none; }
+}
+@media (max-width: 760px) {
+  .about-mission { padding-block: 2.75rem 3.5rem; }
+  .about-mission-layout { grid-template-columns: minmax(0, 1fr); gap: 2.75rem; }
+  .about-mission-copy h2 { font-size: 2.75rem; }
+  .about-mission-statements { margin-top: 2rem; }
+  .about-mission-statement { grid-template-columns: minmax(0, 1fr); gap: .625rem; padding-block: 1.25rem; }
+  .about-mission-statement h3 { margin: 0; font-size: .8125rem; }
+  .about-mission-statement p { font-size: 1rem; }
+  .about-mission-statement:first-child p { font-size: 1.1875rem; }
+  .about-leadership { width: min(100%, 22rem); justify-self: center; margin: 0; }
+  .about-leadership figcaption { margin-top: 1rem; padding-top: .875rem; }
+  .about-milestones { padding-block: 3.5rem; }
+  .about-milestones-header { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .about-milestones-header h2 { font-size: 3rem; }
+  .about-milestones-header p { margin: 0; font-size: 1rem; }
+  .about-timeline { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 2.75rem; }
+  .about-timeline li { padding: 0 0 2rem 1.5rem; margin-left: .5rem; border-left: 2px solid var(--timeline-accent); }
+  .about-timeline li:last-child { padding-bottom: 0; border-left-color: transparent; }
+  .about-timeline li::before { top: 0; left: -1px; transform: translate(-50%, 0); }
+  .about-timeline li:not(:last-child)::after { display: none; }
+  .about-timeline-year { font-size: 2rem; }
+}

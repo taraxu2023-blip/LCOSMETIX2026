@@ -1,0 +1,123 @@
+/* Confirmed company information and inner pages. The approved home hero is unchanged. */
+.company-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 2.25rem 0; padding-block: 1.625rem; border-block: 1px solid var(--line); }
+.company-stats > div { display: flex; flex-direction: column-reverse; gap: 0.5rem; }
+.company-stats dt { font-size: 0.8125rem; color: #73736a; }
+.company-stats dd { margin: 0; font-size: clamp(1.8125rem, 3.22vw, 3rem); letter-spacing: -0.055em; }
+.manufacturing-heading .company-stats { max-width: 32.5rem; }
+.manufacturing-heading .company-stats dd { font-size: clamp(1.75rem, 2.64vw, 2.5rem); }
+.factory-preview { margin: 2rem 0 0; }
+.factory-preview img { width: 100%; height: 19.375rem; object-fit: cover; object-position: center 45%; }
+.factory-preview figcaption { margin-top: 0.625rem; font-size: 0.6875rem; color: #73736a; }
+.applications-section { padding-block: 4.5rem; border-top: 1px solid var(--line); }
+.application-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; margin-block: 2.125rem 1.375rem; }
+.application-grid article { border-top: 1px solid #1a1a1a; padding-top: 1.5rem; }
+.applications-section .homepage-formula-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.applications-section .homepage-formula-grid article { display: flex; flex-direction: column; gap: 1.25rem; }
+.applications-section .formula-application-media { width: 100%; aspect-ratio: 1.35; margin: 0; overflow: hidden; background: var(--soft); }
+.applications-section .formula-application-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.applications-section .formula-application-copy h3 { margin-bottom: 0.75rem; }
+.applications-section .formula-application-copy p { margin: 0; }
+.application-grid h3, .product-benefits h3 { font-size: 1.875rem; font-weight: 400; letter-spacing: -0.04em; }
+.application-grid p, .product-benefits p { font-size: 0.875rem; line-height: 1.7; color: #73736a; }
+.faq-section { display: grid; grid-template-columns: 1fr 1fr; gap: 4.375rem; padding-block: 5rem; border-top: 1px solid var(--line); }
+.faq-section h2 { font-size: clamp(2.625rem, 4.72vw, 4rem); }
+.faq-section details { border-bottom: 1px solid var(--line); }
+.faq-section details:first-child { border-top: 1px solid var(--line); }
+.faq-section summary { list-style: none; display: flex; justify-content: space-between; gap: 1.5625rem; cursor: pointer; padding: 1.375rem 0; font-size: 0.9375rem; line-height: 1.4; }
+.faq-section summary::-webkit-details-marker { display: none; }
+.faq-section summary > span { font-size: 1.3125rem; line-height: 1; }
+.faq-section details[open] summary > span { transform: rotate(45deg); }
+.faq-section details > p { font-size: 0.875rem; line-height: 1.8; color: #73736a; padding-right: 1.25rem; }
+.contact-heading .inquiry-logo { display: block; width: 16rem; max-width: 100%; height: auto; margin-bottom: 1.75rem; }
+.company-contact { display: flex; flex-direction: column; gap: 0.5rem; max-width: 21.25rem; margin-top: 2rem; font-size: 0.8125rem; font-style: normal; line-height: 1.7; color: #73736a; }
+.contact-heading h2.inquiry-specialization { max-width: 36.25rem; font-size: clamp(2.1875rem, 3.66vw, 3.375rem); line-height: 1.22; letter-spacing: -0.045em; overflow-wrap: break-word; text-wrap: pretty; }
+.company-contact > a { color: var(--ink); display: inline-flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem; }
+.company-contact > span { display: block; }
+.inquiry-reference { font-family: monospace; font-size: 0.75rem; overflow-wrap: anywhere; background: var(--soft); padding: 0.75rem; }
+.form-honeypot { position: absolute; left: -625rem; width: 1px; height: 1px; overflow: hidden; }
+.form-error { color: #9b3434; font-size: 0.8125rem; line-height: 1.6; }
+.project-form button:disabled { cursor: wait; opacity: 0.6; }
+.project-form[hidden] { display: none; }
+.form-field-note { display: block; margin-top: 0.5625rem; color: #73736a; font-size: 0.6875rem; line-height: 1.6; font-weight: 400; }
+.footer-contact { grid-column: 1/-1; display: flex; flex-wrap: wrap; gap: 1rem 2rem; font-style: normal; font-size: 0.75rem; line-height: 1.7; color: #73736a; padding-bottom: 0.625rem; }
+.footer-contact > a { color: var(--ink); }
+.inner-page { padding-top: 9.375rem; }
+.inner-container { width: calc(100% - 7rem); max-width: 64rem; margin-inline: auto; }
+.inner-intro { padding-block: 3rem 4.375rem; }
+.inner-intro h1 { margin: 1.75rem 0 2.5rem; font-size: clamp(3.625rem, 7.06vw, 6.3125rem); line-height: 1.03; font-weight: 400; letter-spacing: -0.065em; }
+.inner-page h1 > span, .inner-page h2 > span { color: #99998f; }
+.inner-page p:not(.eyebrow):not(.fine-print):not(.large-copy):not(.product-summary) { line-height: 1.8; }
+.inner-split { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+.inner-split > div > p:not(.eyebrow) { color: #73736a; font-size: 0.9375rem; line-height: 1.8; }
+.about-lead { margin-block: 3.75rem; }
+.large-copy { font-size: clamp(1.5625rem, 3vw, 2.375rem); letter-spacing: -0.04em; line-height: 1.25; }
+.about-factory { padding-block: 4.0625rem; border-top: 1px solid var(--line); }
+.about-factory > .inner-split > img { width: 100%; }
+.production-inset { width: 100%; aspect-ratio: 1.35; object-fit: cover; margin-top: 1.75rem; }
+.about-markets { padding-block: 3.75rem; border-top: 1px solid var(--line); }
+.market-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-block: 1.5rem; }
+.market-tags > span { border: 1px solid var(--line); padding: 0.625rem 0.8125rem; font-size: 0.75rem; border-radius: 1.875rem; }
+.inner-contact-callout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; padding-block: 4.0625rem 5rem; border-top: 1px solid var(--line); }
+.inner-contact-callout address { font-size: 0.875rem; line-height: 1.8; font-style: normal; color: #73736a; margin-top: 1.875rem; }
+.inner-contact-callout address > span { display: block; margin-top: 0.875rem; }
+.breadcrumbs { display: flex; gap: 0.875rem; margin-bottom: 2.75rem; color: #73736a; font-size: 0.75rem; flex-wrap: wrap; }
+.breadcrumbs a { color: var(--ink); }
+.product-detail .inner-intro h1 { font-size: clamp(3.125rem, 6.27vw, 5.625rem); }
+.product-summary { max-width: 37.5rem; font-size: 1.0625rem; line-height: 1.8; color: #73736a; }
+.product-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.5rem; margin-top: 1.5625rem; }
+.product-detail .color-collection { gap: 4rem; }
+.product-detail .color-feature { min-height: 30rem; }
+.product-detail .color-copy > .text-link { display: none; }
+.product-benefits { display: grid; grid-template-columns: 1fr 1fr; gap: 2.375rem 4rem; padding-block: 3.125rem 4.6875rem; border-top: 1px solid var(--line); }
+.product-benefits h3 { margin-block: 1.125rem 0.75rem; }
+.layer-section { padding-block: 4.0625rem; border-top: 1px solid var(--line); }
+.layer-list { list-style: none; padding: 0; margin-block: 2.5rem; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.25rem; }
+.layer-list li { border-top: 1px solid var(--line); padding-top: 1.25rem; }
+.layer-list li > span { font-size: 0.875rem; color: #73736a; }
+.layer-list h3 { font-weight: 400; margin-block: 0.75rem; font-size: 1.625rem; letter-spacing: -0.04em; }
+.layer-list p { font-size: 0.75rem; color: #73736a; }
+.structure-video { margin: 2.625rem 0 0; }
+.structure-video video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; background: #fafafa; }
+.structure-video figcaption { font-size: 0.6875rem; color: #73736a; line-height: 1.6; margin-top: 0.75rem; }
+.product-specifications { padding-block: 4.0625rem; border-top: 1px solid var(--line); }
+.product-specifications dl { margin: 0; }
+.product-specifications dl > div { display: grid; grid-template-columns: 1fr 1.4fr; gap: 1.25rem; border-bottom: 1px solid var(--line); padding-block: 1.0625rem; font-size: 0.8125rem; line-height: 1.6; }
+.product-specifications dt { color: #73736a; }
+.product-specifications dd { margin: 0; }
+@media (max-width: 900px) {
+  .applications-section .homepage-formula-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .inner-container { width: calc(100% - 4rem); }
+  .inner-split, .inner-contact-callout { gap: 2.1875rem; }
+  .faq-section { gap: 2.1875rem; }
+  .product-detail .color-collection { gap: 2.1875rem; }
+  .product-detail .color-feature { min-height: 25.625rem; }
+  .layer-list { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 760px) {
+  .inner-page { padding-top: 6.25rem; }
+  .inner-container { width: calc(100% - 2.5rem); }
+  .inner-intro { padding-block: 2.1875rem 2.8125rem; }
+  .inner-intro h1, .product-detail .inner-intro h1 { font-size: 3.4375rem; }
+  .inner-split, .inner-contact-callout, .faq-section { grid-template-columns: 1fr; gap: 1.875rem; }
+  .about-lead { margin-block: 2.375rem; }
+  .company-stats { gap: 0.75rem; padding-block: 1.375rem; margin-block: 1.75rem; }
+  .company-stats dd, .manufacturing-heading .company-stats dd { font-size: 1.9375rem; }
+  .company-stats dt { font-size: 0.75rem; }
+  .about-factory, .about-markets, .inner-contact-callout, .layer-section, .product-specifications, .applications-section, .faq-section { padding-block: 2.75rem; }
+  .application-grid { grid-template-columns: 1fr; gap: 1.125rem; margin-top: 1.625rem; }
+  .applications-section .homepage-formula-grid { grid-template-columns: 1fr; }
+  .application-grid h3 { margin-bottom: 0.75rem; }
+  .factory-preview img { height: 18.125rem; }
+  .company-contact { max-width: 19.375rem; }
+  .contact-heading .inquiry-logo { width: 13.75rem; margin-bottom: 1.5rem; }
+  .footer-contact { gap: 0.625rem; font-size: 0.6875rem; }
+  .product-detail .color-collection { gap: 1.875rem; }
+  .product-benefits { grid-template-columns: 1fr; gap: 1.25rem; padding-block: 2.5rem; }
+  .product-benefits article + article { border-top: 1px solid var(--line); padding-top: 1.5rem; }
+  .layer-list { grid-template-columns: 1fr; gap: 0; margin-bottom: 1.25rem; }
+  .layer-list li { display: flex; gap: 1.5rem; padding-block: 1rem 0; }
+  .layer-list li > span { padding-top: 0.3125rem; }
+  .layer-list h3 { margin-top: 0; }
+  .product-summary { font-size: 1rem; }
+  .product-actions { align-items: start; gap: 1.375rem; }
+}

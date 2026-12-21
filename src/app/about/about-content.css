@@ -1,0 +1,80 @@
+/* About additions follow the existing white 1024px content system. */
+.about-page section[id] { scroll-margin-top: 8.125rem; }
+.about-section-nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5625rem; padding-top: 0.5625rem; font-size: 0.75rem; color: #73736a; }
+.about-section-nav a { border-bottom: 1px solid var(--line); padding-bottom: 0.375rem; }
+.about-section-nav a:hover { color: var(--ink); border-color: var(--ink); }
+.about-content-section { padding-block: 4.0625rem; border-top: 1px solid var(--line); }
+.about-principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.875rem; margin-top: 3.25rem; }
+.about-principles article { border-top: 1px solid var(--line); padding-top: 1.375rem; }
+.about-principles h3, .about-capability-list h3, .about-services h3, .about-process-list h3 { font-size: 1.75rem; line-height: 1.2; font-weight: 400; letter-spacing: -0.04em; margin-block: 0.875rem; }
+.about-principles article > p:not(.eyebrow), .about-capability-list p, .about-services p, .about-process-list p, .about-approach-intro { font-size: 0.875rem; color: #73736a; line-height: 1.8; }
+.about-section-lead { margin-bottom: 2.5rem; }
+.about-capability-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4rem; }
+.about-group-label { font-size: 0.875rem; letter-spacing: 0.12em; margin-bottom: 1.375rem; }
+.about-capability-list article { border-top: 1px solid var(--line); padding-block: 1.4375rem 1.125rem; }
+.about-location-tag { color: #73736a; font-size: 0.875rem; }
+.about-capability-list h3 { font-size: 1.6875rem; margin-top: 0.75rem; }
+.about-capability-columns .fine-print { line-height: 1.7; max-width: 24.375rem; }
+.about-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.875rem; margin-top: 3.5rem; }
+.about-services article { border-top: 1px solid var(--line); padding-top: 1.375rem; }
+.about-services h3 { font-size: 1.6875rem; }
+.about-service-actions { display: flex; flex-wrap: wrap; gap: 1.25rem 1.75rem; align-items: center; }
+.about-process-list { list-style: none; margin: 0; padding: 0; }
+.about-process-list li { display: grid; grid-template-columns: 1.875rem minmax(0, 1fr); gap: 1.375rem; border-top: 1px solid var(--line); padding-block: 1.5rem; }
+.about-process-list li > span { padding-top: 0.375rem; color: #73736a; font-size: 0.875rem; letter-spacing: 0.12em; }
+.about-process-list h3 { margin-top: 0; }
+.about-process-list p { margin-bottom: 0; }
+.about-approach-intro { max-width: 24.375rem; margin-block: 1.75rem; }
+
+.about-focus-areas { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 1.5rem 0; list-style: none; }
+.about-focus-areas li { padding: 0.4375rem 0.6875rem; border: 1px solid var(--line); border-radius: 1.5rem; color: #62625a; font-size: 0.6875rem; line-height: 1.4; }
+.about-integrated-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.875rem 3rem; margin-top: 3rem; }
+.about-integrated-grid article,
+.about-network-grid article { min-width: 0; padding-top: 1.375rem; border-top: 1px solid var(--line); }
+.about-integrated-grid h3,
+.about-network-grid h3 { margin-block: 0.875rem; font-size: 1.6875rem; line-height: 1.2; font-weight: 400; letter-spacing: -.04em; }
+.about-integrated-grid p,
+.about-network-grid p { color: #73736a; font-size: 0.875rem; line-height: 1.8; }
+.about-commercial-hub { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding: 1.875rem; background: #f8f8f6; border: 1px solid var(--line); }
+.about-commercial-hub > div { min-width: 0; }
+.about-commercial-hub h3 { margin-block: 0.875rem; font-size: 2.125rem; line-height: 1.15; font-weight: 400; letter-spacing: -.04em; }
+.about-commercial-hub p { color: #73736a; font-size: 0.875rem; line-height: 1.8; }
+.about-commercial-hub ul { display: flex; flex-direction: column; justify-content: center; gap: 0.6875rem; margin: 0; padding-left: 1.1875rem; font-size: 0.875rem; line-height: 1.7; }
+.about-network-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.875rem; margin-top: 2.25rem; }
+.about-network-grid .about-location-tag,
+.about-commercial-hub .about-location-tag { margin-top: 0; font-size: 0.875rem; line-height: 1.6; overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .about-capability-columns { gap: 2.1875rem; }
+  .about-principles, .about-services { gap: 1.375rem; }
+  .about-integrated-grid { gap: 1.5rem 1.875rem; }
+  .about-commercial-hub { gap: 1.75rem; }
+  .about-network-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+}
+@media (max-width: 760px) {
+  .about-page section[id] { scroll-margin-top: 5.625rem; }
+  .about-content-section { padding-block: 2.75rem; }
+  .about-section-nav { gap: 0.75rem 1.25rem; line-height: 1.6; }
+  .about-principles, .about-capability-columns, .about-services { grid-template-columns: 1fr; gap: 1.25rem; }
+  .about-principles, .about-services { margin-top: 2rem; }
+  .about-section-lead { margin-bottom: 1.75rem; }
+  .about-capability-columns { gap: 1.875rem; }
+  .about-principles h3, .about-services h3, .about-capability-list h3 { font-size: 1.75rem; }
+  .about-approach-intro { margin-block: 1.5rem; }
+  .about-focus-areas { margin-block: 1.375rem; }
+  .about-integrated-grid,
+  .about-network-grid,
+  .about-commercial-hub { grid-template-columns: minmax(0, 1fr); }
+  .about-integrated-grid { gap: 1.375rem; margin-top: 1.875rem; }
+  .about-commercial-hub { gap: 1.25rem; padding: 1.375rem; }
+  .about-commercial-hub h3 { font-size: 2rem; }
+  .about-network-grid { gap: 1.375rem; margin-top: 1.75rem; }
+}
+
+.about-page .about-lead { grid-template-columns: .95fr 1.05fr; gap: 3.125rem; align-items: center; }
+.about-reception { min-width: 0; margin: 0; }
+.about-reception img { display: block; width: 100%; height: auto; aspect-ratio: 1; }
+.about-lead-copy > p:first-child { margin-top: 0; }
+.about-lead-copy > .text-link { margin-top: 0.5rem; }
+@media (max-width: 760px) {
+  .about-page .about-lead { grid-template-columns: 1fr; gap: 1.75rem; }
+}
