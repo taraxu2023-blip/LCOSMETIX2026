@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ArrowUpRight } from "@phosphor-icons/react";
 import { company } from "../data/company";
 import { getPublishedProducts } from "../data/products";
@@ -19,6 +19,9 @@ export default function ProjectForm({ productId, copy = english.inquiry }: { pro
   const conceptCollections = getPublishedConceptCollections(selectedProductId);
   const [intent, setIntent] = useState<(typeof intentOptions)[number]>("Samples");
   const [draft, setDraft] = useState<{ href: string; details: string } | null>(null);
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => { setReady(true); }, []);
 
   function submitInquiry(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -110,7 +113,8 @@ export default function ProjectForm({ productId, copy = english.inquiry }: { pro
           <label>{copy.requirement} *<input name="productRequirement" required maxLength={500} /></label>
           <label>{copy.message} *<textarea name="message" required rows={3} maxLength={4000} /></label>
           <div className="form-honeypot" aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
-          <button type="submit" className="pill dark-pill">{copy.submit} <ArrowUpRight size="1.25rem" /></button>
+          <button type="submit" className="pill dark-pill" disabled={!ready}>{copy.submit} <ArrowUpRight size="1.25rem" /></button>
+          <noscript><a className="text-link" href={`mailto:${inquiryEmail}`}>{copy.open} <ArrowUpRight size="1.125rem" /></a></noscript>
           {draft && (
             <div className="brief-success">
               <p role="status">{copy.draft}</p>
