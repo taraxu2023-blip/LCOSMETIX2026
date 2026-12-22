@@ -1,0 +1,188 @@
+{
+  "language": "Langue",
+  "menu": "Navigation",
+  "skip": "Aller au contenu",
+  "quote": "Demander un devis",
+  "navigation": {
+    "home": "Accueil",
+    "product": "Technologie BOBII BALL",
+    "innovations": "Innovations produit",
+    "oem": "Solutions OEM/ODM",
+    "about": "À propos"
+  },
+  "inquiry": {
+    "title": "Technologie unidose et développement cosmétique OEM/ODM",
+    "intro": "Présentez votre projet à notre équipe de production et d’exportation.",
+    "interest": "Votre projet",
+    "name": "Votre nom",
+    "company": "Société",
+    "email": "E-mail professionnel",
+    "country": "Pays ou région",
+    "product": "Produit",
+    "bobii": "Produit unidose BOBII BALL",
+    "other": "Autre produit",
+    "concept": "Concept de produit",
+    "undecided": "Mon propre projet ou à déterminer",
+    "conceptNote": "La disponibilité des échantillons et les essais sont étudiés pour chaque projet.",
+    "market": "Marché visé",
+    "quantity": "Volume de commande estimé",
+    "requirement": "Besoins du projet",
+    "message": "Message",
+    "submit": "Demander un devis",
+    "draft": "Votre brouillon est prêt. Vérifiez-le dans votre messagerie, puis envoyez-le.",
+    "open": "Ouvrir le brouillon",
+    "webmail": "Copier les détails pour le webmail",
+    "required": "Les champs obligatoires sont marqués d’un *. Vos coordonnées servent à répondre à votre demande.",
+    "intents": [
+      "Échantillons",
+      "Marque blanche",
+      "Développement sur mesure"
+    ]
+  },
+  "packaging": ["Carton et plateau ajusté","Plateau de routine sur sept jours","Blister en papier","Bocal de présentation","Distributeur de capsules Gachapon","Coffret de routine","Boîte en carton","Pot en papier","Boîte en PVC","Sachet en aluminium","Bande à suspendre","Carte d’échantillons pliable"],
+  "pages": {
+    "home": {
+      "title": "Emballages cosmétiques unidoses et services OEM/ODM | L COSMETIX",
+      "description": "Développez vos cosmétiques avec L COSMETIX. Nous associons le contenant unidose BOBII BALL, la formulation et la coordination de la fabrication pour les marques de beauté.",
+      "keywords": [
+        "emballage cosmétique unidose",
+        "L COSMETIX"
+      ],
+      "heading": "Emballages cosmétiques unidoses et services OEM/ODM",
+      "introduction": "Développez vos cosmétiques avec L COSMETIX. Nous associons le contenant unidose BOBII BALL, la formulation et la coordination de la fabrication pour les marques de beauté.",
+      "sections": [
+        {
+          "heading": "Le format BOBII BALL",
+          "body": "Une capsule individuelle pour présenter une dose de soin, de maquillage ou de parfum. Les formes et les couleurs peuvent être adaptées au projet.",
+          "alt": "Capsules BOBII BALL et textures cosmétiques"
+        },
+        {
+          "heading": "Structure à cinq couches",
+          "body": "Une paroi en PE, couches de liaison et EVOH aide à limiter la pénétration de l’oxygène. La structure est définie selon la formule.",
+          "alt": "Vue éclatée de la capsule BOBII BALL"
+        },
+        {
+          "heading": "Applications et échantillons",
+          "body": "Sérums, huiles, lotions, crèmes, fonds de teint et parfums peuvent être étudiés. Indiquez votre formule, votre marché et le volume envisagé."
+        }
+      ]
+    },
+    "product": {
+      "title": "BOBII BALL, contenant cosmétique unidose | L COSMETIX",
+      "description": "Découvrez un contenant unidose personnalisable pour les soins et le maquillage. L’équipe L COSMETIX étudie le format, la formule et les échantillons avec vous.",
+      "keywords": [
+        "contenant cosmétique monodose",
+        "BOBII BALL"
+      ],
+      "heading": "BOBII BALL, contenant cosmétique unidose",
+      "introduction": "Découvrez un contenant unidose personnalisable pour les soins et le maquillage. L’équipe L COSMETIX étudie le format, la formule et les échantillons avec vous.",
+      "sections": [
+        {
+          "heading": "Compatibilité des formules",
+          "body": "Le contenant est évalué avec votre propre formule, qu’il s’agisse d’un sérum fluide, d’une huile ou d’une texture crème.",
+          "alt": "Capsules de plusieurs couleurs et textures"
+        },
+        {
+          "heading": "Paroi à cinq couches",
+          "body": "La structure PE / adhésif / EVOH / adhésif / PE associe une barrière à l’oxygène et des couches protectrices. Les matériaux et l’épaisseur sont définis au développement.",
+          "alt": "Les cinq couches de la capsule"
+        },
+        {
+          "heading": "Design personnalisé",
+          "body": "Nous étudions la silhouette, la couleur, la finition et le graphisme selon votre identité de marque.",
+          "alt": "Concepts de formes et de couleurs unidoses"
+        },
+        {
+          "heading": "Format nomade",
+          "body": "Le support de type mousqueton facilite le transport et laisse les capsules visibles.",
+          "alt": "Capsules dans des supports à mousqueton"
+        },
+        {
+          "heading": "Options de matériaux",
+          "body": "Les possibilités de matériaux recyclables et de matière recyclée post-consommation (PCR) se discutent selon le projet.",
+          "alt": "Concept vert BOBII BALL avec pictogramme PCR"
+        },
+        {
+          "heading": "Documentation de brevet",
+          "body": "Demandez les documents disponibles et le périmètre de protection pertinent pour votre produit et votre marché."
+        }
+      ]
+    },
+    "innovations": {
+      "title": "Innovations et concepts de formulation cosmétique | L COSMETIX",
+      "description": "Explorez des concepts de soins, de maquillage et de parfumerie, puis évaluez leur adaptation à un emballage cosmétique unidose.",
+      "keywords": [
+        "concepts de formulation cosmétique",
+        "L COSMETIX"
+      ],
+      "heading": "Innovations et concepts de formulation cosmétique",
+      "introduction": "Explorez des concepts de soins, de maquillage et de parfumerie, puis évaluez leur adaptation à un emballage cosmétique unidose.",
+      "sections": [
+        {
+          "heading": "Compatibilité et usage",
+          "body": "La texture, les ingrédients, le mode d’application et le marché guident l’étude d’un sérum, d’une crème, d’un fond de teint ou d’un parfum.",
+          "alt": "Exemples de textures cosmétiques"
+        },
+        {
+          "heading": "Concepts de développement",
+          "body": "Choisissez un axe de formulation ou transmettez votre propre brief. Nous définissons ensemble le format et les essais à prévoir.",
+          "alt": "Structure du contenant unidose"
+        },
+        {
+          "heading": "Emballages secondaires",
+          "body": "Cartons, pots en papier et bandes à suspendre font partie des pistes de présentation à étudier selon le canal de vente."
+        }
+      ]
+    },
+    "oem": {
+      "title": "Développement et fabrication cosmétique OEM/ODM | L COSMETIX",
+      "description": "Confiez votre brief cosmétique à L COSMETIX pour coordonner formulation, échantillonnage, emballage et préparation de la fabrication.",
+      "keywords": [
+        "fabrication cosmétique OEM ODM",
+        "L COSMETIX"
+      ],
+      "heading": "Développement et fabrication cosmétique OEM/ODM",
+      "introduction": "Confiez votre brief cosmétique à L COSMETIX pour coordonner formulation, échantillonnage, emballage et préparation de la fabrication.",
+      "sections": [
+        {
+          "heading": "Applications",
+          "body": "Nous étudions notamment les soins du visage et du corps, le maquillage et les parfums.",
+          "alt": "Textures et capsules unidoses"
+        },
+        {
+          "heading": "Du brief à l’échantillon",
+          "body": "Précisez l’usage, la texture, le marché et le volume cible. Nous cadrons la formule, le conditionnement et les validations avant la préparation de la production."
+        },
+        {
+          "heading": "Coordination de la fabrication",
+          "body": "Les exigences de qualité, le délai et le volume minimum sont confirmés lors de l’étude du projet.",
+          "alt": "Site de fabrication BOBII BALL"
+        }
+      ]
+    },
+    "about": {
+      "title": "À propos de L COSMETIX | L COSMETIX",
+      "description": "L COSMETIX associe recherche, design et coordination de la chaîne d’approvisionnement pour accompagner le développement des marques de beauté.",
+      "keywords": [
+        "chaîne d’approvisionnement cosmétique",
+        "L COSMETIX"
+      ],
+      "heading": "À propos de L COSMETIX",
+      "introduction": "L COSMETIX associe recherche, design et coordination de la chaîne d’approvisionnement pour accompagner le développement des marques de beauté.",
+      "sections": [
+        {
+          "heading": "Notre métier",
+          "body": "Depuis 2015, nous accompagnons le développement de produits cosmétiques en reliant ingrédients, formulation, emballage et fabrication."
+        },
+        {
+          "heading": "Marchés et partenaires",
+          "body": "Nous travaillons avec des marques, importateurs, distributeurs et fabricants OEM en Asie, en Europe et aux États-Unis."
+        },
+        {
+          "heading": "Votre interlocuteur",
+          "body": "Présentez le projet à notre équipe. Indiquez le marché visé, l’application et le type de collaboration souhaité."
+        }
+      ]
+    }
+  }
+}

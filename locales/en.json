@@ -1,0 +1,54 @@
+{
+  "language": "Language",
+  "keywords": {
+    "home": [
+      "single-dose cosmetic packaging",
+      "cosmetic OEM/ODM"
+    ],
+    "product": [
+      "BOBII BALL",
+      "single-dose cosmetic container"
+    ],
+    "innovations": [
+      "cosmetic formulation concepts",
+      "single-dose compatibility"
+    ],
+    "oem": [
+      "cosmetic OEM/ODM",
+      "beauty product development"
+    ],
+    "about": [
+      "L COSMETIX",
+      "cosmetics supply chain"
+    ]
+  },
+  "inquiry": {
+    "title": "specializing in proprietary Single-Dose Technology, cosmetic research and development, and integrated OEM/ODM solutions.",
+    "intro": "Tell our factory and export team what you have in mind.",
+    "interest": "I’m interested in",
+    "name": "Your name",
+    "company": "Company",
+    "email": "Work email",
+    "country": "Country / region",
+    "product": "Product",
+    "bobii": "BOBII BALL Single-Dose Product",
+    "other": "Other Product",
+    "concept": "Product concept (optional)",
+    "undecided": "Discuss my own idea / not decided yet",
+    "conceptNote": "Development concepts. Sampling availability and validation requirements are assessed per project.",
+    "market": "Target market (optional)",
+    "quantity": "Estimated order volume (optional)",
+    "requirement": "Product requirement",
+    "message": "Message",
+    "submit": "Get a Quote",
+    "draft": "Your draft is ready. Review it in your email app and click Send.",
+    "open": "Open email draft",
+    "webmail": "Copy details for webmail",
+    "required": "Required fields are marked *. Your contact details and project information are used to respond to your inquiry.",
+    "intents": [
+      "Samples",
+      "Private label",
+      "Custom development"
+    ]
+  }
+}

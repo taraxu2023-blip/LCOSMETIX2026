@@ -5,16 +5,19 @@ import { ArrowUpRight } from "@phosphor-icons/react";
 import { company } from "../data/company";
 import { getPublishedProducts } from "../data/products";
 import { getPublishedConceptCollections } from "../data/concepts";
+import english from "../../locales/en.json";
+import type { InquiryCopy } from "../lib/locale-pages";
 
 const inquiryEmail = "tara.xu@lcosmetix.com";
+const intentOptions = ["Samples", "Private label", "Custom development"] as const;
 
-export default function ProjectForm({ productId }: { productId?: string }) {
+export default function ProjectForm({ productId, copy = english.inquiry }: { productId?: string; copy?: InquiryCopy }) {
   const availableProducts = getPublishedProducts();
   const initialProductId = productId || availableProducts[0]?.id || "";
   const [selectedProductId, setSelectedProductId] = useState(initialProductId);
   const [selectedConceptId, setSelectedConceptId] = useState("");
   const conceptCollections = getPublishedConceptCollections(selectedProductId);
-  const [intent, setIntent] = useState("Samples");
+  const [intent, setIntent] = useState<(typeof intentOptions)[number]>("Samples");
   const [draft, setDraft] = useState<{ href: string; details: string } | null>(null);
 
   function submitInquiry(event: React.FormEvent<HTMLFormElement>) {
@@ -57,8 +60,8 @@ export default function ProjectForm({ productId }: { productId?: string }) {
     <div className="contact-layout">
       <div className="contact-heading">
         <img className="inquiry-logo" src="/assets/lcosmetix-logo.webp" alt={company.displayName} width="900" height="117" />
-        <h2 className="inquiry-specialization">{company.specialization}</h2>
-        <p>Tell our factory and export team what you have in mind.</p>
+        <h2 className="inquiry-specialization">{copy.title}</h2>
+        <p>{copy.intro}</p>
         <address className="company-contact">
           <a href={`mailto:${company.email}`}>{company.email} <ArrowUpRight size="1rem" /></a>
           <span>{company.legalName}</span>
@@ -68,57 +71,57 @@ export default function ProjectForm({ productId }: { productId?: string }) {
       <div>
         <form onSubmit={submitInquiry} onChange={() => setDraft(null)} className="project-form">
           <fieldset>
-            <legend>I’m interested in</legend>
+            <legend>{copy.interest}</legend>
             <div className="intent-options">
-              {["Samples", "Private label", "Custom development"].map((option) => (
+              {intentOptions.map((option, index) => (
                 <label key={option} className={intent === option ? "is-selected" : ""}>
-                  <input type="radio" name="interest" value={option} checked={intent === option} onChange={() => setIntent(option)} />{option}
+                  <input type="radio" name="interest" value={option} checked={intent === option} onChange={() => setIntent(option)} />{copy.intents[index]}
                 </label>
               ))}
             </div>
           </fieldset>
           <div className="form-pair">
-            <label>Your name *<input required name="name" autoComplete="name" placeholder="Your full name" maxLength={120} /></label>
-            <label>Company<input name="company" autoComplete="organization" placeholder="Your brand or company" maxLength={150} /></label>
+            <label>{copy.name} *<input required name="name" autoComplete="name" maxLength={120} /></label>
+            <label>{copy.company}<input name="company" autoComplete="organization" maxLength={150} /></label>
           </div>
           <div className="form-pair">
-            <label>Work email *<input required type="email" name="email" autoComplete="email" placeholder="you@company.com" maxLength={254} /></label>
-            <label>Country / region *<input required name="country" autoComplete="country-name" placeholder="Your country or region" maxLength={100} /></label>
+            <label>{copy.email} *<input required type="email" name="email" autoComplete="email" placeholder="you@company.com" maxLength={254} /></label>
+            <label>{copy.country} *<input required name="country" autoComplete="country-name" maxLength={100} /></label>
           </div>
           <div className="form-pair">
-            <label>Product *<select name="productId" required value={selectedProductId} onChange={(event) => { setSelectedProductId(event.target.value); setSelectedConceptId(""); }}>
+            <label>{copy.product} *<select name="productId" required value={selectedProductId} onChange={(event) => { setSelectedProductId(event.target.value); setSelectedConceptId(""); }}>
               {availableProducts.map((product) => (
                 <option key={product.id} value={product.id}>
-                  {product.id === "bobii-ball" ? "BOBII BALL Single-Dose Product" : product.name}
+                  {product.id === "bobii-ball" ? copy.bobii : product.name}
                 </option>
               ))}
-              <option value="other-product">Other Product</option>
+              <option value="other-product">{copy.other}</option>
             </select></label>
-            <label>Your WhatsApp (optional)<input type="tel" name="whatsapp" autoComplete="tel" placeholder="Include country code" maxLength={60} /></label>
+            <label>WhatsApp<input type="tel" name="whatsapp" autoComplete="tel" maxLength={60} /></label>
           </div>
-          {conceptCollections.length > 0 && <label>Product concept (optional)<select name="conceptId" value={selectedConceptId} onChange={(event) => setSelectedConceptId(event.target.value)}>
-            <option value="">Discuss my own idea / not decided yet</option>
+          {conceptCollections.length > 0 && <label>{copy.concept}<select name="conceptId" value={selectedConceptId} onChange={(event) => setSelectedConceptId(event.target.value)}>
+            <option value="">{copy.undecided}</option>
             {conceptCollections.map((concept) => <option key={concept.id} value={concept.id}>{concept.name}</option>)}
-          </select><span className="form-field-note">Development concepts. Sampling availability and validation requirements are assessed per project.</span></label>}
+          </select><span className="form-field-note">{copy.conceptNote}</span></label>}
           <div className="form-pair">
-            <label>Target market (optional)<input name="targetMarket" placeholder="Where you plan to launch" maxLength={150} /></label>
-            <label>Estimated order volume (optional)<input name="estimatedQuantity" placeholder="Quantity or a preliminary range" maxLength={100} /></label>
+            <label>{copy.market}<input name="targetMarket" maxLength={150} /></label>
+            <label>{copy.quantity}<input name="estimatedQuantity" maxLength={100} /></label>
           </div>
-          <label>Product requirement *<input name="productRequirement" required placeholder="Format, formula type, estimated quantity…" maxLength={500} /></label>
-          <label>Message *<textarea name="message" required rows={3} placeholder="Tell us about your project and launch plans." maxLength={4000} /></label>
+          <label>{copy.requirement} *<input name="productRequirement" required maxLength={500} /></label>
+          <label>{copy.message} *<textarea name="message" required rows={3} maxLength={4000} /></label>
           <div className="form-honeypot" aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
-          <button type="submit" className="pill dark-pill">Get a Quote <ArrowUpRight size="1.25rem" /></button>
+          <button type="submit" className="pill dark-pill">{copy.submit} <ArrowUpRight size="1.25rem" /></button>
           {draft && (
             <div className="brief-success">
-              <p role="status">Your draft is ready. Review it in your email app and click Send.</p>
-              <a className="text-link" href={draft.href}>Open email draft <ArrowUpRight size="1.125rem" /></a>
+              <p role="status">{copy.draft}</p>
+              <a className="text-link" href={draft.href}>{copy.open} <ArrowUpRight size="1.125rem" /></a>
               <details>
-                <summary>Copy details for webmail</summary>
-                <textarea aria-label="Inquiry email details" readOnly rows={8} value={draft.details} onFocus={(event) => event.currentTarget.select()} />
+                <summary>{copy.webmail}</summary>
+                <textarea aria-label={copy.webmail} dir="ltr" readOnly rows={8} value={draft.details} onFocus={(event) => event.currentTarget.select()} />
               </details>
             </div>
           )}
-          <p className="fine-print">Required fields are marked *. Your contact details and project information are used to respond to your inquiry.</p>
+          <p className="fine-print">{copy.required}</p>
         </form>
       </div>
     </div>

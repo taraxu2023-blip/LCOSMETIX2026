@@ -1,0 +1,188 @@
+{
+  "language": "Idioma",
+  "menu": "Navegación",
+  "skip": "Ir al contenido",
+  "quote": "Solicitar presupuesto",
+  "navigation": {
+    "home": "Inicio",
+    "product": "Tecnología BOBII BALL",
+    "innovations": "Innovación de producto",
+    "oem": "Soluciones OEM/ODM",
+    "about": "Quiénes somos"
+  },
+  "inquiry": {
+    "title": "Tecnología monodosis y desarrollo cosmético OEM/ODM",
+    "intro": "Cuéntale tu proyecto a nuestro equipo de fabricación y exportación.",
+    "interest": "Me interesa",
+    "name": "Tu nombre",
+    "company": "Empresa",
+    "email": "Correo profesional",
+    "country": "País o región",
+    "product": "Producto",
+    "bobii": "Producto monodosis BOBII BALL",
+    "other": "Otro producto",
+    "concept": "Concepto de producto",
+    "undecided": "Mi propia idea o por decidir",
+    "conceptNote": "La disponibilidad de muestras y los ensayos se evalúan para cada proyecto.",
+    "market": "Mercado objetivo",
+    "quantity": "Volumen de pedido estimado",
+    "requirement": "Requisitos del producto",
+    "message": "Mensaje",
+    "submit": "Solicitar presupuesto",
+    "draft": "El borrador está listo. Revísalo en tu correo y pulsa Enviar.",
+    "open": "Abrir borrador",
+    "webmail": "Copiar datos para el correo web",
+    "required": "Los campos obligatorios llevan *. Usamos tus datos para responder a tu consulta.",
+    "intents": [
+      "Muestras",
+      "Marca propia",
+      "Desarrollo a medida"
+    ]
+  },
+  "packaging": ["Caja y bandeja ajustada","Bandeja de rutina de siete días","Blíster de papel","Tarro expositor","Dispensador de cápsulas Gachapon","Estuche de rutina","Caja de cartón","Tarro de papel","Caja de PVC","Bolsa de aluminio","Tira para colgar","Tarjeta plegable de muestras"],
+  "pages": {
+    "home": {
+      "title": "Envases cosméticos monodosis y desarrollo OEM/ODM | L COSMETIX",
+      "description": "L COSMETIX combina el envase monodosis BOBII BALL con el desarrollo de fórmulas y la coordinación de fabricación para marcas de belleza.",
+      "keywords": [
+        "envases cosméticos monodosis",
+        "L COSMETIX"
+      ],
+      "heading": "Envases cosméticos monodosis y desarrollo OEM/ODM",
+      "introduction": "L COSMETIX combina el envase monodosis BOBII BALL con el desarrollo de fórmulas y la coordinación de fabricación para marcas de belleza.",
+      "sections": [
+        {
+          "heading": "Una cápsula, una dosis",
+          "body": "El formato individual sirve para presentar una cantidad de producto de cuidado, maquillaje o perfumería, con formas y colores adaptables.",
+          "alt": "Cápsulas BOBII BALL con texturas cosméticas"
+        },
+        {
+          "heading": "Una pared de cinco capas",
+          "body": "El PE, las capas adhesivas y el EVOH forman una estructura que ayuda a limitar el paso del oxígeno. La solución se define según la fórmula.",
+          "alt": "Vista de las capas de la cápsula"
+        },
+        {
+          "heading": "Aplicaciones y muestras",
+          "body": "Se estudian sérums, aceites, cremas, bases de maquillaje y perfumes. Indica tu fórmula, el mercado de destino y el volumen previsto."
+        }
+      ]
+    },
+    "product": {
+      "title": "Envase cosmético monodosis BOBII BALL | L COSMETIX",
+      "description": "Explora un envase personalizable para una sola aplicación de cosmético. Consulta las opciones de color, la evaluación de fórmulas y la preparación de muestras.",
+      "keywords": [
+        "envase monodosis para cosméticos",
+        "BOBII BALL"
+      ],
+      "heading": "Envase cosmético monodosis BOBII BALL",
+      "introduction": "Explora un envase personalizable para una sola aplicación de cosmético. Consulta las opciones de color, la evaluación de fórmulas y la preparación de muestras.",
+      "sections": [
+        {
+          "heading": "Compatibilidad de fórmulas",
+          "body": "Evaluamos el envase junto con la fórmula concreta, desde sérums y aceites hasta lociones y cremas.",
+          "alt": "Cápsulas de colores y texturas cosméticas"
+        },
+        {
+          "heading": "Estructura de cinco capas",
+          "body": "La pared PE / adhesivo / EVOH / adhesivo / PE incorpora una capa de barrera al oxígeno. Los materiales y el espesor se determinan para cada proyecto.",
+          "alt": "Despiece de las cinco capas"
+        },
+        {
+          "heading": "Diseño a medida",
+          "body": "La forma, los acabados y la impresión pueden ajustarse a la identidad de la marca.",
+          "alt": "Modelos de envases en distintos colores"
+        },
+        {
+          "heading": "Formato portátil",
+          "body": "El soporte tipo mosquetón permite ver y llevar las cápsulas de forma cómoda.",
+          "alt": "Cápsulas con soporte tipo mosquetón"
+        },
+        {
+          "heading": "Opciones de materiales",
+          "body": "Consulta opciones de materiales reciclables y contenido reciclado posconsumo (PCR). La selección se confirma durante el desarrollo.",
+          "alt": "Envase verde con distintivo PCR"
+        },
+        {
+          "heading": "Documentación de patentes",
+          "body": "Solicita la documentación disponible y consulta el alcance aplicable a tu producto y mercado."
+        }
+      ]
+    },
+    "innovations": {
+      "title": "Innovación de producto y formulación cosmética | L COSMETIX",
+      "description": "Explora conceptos para cuidado de la piel, maquillaje y perfumería, con evaluación de su compatibilidad con envases monodosis.",
+      "keywords": [
+        "conceptos de formulación cosmética",
+        "L COSMETIX"
+      ],
+      "heading": "Innovación de producto y formulación cosmética",
+      "introduction": "Explora conceptos para cuidado de la piel, maquillaje y perfumería, con evaluación de su compatibilidad con envases monodosis.",
+      "sections": [
+        {
+          "heading": "Evaluación de la fórmula",
+          "body": "Los ingredientes, la textura, el uso previsto y el mercado orientan la evaluación de compatibilidad.",
+          "alt": "Texturas de distintos cosméticos"
+        },
+        {
+          "heading": "Conceptos de desarrollo",
+          "body": "Parte de un concepto de formulación o comparte una idea propia para definir envase, muestra y pruebas.",
+          "alt": "Estructura del envase monodosis"
+        },
+        {
+          "heading": "Envases secundarios",
+          "body": "Estudiamos cajas de cartón, tarros de papel y tiras para expositores según la presentación y el canal de venta."
+        }
+      ]
+    },
+    "oem": {
+      "title": "Desarrollo cosmético OEM/ODM | L COSMETIX",
+      "description": "Desarrolla tu gama con L COSMETIX. Coordinamos la formulación, el envase, las muestras y la preparación de fabricación.",
+      "keywords": [
+        "fabricación cosmética OEM ODM",
+        "L COSMETIX"
+      ],
+      "heading": "Desarrollo cosmético OEM/ODM",
+      "introduction": "Desarrolla tu gama con L COSMETIX. Coordinamos la formulación, el envase, las muestras y la preparación de fabricación.",
+      "sections": [
+        {
+          "heading": "Aplicaciones",
+          "body": "Trabajamos sobre proyectos de cuidado facial y corporal, maquillaje y perfumes, según las necesidades de la marca.",
+          "alt": "Envases y texturas cosméticas"
+        },
+        {
+          "heading": "Del proyecto a la muestra",
+          "body": "Comparte el uso, la textura, el mercado y el volumen objetivo. Definimos las pruebas y revisamos muestras antes de preparar la producción."
+        },
+        {
+          "heading": "Fabricación y calidad",
+          "body": "Los plazos, el pedido mínimo y los requisitos de calidad se confirman al evaluar el proyecto.",
+          "alt": "Instalación de fabricación BOBII BALL"
+        }
+      ]
+    },
+    "about": {
+      "title": "Quiénes somos | L COSMETIX",
+      "description": "L COSMETIX conecta investigación, diseño y coordinación de suministro para desarrollar productos de belleza para marcas y socios comerciales.",
+      "keywords": [
+        "cadena de suministro cosmética",
+        "L COSMETIX"
+      ],
+      "heading": "Quiénes somos",
+      "introduction": "L COSMETIX conecta investigación, diseño y coordinación de suministro para desarrollar productos de belleza para marcas y socios comerciales.",
+      "sections": [
+        {
+          "heading": "Desarrollo cosmético",
+          "body": "Desde 2015, vinculamos ingredientes, formulación, envase y fabricación en proyectos de cosmética."
+        },
+        {
+          "heading": "Presencia internacional",
+          "body": "Trabajamos con marcas, importadores, distribuidores y fabricantes OEM en Asia, Europa y Estados Unidos."
+        },
+        {
+          "heading": "Hablemos de tu proyecto",
+          "body": "Describe el producto, el mercado y el tipo de colaboración para que nuestro equipo pueda evaluar tu consulta."
+        }
+      ]
+    }
+  }
+}

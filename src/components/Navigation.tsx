@@ -1,10 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowUpRight, List, X } from "@phosphor-icons/react";
 import { siteNavigation } from "../lib/navigation";
 
-export default function Navigation() {
+export default function Navigation({ languageSwitcher }: { languageSwitcher?: ReactNode }) {
   const [open, setOpen] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
 
@@ -42,6 +42,7 @@ export default function Navigation() {
           ))}
         </nav>
         <div className="header-actions">
+          {languageSwitcher}
           <a href="/#contact" className="pill contact-pill">
             Get a Quote <ArrowUpRight size="1.0625rem" />
           </a>

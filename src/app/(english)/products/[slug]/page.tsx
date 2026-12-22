@@ -1,14 +1,17 @@
+import Navigation from "../../../../components/Navigation";
+import LanguageSwitcher from "../../../../components/LanguageSwitcher";
+import { english } from "../../../../lib/locale-pages";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
-import { getPublishedProducts, getProductBySlug, productHref } from "../../../data/products";
-import { singleDoseMenu } from "../../../lib/navigation";
-import { pageMetadata } from "../../../lib/seo";
-import ColorCollection from "../../../components/ColorCollection";
-import ProjectForm from "../../../components/ProjectForm";
-import Footer from "../../../components/Footer";
-import BobiiPatents from "../../../components/BobiiPatents";
-import ProductBenefits from "../../../components/ProductBenefits";
-import "../../product-benefits.css";
+import { getPublishedProducts, getProductBySlug, productHref } from "../../../../data/products";
+import { singleDoseMenu } from "../../../../lib/navigation";
+import { pageMetadata } from "../../../../lib/seo";
+import ColorCollection from "../../../../components/ColorCollection";
+import ProjectForm from "../../../../components/ProjectForm";
+import Footer from "../../../../components/Footer";
+import BobiiPatents from "../../../../components/BobiiPatents";
+import ProductBenefits from "../../../../components/ProductBenefits";
+import "../../../product-benefits.css";
 
 export const dynamicParams = false;
 export function generateStaticParams() { return getPublishedProducts().map(({ slug }) => ({ slug })); }
@@ -23,6 +26,7 @@ export default async function ProductDetail({ params }: { params: Promise<{ slug
   if (!product) notFound();
   const related = getPublishedProducts().filter((item) => item.id !== product.id);
   return <>
+    <Navigation languageSwitcher={<LanguageSwitcher locale="en" path={productHref(product)} label={english.language} />} />
     <a href="#product-content" className="skip-link">Skip to content</a>
     <main id="top" className="inner-page product-detail">
       <section className="inner-container inner-intro" id="product-content">

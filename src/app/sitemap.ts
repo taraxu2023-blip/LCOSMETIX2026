@@ -1,7 +1,12 @@
 import type { MetadataRoute } from "next";
 import { getPublishedProducts, productHref } from "../data/products";
-import { indexingEnabled, siteUrl } from "../lib/seo";
+import { alternateLanguages, indexingEnabled, siteUrl } from "../lib/seo";
+import { pageLinks } from "../lib/locale-pages";
 export default function sitemap(): MetadataRoute.Sitemap {
-  if (!indexingEnabled || !siteUrl) return [];
-  return ["/", "/about", "/oem-odm", "/single-dose-technology", ...getPublishedProducts().map(productHref)].map((path) => ({ url: `${siteUrl}${path}` }));
+  if (!indexingEnabled) return [];
+  return ["/", "/about", "/oem-odm", "/single-dose-technology", ...getPublishedProducts().map(productHref)]
+    .flatMap((path) => pageLinks(path).map(({ href }) => ({
+      url: siteUrl + href,
+      alternates: { languages: alternateLanguages(path) },
+    })));
 }

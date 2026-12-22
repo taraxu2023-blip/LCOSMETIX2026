@@ -34,7 +34,7 @@
 .company-contact > a { color: var(--ink); display: inline-flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem; }
 .company-contact > span { display: block; }
 .inquiry-reference { font-family: monospace; font-size: 0.75rem; overflow-wrap: anywhere; background: var(--soft); padding: 0.75rem; }
-.form-honeypot { position: absolute; left: -625rem; width: 1px; height: 1px; overflow: hidden; }
+.form-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .form-error { color: #9b3434; font-size: 0.8125rem; line-height: 1.6; }
 .project-form button:disabled { cursor: wait; opacity: 0.6; }
 .project-form[hidden] { display: none; }

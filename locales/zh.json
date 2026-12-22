@@ -1,0 +1,188 @@
+{
+  "language": "语言",
+  "menu": "网站导航",
+  "skip": "跳到正文",
+  "quote": "获取报价",
+  "navigation": {
+    "home": "首页",
+    "product": "BOBII BALL 技术",
+    "innovations": "产品创新",
+    "oem": "OEM/ODM 服务",
+    "about": "关于我们"
+  },
+  "inquiry": {
+    "title": "化妆品次抛技术、配方研发及 OEM/ODM 服务",
+    "intro": "请向我们的制造和出口团队介绍您的项目。",
+    "interest": "您感兴趣的合作",
+    "name": "姓名",
+    "company": "公司",
+    "email": "工作邮箱",
+    "country": "国家或地区",
+    "product": "产品",
+    "bobii": "BOBII BALL 次抛产品",
+    "other": "其他产品",
+    "concept": "产品概念",
+    "undecided": "讨论我的想法／尚未确定",
+    "conceptNote": "样品供应及所需验证会按项目评估。",
+    "market": "目标市场",
+    "quantity": "预计订单量",
+    "requirement": "产品需求",
+    "message": "留言",
+    "submit": "获取报价",
+    "draft": "邮件草稿已生成。请在邮件应用中核对内容并点击发送。",
+    "open": "打开邮件草稿",
+    "webmail": "复制内容到网页邮箱",
+    "required": "带 * 的字段为必填项。联系方式和项目信息用于回复您的咨询。",
+    "intents": [
+      "样品",
+      "自有品牌",
+      "定制开发"
+    ]
+  },
+  "packaging": ["纸盒与内托","七天护理托盘","纸质泡罩套装","胶囊展示罐","次抛扭蛋机","护理礼盒","卡纸盒","纸罐","PVC 盒","铝箔袋","吊挂条","折叠试用卡"],
+  "pages": {
+    "home": {
+      "title": "化妆品次抛包装与 OEM/ODM 开发 | L COSMETIX",
+      "description": "L COSMETIX 将 BOBII BALL 次抛容器、化妆品配方开发和生产协调结合起来，服务于美容品牌的产品项目。",
+      "keywords": [
+        "化妆品次抛包装",
+        "L COSMETIX"
+      ],
+      "heading": "化妆品次抛包装与 OEM/ODM 开发",
+      "introduction": "L COSMETIX 将 BOBII BALL 次抛容器、化妆品配方开发和生产协调结合起来，服务于美容品牌的产品项目。",
+      "sections": [
+        {
+          "heading": "认识 BOBII BALL",
+          "body": "单剂量包装适用于一次用量的护肤、彩妆或香氛产品，形状、颜色和呈现方式可随项目讨论。",
+          "alt": "BOBII BALL 次抛胶囊及不同化妆品质地"
+        },
+        {
+          "heading": "五层复合结构",
+          "body": "容器壁由 PE、粘结层和 EVOH 组成，有助于减少氧气透过。具体材料和结构需结合配方评估。",
+          "alt": "BOBII BALL 胶囊五层结构分解图"
+        },
+        {
+          "heading": "应用与样品",
+          "body": "可讨论精华、精油、乳霜、粉底和香水等用途。询盘时可提供配方类型、目标市场和预计数量。"
+        }
+      ]
+    },
+    "product": {
+      "title": "BOBII BALL 化妆品次抛容器 | L COSMETIX",
+      "description": "BOBII BALL 是可定制的单剂量包装。可讨论容器造型、配色、配方兼容性和样品开发。",
+      "keywords": [
+        "化妆品单剂量容器",
+        "BOBII BALL"
+      ],
+      "heading": "BOBII BALL 化妆品次抛容器",
+      "introduction": "BOBII BALL 是可定制的单剂量包装。可讨论容器造型、配色、配方兼容性和样品开发。",
+      "sections": [
+        {
+          "heading": "配方兼容性",
+          "body": "可根据实际配方评估容器对精华、油类、乳液、膏霜等质地的适用性。",
+          "alt": "不同颜色的次抛胶囊与化妆品质地"
+        },
+        {
+          "heading": "五层容器壁",
+          "body": "PE／粘结层／EVOH／粘结层／PE 构成容器壁，EVOH 提供氧气阻隔。材料级别与厚度在开发阶段确认。",
+          "alt": "次抛容器的五层复合结构"
+        },
+        {
+          "heading": "定制外观",
+          "body": "可以按品牌需求讨论外形、颜色、表面效果和印刷。",
+          "alt": "多种次抛容器形状与配色方案"
+        },
+        {
+          "heading": "便携设计",
+          "body": "挂扣式收纳架方便携带和辨认不同胶囊。",
+          "alt": "挂扣收纳架中的便携式次抛胶囊"
+        },
+        {
+          "heading": "材料选项",
+          "body": "可按项目讨论可回收材料与消费后再生材料（PCR）选项。最终材料选择需要结合配方、设计和开发验证。",
+          "alt": "带有 PCR 标识的绿色 BOBII BALL 胶囊"
+        },
+        {
+          "heading": "专利资料",
+          "body": "可向团队咨询目标产品及销售市场相关的专利资料与适用范围。"
+        }
+      ]
+    },
+    "innovations": {
+      "title": "产品创新与化妆品配方概念 | L COSMETIX",
+      "description": "探索护肤、彩妆和香氛产品的配方思路，并评估配方与次抛包装的组合。",
+      "keywords": [
+        "化妆品配方概念",
+        "L COSMETIX"
+      ],
+      "heading": "产品创新与化妆品配方概念",
+      "introduction": "探索护肤、彩妆和香氛产品的配方思路，并评估配方与次抛包装的组合。",
+      "sections": [
+        {
+          "heading": "配方兼容性",
+          "body": "精华和精油、乳霜和乳液、彩妆和防晒、含酒精或不含酒精的香氛都可以按项目评估。",
+          "alt": "不同化妆品的质地"
+        },
+        {
+          "heading": "开发概念",
+          "body": "可选择现有概念，也可提出自有产品想法，再讨论包装形式、样品和验证项目。",
+          "alt": "单剂量包装的复合结构"
+        },
+        {
+          "heading": "外包装形式",
+          "body": "根据陈列和渠道，讨论纸盒、纸罐、吊挂条等外包装形式。"
+        }
+      ]
+    },
+    "oem": {
+      "title": "化妆品 OEM/ODM 与配方开发 | L COSMETIX",
+      "description": "L COSMETIX 为美容品牌协调配方、次抛包装、打样和生产准备，根据项目需求确认开发范围。",
+      "keywords": [
+        "化妆品 OEM ODM 代工",
+        "L COSMETIX"
+      ],
+      "heading": "化妆品 OEM/ODM 与配方开发",
+      "introduction": "L COSMETIX 为美容品牌协调配方、次抛包装、打样和生产准备，根据项目需求确认开发范围。",
+      "sections": [
+        {
+          "heading": "应用方向",
+          "body": "可讨论面部护理、身体护理、彩妆和香氛等产品方向，结合目标市场确定包装与配方。",
+          "alt": "次抛包装与化妆品质地"
+        },
+        {
+          "heading": "从需求到样品",
+          "body": "提供产品用途、质地、目标市场与计划数量，便于团队确定配方、包装与验证计划。"
+        },
+        {
+          "heading": "生产协调",
+          "body": "起订量、交付周期和质量要求由团队根据具体项目确定。",
+          "alt": "BOBII BALL 制造基地"
+        }
+      ]
+    },
+    "about": {
+      "title": "关于 L COSMETIX | L COSMETIX",
+      "description": "L COSMETIX 以研发为基础，整合化妆品原料、配方、包装和制造，服务于品牌方的产品开发。",
+      "keywords": [
+        "化妆品供应链",
+        "L COSMETIX"
+      ],
+      "heading": "关于 L COSMETIX",
+      "introduction": "L COSMETIX 以研发为基础，整合化妆品原料、配方、包装和制造，服务于品牌方的产品开发。",
+      "sections": [
+        {
+          "heading": "公司与业务",
+          "body": "团队自 2015 年起开展美容产品项目，协调研发、设计、供应和生产环节。"
+        },
+        {
+          "heading": "跨市场合作",
+          "body": "团队与亚洲、欧洲和美国的美妆品牌、进口商、经销商及 OEM 制造商合作。"
+        },
+        {
+          "heading": "联系团队",
+          "body": "请介绍产品用途、营销市场和所需服务，让团队评估可行的合作方式。"
+        }
+      ]
+    }
+  }
+}

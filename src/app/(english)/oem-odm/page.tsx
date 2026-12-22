@@ -1,14 +1,17 @@
+import Navigation from "../../../components/Navigation";
+import LanguageSwitcher from "../../../components/LanguageSwitcher";
+import { english } from "../../../lib/locale-pages";
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
-import Footer from "../../components/Footer";
-import ProjectForm from "../../components/ProjectForm";
-import ProjectSpecifications from "../../components/ProjectSpecifications";
-import OemCapabilities from "../../components/OemCapabilities";
-import { oemOdmServices, projectApproach } from "../../data/company-profile";
-import { getProductById } from "../../data/products";
-import { getPublishedConceptCollections } from "../../data/concepts";
-import { pageSeo } from "../../data/seo";
-import { productConceptsHref } from "../../lib/navigation";
-import { pageMetadata } from "../../lib/seo";
+import Footer from "../../../components/Footer";
+import ProjectForm from "../../../components/ProjectForm";
+import ProjectSpecifications from "../../../components/ProjectSpecifications";
+import OemCapabilities from "../../../components/OemCapabilities";
+import { oemOdmServices, projectApproach } from "../../../data/company-profile";
+import { getProductById } from "../../../data/products";
+import { getPublishedConceptCollections } from "../../../data/concepts";
+import { pageSeo } from "../../../data/seo";
+import { productConceptsHref } from "../../../lib/navigation";
+import { pageMetadata } from "../../../lib/seo";
 import "./oem-odm.css";
 
 export const metadata = pageMetadata(pageSeo.oemOdm, "/oem-odm");
@@ -19,6 +22,7 @@ export default function OemOdm() {
   const conceptCount = collections.reduce((total, collection) => total + collection.productNames.length, 0);
 
   return <>
+    <Navigation languageSwitcher={<LanguageSwitcher locale="en" path={"/oem-odm"} label={english.language} />} />
     <a href="#oem-content" className="skip-link">Skip to content</a>
     <main id="top" className="inner-page oem-page">
       <section className="inner-container inner-intro" id="oem-content">

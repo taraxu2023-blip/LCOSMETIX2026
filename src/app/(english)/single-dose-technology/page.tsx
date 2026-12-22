@@ -1,17 +1,20 @@
+import Navigation from "../../../components/Navigation";
+import LanguageSwitcher from "../../../components/LanguageSwitcher";
+import { english } from "../../../lib/locale-pages";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
-import Footer from "../../components/Footer";
-import ProjectForm from "../../components/ProjectForm";
-import ConceptLibrary from "../../components/ConceptLibrary";
-import SecondaryPackaging from "../../components/SecondaryPackaging";
-import { productInnovationsCopy } from "../../data/innovations";
-import { getProductById, productHref } from "../../data/products";
-import { pageSeo } from "../../data/seo";
-import { technologyCompatibilityCopy, technologyCompatibilityMedia } from "../../data/technology";
-import { pageMetadata } from "../../lib/seo";
+import Footer from "../../../components/Footer";
+import ProjectForm from "../../../components/ProjectForm";
+import ConceptLibrary from "../../../components/ConceptLibrary";
+import SecondaryPackaging from "../../../components/SecondaryPackaging";
+import { productInnovationsCopy } from "../../../data/innovations";
+import { getProductById, productHref } from "../../../data/products";
+import { pageSeo } from "../../../data/seo";
+import { technologyCompatibilityCopy, technologyCompatibilityMedia } from "../../../data/technology";
+import { pageMetadata } from "../../../lib/seo";
 import "./single-dose-technology.css";
-import "../concepts.css";
-import "../secondary-packaging.css";
+import "../../concepts.css";
+import "../../secondary-packaging.css";
 
 export const metadata = pageMetadata(pageSeo.productInnovations, "/single-dose-technology");
 
@@ -20,6 +23,7 @@ export default function SingleDoseTechnology() {
   if (!product) notFound();
 
   return <>
+    <Navigation languageSwitcher={<LanguageSwitcher locale="en" path={"/single-dose-technology"} label={english.language} />} />
     <a href="#technology-content" className="skip-link">Skip to content</a>
     <main id="top" className="inner-page single-dose-page">
       <section className="inner-container inner-intro" id="technology-content">

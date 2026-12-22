@@ -1,23 +1,31 @@
+import Navigation from "../../components/Navigation";
+import LanguageSwitcher from "../../components/LanguageSwitcher";
+import { english } from "../../lib/locale-pages";
+import { pageSeo } from "../../data/seo";
+import { pageMetadata } from "../../lib/seo";
 import {
   ArrowDownRight,
   ArrowUpRight,
   Plus,
 } from "@phosphor-icons/react/dist/ssr";
-import CapsulePlayground from "../components/CapsulePlayground";
-import ColorCollection from "../components/ColorCollection";
-import ProjectForm from "../components/ProjectForm";
-import ScrollVideo from "../components/ScrollVideo";
-import { getPublishedProducts } from "../data/products";
-import { homepageMedia } from "../data/media";
-import { technologyCompatibilityMedia } from "../data/technology";
-import LatestNews from "../components/LatestNews";
-import Footer from "../components/Footer";
-import "./latest-news.css";
+import CapsulePlayground from "../../components/CapsulePlayground";
+import ColorCollection from "../../components/ColorCollection";
+import ProjectForm from "../../components/ProjectForm";
+import ScrollVideo from "../../components/ScrollVideo";
+import { getPublishedProducts } from "../../data/products";
+import { homepageMedia } from "../../data/media";
+import { technologyCompatibilityMedia } from "../../data/technology";
+import LatestNews from "../../components/LatestNews";
+import Footer from "../../components/Footer";
+import "../latest-news.css";
+
+export const metadata = pageMetadata(pageSeo.home, "/");
 
 export default function Home() {
   const product = getPublishedProducts()[0];
   return (
     <>
+    <Navigation languageSwitcher={<LanguageSwitcher locale="en" path={"/"} label={english.language} />} />
       <a href="#capsules" className="skip-link">
         Skip to content
       </a>

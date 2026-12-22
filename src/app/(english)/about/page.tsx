@@ -1,13 +1,16 @@
+import Navigation from "../../../components/Navigation";
+import LanguageSwitcher from "../../../components/LanguageSwitcher";
+import { english } from "../../../lib/locale-pages";
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
-import Footer from "../../components/Footer";
-import CompanyMap from "../../components/CompanyMap";
-import { company } from "../../data/company";
-import { aboutProfile } from "../../data/about-profile";
-import { aboutMedia } from "../../data/about-media";
-import { companyMilestones } from "../../data/company-milestones";
-import { pageSeo } from "../../data/seo";
-import { pageMetadata } from "../../lib/seo";
-import { getPublishedProducts, productHref } from "../../data/products";
+import Footer from "../../../components/Footer";
+import CompanyMap from "../../../components/CompanyMap";
+import { company } from "../../../data/company";
+import { aboutProfile } from "../../../data/about-profile";
+import { aboutMedia } from "../../../data/about-media";
+import { companyMilestones } from "../../../data/company-milestones";
+import { pageSeo } from "../../../data/seo";
+import { pageMetadata } from "../../../lib/seo";
+import { getPublishedProducts, productHref } from "../../../data/products";
 import "./about-content.css";
 import "./about-editorial.css";
 
@@ -16,6 +19,7 @@ export const metadata = pageMetadata(pageSeo.about, "/about");
 export default function About() {
   const product = getPublishedProducts()[0];
   return <>
+    <Navigation languageSwitcher={<LanguageSwitcher locale="en" path={"/about"} label={english.language} />} />
     <a href="#about-content" className="skip-link">Skip to content</a>
     <main id="top" className="inner-page about-page">
       <section className="inner-container inner-intro" id="about-content">

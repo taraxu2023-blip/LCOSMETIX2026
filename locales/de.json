@@ -1,0 +1,188 @@
+{
+  "language": "Sprache",
+  "menu": "Navigation",
+  "skip": "Zum Inhalt",
+  "quote": "Angebot anfragen",
+  "navigation": {
+    "home": "Startseite",
+    "product": "BOBII BALL Technologie",
+    "innovations": "Produktinnovationen",
+    "oem": "OEM/ODM-Lösungen",
+    "about": "Über uns"
+  },
+  "inquiry": {
+    "title": "Einzeldosis-Technologie und Kosmetikentwicklung für OEM/ODM",
+    "intro": "Beschreiben Sie Ihrem Fertigungs- und Exportteam Ihr Vorhaben.",
+    "interest": "Ich interessiere mich für",
+    "name": "Ihr Name",
+    "company": "Unternehmen",
+    "email": "Geschäftliche E-Mail-Adresse",
+    "country": "Land oder Region",
+    "product": "Produkt",
+    "bobii": "BOBII BALL Einzeldosis-Produkt",
+    "other": "Anderes Produkt",
+    "concept": "Produktkonzept",
+    "undecided": "Eigene Idee oder noch offen",
+    "conceptNote": "Musterverfügbarkeit und Prüfungen werden für jedes Projekt geklärt.",
+    "market": "Zielmarkt",
+    "quantity": "Geschätzte Bestellmenge",
+    "requirement": "Produktanforderungen",
+    "message": "Nachricht",
+    "submit": "Angebot anfragen",
+    "draft": "Der Entwurf ist bereit. Prüfen Sie ihn in Ihrem E-Mail-Programm und senden Sie ihn ab.",
+    "open": "E-Mail-Entwurf öffnen",
+    "webmail": "Daten für Webmail kopieren",
+    "required": "Pflichtfelder sind mit * gekennzeichnet. Ihre Angaben dienen der Beantwortung Ihrer Anfrage.",
+    "intents": [
+      "Muster",
+      "Eigenmarke",
+      "Individuelle Entwicklung"
+    ]
+  },
+  "packaging": ["Karton mit passender Einlage","Sieben-Tage-Routine-Tablett","Papierblister-Set","Kapsel-Displaydose","Gachapon-Kapselautomat","Routine-Set","Faltschachtel","Papierdose","PVC-Box","Aluminiumfolienbeutel","Hängestreifen","Faltbare Musterkarte"],
+  "pages": {
+    "home": {
+      "title": "Einzeldosis-Kosmetikverpackungen und OEM/ODM | L COSMETIX",
+      "description": "L COSMETIX verbindet Einzeldosis-Behälter von BOBII BALL mit Formulierungsentwicklung und Fertigungskoordination für Kosmetikmarken.",
+      "keywords": [
+        "Einzeldosis-Kosmetikverpackung",
+        "L COSMETIX"
+      ],
+      "heading": "Einzeldosis-Kosmetikverpackungen und OEM/ODM",
+      "introduction": "L COSMETIX verbindet Einzeldosis-Behälter von BOBII BALL mit Formulierungsentwicklung und Fertigungskoordination für Kosmetikmarken.",
+      "sections": [
+        {
+          "heading": "BOBII BALL kennenlernen",
+          "body": "Eine einzelne Kapsel für Hautpflege, Make-up oder Duft. Form und Farbe werden auf das Vorhaben abgestimmt.",
+          "alt": "BOBII BALL Kapseln und kosmetische Texturen"
+        },
+        {
+          "heading": "Fünfschichtiger Aufbau",
+          "body": "Die Kombination aus PE, Haftschichten und EVOH hilft, den Sauerstoffdurchtritt zu begrenzen. Der Aufbau wird auf die Formulierung abgestimmt.",
+          "alt": "Explosionsansicht der Kapsel"
+        },
+        {
+          "heading": "Anwendungen und Muster",
+          "body": "Seren, Öle, Cremes, Foundation und Parfüm sind mögliche Anwendungen. Nennen Sie uns Ihre Formulierung, den Zielmarkt und die geplante Menge."
+        }
+      ]
+    },
+    "product": {
+      "title": "BOBII BALL Einzeldosisbehälter für Kosmetik | L COSMETIX",
+      "description": "Entdecken Sie einen anpassbaren Einzeldosisbehälter. L COSMETIX prüft mit Ihnen Formulierung, Farbe, Verpackungsdesign und Muster.",
+      "keywords": [
+        "Einzeldosisbehälter für Kosmetik",
+        "BOBII BALL"
+      ],
+      "heading": "BOBII BALL Einzeldosisbehälter für Kosmetik",
+      "introduction": "Entdecken Sie einen anpassbaren Einzeldosisbehälter. L COSMETIX prüft mit Ihnen Formulierung, Farbe, Verpackungsdesign und Muster.",
+      "sections": [
+        {
+          "heading": "Formulierungskompatibilität",
+          "body": "Die Eignung wird mit Ihrer konkreten Rezeptur geprüft, etwa für Seren, Öle, Lotionen oder Cremes.",
+          "alt": "Farbige Kapseln mit unterschiedlichen Texturen"
+        },
+        {
+          "heading": "Fünf Schichten",
+          "body": "PE, Haftschichten und eine EVOH-Sauerstoffbarriere bilden die Behälterwand. Material und Wanddicke werden im Projekt festgelegt.",
+          "alt": "Fünf Schichten der Kapselhülle"
+        },
+        {
+          "heading": "Individuelle Gestaltung",
+          "body": "Form, Farbe, Oberfläche und Druck lassen sich auf Ihre Marke abstimmen.",
+          "alt": "Farb- und Formvarianten der Einzeldosisbehälter"
+        },
+        {
+          "heading": "Unterwegs einsetzbar",
+          "body": "Ein Halter in Karabinerform hält die Kapseln sichtbar und leicht zugänglich.",
+          "alt": "Kapseln in Haltern in Karabinerform"
+        },
+        {
+          "heading": "Materialoptionen",
+          "body": "Recyclingfähige Materialien und Post-Consumer-Rezyklat (PCR) können geprüft werden. Die Auswahl hängt vom Projekt ab.",
+          "alt": "Grüne Kapsel mit PCR-Kennzeichen"
+        },
+        {
+          "heading": "Patentdokumentation",
+          "body": "Fragen Sie nach Dokumenten und dem für Ihr Produkt und Ihren Zielmarkt relevanten Geltungsbereich."
+        }
+      ]
+    },
+    "innovations": {
+      "title": "Produktinnovationen und Formulierungskonzepte | L COSMETIX",
+      "description": "Entdecken Sie kosmetische Anwendungen für Einzeldosisbehälter in Hautpflege, Make-up und Parfümerie.",
+      "keywords": [
+        "kosmetische Formulierungskonzepte",
+        "L COSMETIX"
+      ],
+      "heading": "Produktinnovationen und Formulierungskonzepte",
+      "introduction": "Entdecken Sie kosmetische Anwendungen für Einzeldosisbehälter in Hautpflege, Make-up und Parfümerie.",
+      "sections": [
+        {
+          "heading": "Prüfung der Kompatibilität",
+          "body": "Inhaltsstoffe, Konsistenz, Verwendungszweck und Zielmarkt bestimmen die Eignungsprüfung.",
+          "alt": "Unterschiedliche kosmetische Texturen"
+        },
+        {
+          "heading": "Entwicklungskonzepte",
+          "body": "Wir klären mit Ihnen, welches Muster und welche Prüfungen bei einem bestehenden Konzept oder Ihrem eigenen Briefing sinnvoll sind.",
+          "alt": "Struktur des Einzeldosisbehälters"
+        },
+        {
+          "heading": "Sekundärverpackungen",
+          "body": "Je nach Vertriebsweg kommen Faltschachteln, Papierdosen und Hängestreifen infrage."
+        }
+      ]
+    },
+    "oem": {
+      "title": "Kosmetikentwicklung und Fertigung für OEM/ODM | L COSMETIX",
+      "description": "L COSMETIX koordiniert Formulierung, Verpackung, Bemusterung und Fertigungsvorbereitung für Ihre Kosmetikmarke.",
+      "keywords": [
+        "Kosmetikhersteller OEM ODM",
+        "L COSMETIX"
+      ],
+      "heading": "Kosmetikentwicklung und Fertigung für OEM/ODM",
+      "introduction": "L COSMETIX koordiniert Formulierung, Verpackung, Bemusterung und Fertigungsvorbereitung für Ihre Kosmetikmarke.",
+      "sections": [
+        {
+          "heading": "Anwendungsbereiche",
+          "body": "Mögliche Projekte umfassen Gesichts- und Körperpflege, Make-up und Duftprodukte.",
+          "alt": "Kapseln und kosmetische Texturen"
+        },
+        {
+          "heading": "Vom Briefing zum Muster",
+          "body": "Teilen Sie uns Verwendungszweck, Textur, Zielmarkt und gewünschte Menge mit. Formulierung, Verpackung und Prüfung werden im Projekt abgestimmt."
+        },
+        {
+          "heading": "Fertigung und Qualität",
+          "body": "Mindestbestellmenge, Lieferzeit und Qualitätsanforderungen werden für jedes Projekt bestätigt.",
+          "alt": "BOBII BALL Fertigungsstandort"
+        }
+      ]
+    },
+    "about": {
+      "title": "L COSMETIX und die Kosmetik-Lieferkette | L COSMETIX",
+      "description": "L COSMETIX verbindet Forschung, Design und Lieferkettenkoordination für die Entwicklung von Kosmetikprodukten.",
+      "keywords": [
+        "Kosmetik-Lieferkette",
+        "L COSMETIX"
+      ],
+      "heading": "L COSMETIX und die Kosmetik-Lieferkette",
+      "introduction": "L COSMETIX verbindet Forschung, Design und Lieferkettenkoordination für die Entwicklung von Kosmetikprodukten.",
+      "sections": [
+        {
+          "heading": "Unsere Arbeit",
+          "body": "Seit 2015 verbinden wir Inhaltsstoffe, Formulierungsentwicklung, Verpackung und Fertigung für Kosmetikprojekte."
+        },
+        {
+          "heading": "Internationale Zusammenarbeit",
+          "body": "Wir arbeiten mit Marken, Importeuren, Händlern und OEM-Herstellern in Asien, Europa und den USA."
+        },
+        {
+          "heading": "Projektanfragen",
+          "body": "Beschreiben Sie Ihr Produkt, den Zielmarkt und die gewünschte Zusammenarbeit, damit unser Team Ihre Anfrage prüfen kann."
+        }
+      ]
+    }
+  }
+}

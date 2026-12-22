@@ -1,0 +1,188 @@
+{
+  "language": "Bahasa",
+  "menu": "Navigasi laman",
+  "skip": "Ke kandungan",
+  "quote": "Minta sebut harga",
+  "navigation": {
+    "home": "Utama",
+    "product": "Teknologi BOBII BALL",
+    "innovations": "Inovasi produk",
+    "oem": "Penyelesaian OEM/ODM",
+    "about": "Tentang kami"
+  },
+  "inquiry": {
+    "title": "Teknologi dos tunggal dan pembangunan kosmetik OEM/ODM",
+    "intro": "Kongsikan projek anda dengan pasukan pembuatan dan eksport kami.",
+    "interest": "Saya berminat dengan",
+    "name": "Nama anda",
+    "company": "Syarikat",
+    "email": "E-mel kerja",
+    "country": "Negara atau wilayah",
+    "product": "Produk",
+    "bobii": "Produk dos tunggal BOBII BALL",
+    "other": "Produk lain",
+    "concept": "Konsep produk",
+    "undecided": "Idea sendiri atau belum pasti",
+    "conceptNote": "Ketersediaan sampel dan keperluan ujian dinilai bagi setiap projek.",
+    "market": "Pasaran sasaran",
+    "quantity": "Anggaran kuantiti pesanan",
+    "requirement": "Keperluan produk",
+    "message": "Mesej",
+    "submit": "Minta sebut harga",
+    "draft": "Draf anda telah disediakan. Semak dalam aplikasi e-mel dan tekan Hantar.",
+    "open": "Buka draf e-mel",
+    "webmail": "Salin butiran untuk e-mel web",
+    "required": "Medan wajib bertanda *. Maklumat anda digunakan untuk menjawab pertanyaan ini.",
+    "intents": [
+      "Sampel",
+      "Jenama sendiri",
+      "Pembangunan tersuai"
+    ]
+  },
+  "packaging": ["Kotak kadbod dan dulang khas","Dulang rutin tujuh hari","Set lepuh kertas","Balang paparan kapsul","Mesin kapsul Gachapon","Kit rutin","Kotak kadbod","Balang kertas","Kotak PVC","Beg kerajang aluminium","Pek jalur gantung","Kad sampel lipat"],
+  "pages": {
+    "home": {
+      "title": "Pembungkusan kosmetik dos tunggal dan OEM/ODM | L COSMETIX",
+      "description": "L COSMETIX menggabungkan bekas dos tunggal BOBII BALL, pembangunan formulasi dan penyelarasan pembuatan untuk jenama kecantikan.",
+      "keywords": [
+        "pembungkusan kosmetik dos tunggal",
+        "L COSMETIX"
+      ],
+      "heading": "Pembungkusan kosmetik dos tunggal dan OEM/ODM",
+      "introduction": "L COSMETIX menggabungkan bekas dos tunggal BOBII BALL, pembangunan formulasi dan penyelarasan pembuatan untuk jenama kecantikan.",
+      "sections": [
+        {
+          "heading": "Kenali BOBII BALL",
+          "body": "Setiap kapsul memuatkan satu dos produk penjagaan kulit, solekan atau wangian. Bentuk dan warna boleh dibincangkan mengikut projek.",
+          "alt": "Kapsul BOBII BALL dan tekstur kosmetik"
+        },
+        {
+          "heading": "Struktur lima lapisan",
+          "body": "Dinding daripada PE, lapisan pengikat dan EVOH membantu mengehadkan penembusan oksigen. Struktur ditentukan mengikut formulasi.",
+          "alt": "Rajah pecahan struktur kapsul"
+        },
+        {
+          "heading": "Aplikasi dan sampel",
+          "body": "Serum, minyak, krim, alas bedak dan minyak wangi boleh dinilai. Nyatakan jenis formulasi, pasaran dan anggaran kuantiti."
+        }
+      ]
+    },
+    "product": {
+      "title": "Bekas kosmetik dos tunggal BOBII BALL | L COSMETIX",
+      "description": "Terokai bekas satu dos yang boleh disesuaikan. Bincangkan warna, bentuk, keserasian formulasi dan sampel dengan L COSMETIX.",
+      "keywords": [
+        "bekas kosmetik sekali guna",
+        "BOBII BALL"
+      ],
+      "heading": "Bekas kosmetik dos tunggal BOBII BALL",
+      "introduction": "Terokai bekas satu dos yang boleh disesuaikan. Bincangkan warna, bentuk, keserasian formulasi dan sampel dengan L COSMETIX.",
+      "sections": [
+        {
+          "heading": "Keserasian formulasi",
+          "body": "Bekas dinilai dengan formulasi sebenar anda, termasuk serum, minyak, losen atau krim.",
+          "alt": "Kapsul berwarna dan pelbagai tekstur kosmetik"
+        },
+        {
+          "heading": "Dinding lima lapisan",
+          "body": "Susunan PE, pelekat, EVOH, pelekat dan PE merangkumi lapisan penghalang oksigen. Bahan dan ketebalan ditentukan semasa pembangunan.",
+          "alt": "Lima lapisan dinding kapsul"
+        },
+        {
+          "heading": "Reka bentuk tersuai",
+          "body": "Bentuk, warna, kemasan dan cetakan boleh dikaji agar selaras dengan identiti jenama.",
+          "alt": "Contoh bekas dengan pelbagai bentuk dan warna"
+        },
+        {
+          "heading": "Format mudah dibawa",
+          "body": "Pemegang jenis karabiner memudahkan kapsul untuk dibawa dan dikenal pasti.",
+          "alt": "Kapsul dalam pemegang karabiner"
+        },
+        {
+          "heading": "Pilihan bahan",
+          "body": "Bahan yang boleh dikitar semula dan kandungan kitar semula selepas penggunaan (PCR) boleh dibincangkan berdasarkan keperluan projek.",
+          "alt": "Kapsul hijau dengan tanda PCR"
+        },
+        {
+          "heading": "Dokumen paten",
+          "body": "Hubungi pasukan kami untuk mendapatkan dokumen dan skop yang berkaitan dengan produk dan pasaran sasaran."
+        }
+      ]
+    },
+    "innovations": {
+      "title": "Inovasi produk dan konsep formulasi kosmetik | L COSMETIX",
+      "description": "Terokai konsep penjagaan kulit, solekan dan wangian serta kaji keserasiannya dengan pembungkusan dos tunggal.",
+      "keywords": [
+        "konsep formulasi kosmetik",
+        "L COSMETIX"
+      ],
+      "heading": "Inovasi produk dan konsep formulasi kosmetik",
+      "introduction": "Terokai konsep penjagaan kulit, solekan dan wangian serta kaji keserasiannya dengan pembungkusan dos tunggal.",
+      "sections": [
+        {
+          "heading": "Penilaian keserasian",
+          "body": "Bahan, tekstur, cara penggunaan dan pasaran mempengaruhi penilaian bagi serum, krim, alas bedak atau wangian.",
+          "alt": "Pelbagai tekstur kosmetik"
+        },
+        {
+          "heading": "Konsep pembangunan",
+          "body": "Pilih konsep atau kongsi idea anda untuk menentukan format pembungkusan, sampel dan ujian.",
+          "alt": "Struktur bekas dos tunggal"
+        },
+        {
+          "heading": "Pembungkusan sekunder",
+          "body": "Kotak kadbod, balang kertas dan jalur gantung boleh dikaji mengikut saluran jualan dan cara paparan."
+        }
+      ]
+    },
+    "oem": {
+      "title": "Pembangunan dan pembuatan kosmetik OEM/ODM | L COSMETIX",
+      "description": "L COSMETIX menyelaras formulasi, pembungkusan, penyediaan sampel dan persediaan pengeluaran untuk jenama kecantikan.",
+      "keywords": [
+        "pembuatan kosmetik OEM ODM",
+        "L COSMETIX"
+      ],
+      "heading": "Pembangunan dan pembuatan kosmetik OEM/ODM",
+      "introduction": "L COSMETIX menyelaras formulasi, pembungkusan, penyediaan sampel dan persediaan pengeluaran untuk jenama kecantikan.",
+      "sections": [
+        {
+          "heading": "Bidang aplikasi",
+          "body": "Kami mengkaji projek penjagaan wajah dan badan, solekan dan wangian berdasarkan keperluan jenama.",
+          "alt": "Kapsul dan tekstur kosmetik"
+        },
+        {
+          "heading": "Daripada ringkasan projek kepada sampel",
+          "body": "Kongsikan penggunaan, tekstur, pasaran dan kuantiti sasaran. Pasukan kami akan menyemak formulasi, pembungkusan dan ujian yang berkaitan."
+        },
+        {
+          "heading": "Pembuatan dan kualiti",
+          "body": "Kuantiti pesanan minimum, tempoh penghantaran dan keperluan kualiti disahkan mengikut butiran projek.",
+          "alt": "Tapak pembuatan BOBII BALL"
+        }
+      ]
+    },
+    "about": {
+      "title": "Tentang L COSMETIX | L COSMETIX",
+      "description": "L COSMETIX menghubungkan penyelidikan, reka bentuk dan penyelarasan rantaian bekalan untuk pembangunan produk jenama kecantikan.",
+      "keywords": [
+        "rantaian bekalan kosmetik",
+        "L COSMETIX"
+      ],
+      "heading": "Tentang L COSMETIX",
+      "introduction": "L COSMETIX menghubungkan penyelidikan, reka bentuk dan penyelarasan rantaian bekalan untuk pembangunan produk jenama kecantikan.",
+      "sections": [
+        {
+          "heading": "Peranan kami",
+          "body": "Sejak 2015, kami menyokong projek kosmetik dengan penyelarasan bahan, formulasi, pembungkusan dan pembuatan."
+        },
+        {
+          "heading": "Kerjasama antarabangsa",
+          "body": "Kami bekerjasama dengan jenama, pengimport, pengedar dan pengeluar OEM di Asia, Eropah dan Amerika Syarikat."
+        },
+        {
+          "heading": "Hubungi pasukan kami",
+          "body": "Nyatakan produk, pasaran dan bentuk kerjasama yang diperlukan supaya pasukan kami dapat menilai projek anda."
+        }
+      ]
+    }
+  }
+}
