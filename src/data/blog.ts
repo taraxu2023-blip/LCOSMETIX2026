@@ -4,7 +4,7 @@ type BlogSection = {
   points?: string[];
 };
 
-type BlogArticle = {
+export type BlogArticle = {
   slug: string;
   title: string;
   description: string;
@@ -172,6 +172,8 @@ export function getBlogArticle(slug: string) {
   return blogArticles.find((article) => article.slug === slug);
 }
 
-export function articleDate(value: string) {
-  return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(value));
+export const blogPaths = [blogPath, ...blogArticles.map(articlePath)];
+
+export function articleDate(value: string, language: string) {
+  return new Intl.DateTimeFormat(language === "en" ? "en-GB" : language, { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(value));
 }

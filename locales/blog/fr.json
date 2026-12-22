@@ -1,0 +1,130 @@
+{
+  "title": "Blog sur les emballages cosmétiques unidoses",
+  "heading": "Blog des emballages unidoses",
+  "description": "Guides d’achat et listes de contrôle pour le conditionnement cosmétique, les formulations et les échantillons beauté.",
+  "indexCta": "Vous préparez un projet unidose ?",
+  "indexNote": "Communiquez votre formule, votre marché cible et le volume prévu à notre équipe.",
+  "articleCta": "Échangeons sur votre prochain projet",
+  "references": "Références",
+  "related": "Articles associés",
+  "back": "Retour au blog",
+  "articles": {
+    "single-dose-cosmetic-packaging-guide": {
+      "title": "Emballage cosmétique unidose, le guide de l’acheteur",
+      "description": "Comparez capsules, sachets et ampoules pour vos échantillons, coffrets ou formats de vente.",
+      "category": "Formats d’emballage",
+      "alt": "Capsules BOBII BALL délivrant différentes textures cosmétiques",
+      "action": "Découvrir les contenants unidoses BOBII BALL",
+      "sections": [
+        {
+          "heading": "Commencer par l’usage",
+          "paragraphs": [
+            "Un emballage unidose contient une quantité définie pour une application. Déterminez s’il doit servir d’échantillon, d’étape dans une routine ou de format vendu en rayon. Le contour des yeux, le visage et le corps ne demandent pas la même quantité. Vérifiez sur un échantillon que la quantité récupérée correspond à l’usage prévu."
+          ]
+        },
+        {
+          "heading": "Comparer les formats",
+          "paragraphs": [
+            "Un sachet plat ou un stick convient aux envois et aux cartes d’échantillons. Une ampoule facilite la présentation d’une dose dans un coffret de soin. Une capsule rigide ou semi-rigide offre davantage de liberté de forme. Pour chaque option, testez l’ouverture, l’effort nécessaire, le produit restant après utilisation et la tenue dans l’emballage extérieur."
+          ]
+        },
+        {
+          "heading": "Préparer une demande de devis",
+          "paragraphs": [
+            "Envoyez aux fournisseurs les mêmes informations pour comparer leurs réponses."
+          ],
+          "points": [
+            "Précisez le marché, la texture, la dose et les quantités pour l’essai puis la première commande par référence.",
+            "Distinguez les coûts de prototypage, de décoration, d’outillage et d’emballage extérieur.",
+            "Demandez le délai après validation, les matières des échantillons et le responsable des vérifications."
+          ]
+        }
+      ]
+    },
+    "single-dose-serum-packaging": {
+      "title": "Comment définir l’emballage d’un sérum unidose",
+      "description": "Du volume de remplissage à l’échantillon pilote, précisez les exigences de votre sérum avant de demander un devis.",
+      "category": "Développement de formule",
+      "alt": "Texture dorée de sérum avec un bord brillant et de fines bulles",
+      "action": "Échanger sur le développement de sérums et les services OEM/ODM",
+      "sections": [
+        {
+          "heading": "Définir une application",
+          "paragraphs": [
+            "Précisez si le soin s’applique au contour des yeux, au visage ou au visage et au cou. Convenez avec le conditionneur d’une unité de mesure. La conversion du poids en volume dépend de la densité réelle de la formule. Comparez la quantité remplie et celle récupérée après utilisation."
+          ]
+        },
+        {
+          "heading": "Adapter le contenant à la formule",
+          "paragraphs": [
+            "Un sérum aqueux peut couler très vite à l’ouverture. Une émulsion épaisse peut demander une ouverture plus large ou une paroi plus souple. Comparez plusieurs ouvertures avec la même formule. Si la formule est sensible à l’air ou à la lumière, examinez la barrière, la fermeture, le procédé de remplissage et la stabilité dans l’emballage final."
+          ]
+        },
+        {
+          "heading": "Communiquer les critères au partenaire",
+          "paragraphs": [
+            "Indiquez si vous apportez votre formule ou si sa mise au point est incluse. Communiquez le marché cible, le mode d’emploi, les volumes prévus et l’emballage intérieur et extérieur souhaité. Demandez un échantillon pilote avec les matériaux et l’ouverture envisagés. Convenez des contrôles d’acceptation et des conditions qui justifieraient une révision."
+          ]
+        }
+      ]
+    },
+    "cosmetic-packaging-compatibility-testing": {
+      "title": "Quels contrôles pour la compatibilité d’un emballage cosmétique ?",
+      "description": "Préparez l’étude à partir de la formule réelle, du matériau en contact, de la fermeture et des conditions prévues.",
+      "category": "Essais de compatibilité",
+      "alt": "Vue éclatée des cinq couches de la capsule BOBII BALL",
+      "action": "Voir les options d’évaluation de la compatibilité",
+      "sections": [
+        {
+          "heading": "Que mesure l’étude ?",
+          "paragraphs": [
+            "L’objectif est de vérifier le comportement d’une formule et d’un contenant précis lorsqu’ils sont utilisés ensemble. Un contenant vide permet de juger la forme et la manipulation. Préparez un emballage rempli comparable au format final pour l’étude. Définissez à l’avance les conditions, les points de contrôle et les critères d’acceptation avec le partenaire d’essais."
+          ]
+        },
+        {
+          "heading": "Examiner un emballage représentatif",
+          "paragraphs": [
+            "Consignez les matériaux en contact, la fermeture et la version de l’emballage. Observez les changements pertinents de couleur, d’odeur, de texture ou de séparation."
+          ],
+          "points": [
+            "Vérifiez l’intégrité du scellage, les fuites, la déformation, l’ouverture et la distribution.",
+            "Conservez les résultats et conditions pour comparer toute modification ultérieure de la formule ou du contenant."
+          ]
+        },
+        {
+          "heading": "Comprendre la structure à cinq couches",
+          "paragraphs": [
+            "BOBII BALL associe du PE, des couches de liaison et une barrière EVOH. La description des matériaux indique leurs rôles. Les performances de l’emballage se vérifient selon la formule, la géométrie et le scellage retenus."
+          ]
+        }
+      ]
+    },
+    "cosmetic-sample-packaging-buyers-guide": {
+      "title": "Emballages pour les échantillons cosmétiques",
+      "description": "Choisissez le dosage, le support et le conditionnement selon l’envoi postal, le rayon ou le coffret d’essai.",
+      "category": "Échantillonnage et vente",
+      "alt": "Cartes pliantes imprimées avec des logements pour capsules unidoses",
+      "action": "Voir les pots en papier, bandes à suspendre et cartes pliantes",
+      "sections": [
+        {
+          "heading": "Définir le canal de distribution",
+          "paragraphs": [
+            "Pour un envoi postal, contrôlez l’épaisseur du pack assemblé. En magasin, facilitez la sélection du produit et la lecture du mode d’emploi. Dans un coffret de plusieurs jours, indiquez l’ordre des doses et le moment d’utilisation."
+          ]
+        },
+        {
+          "heading": "Choisir le pack primaire et le support ensemble",
+          "paragraphs": [
+            "Les sachets plats conviennent aux inserts, à condition de vérifier l’ouverture avec la texture prévue. Les capsules ou ampoules peuvent être maintenues par une carte pliante ou un plateau ajusté. Les pots en papier, les boîtes et les bandes à suspendre permettent d’autres présentations, avec des exigences différentes de stabilité et d’impression."
+          ]
+        },
+        {
+          "heading": "Valider un échantillon assemblé",
+          "paragraphs": [
+            "Demandez un échantillon rempli et, si possible, un pack complet avec un visuel représentatif. Vérifiez l’ouverture, l’espace d’étiquetage et l’intégration dans un carton d’expédition ou un présentoir. Communiquez le canal et la quantité au fournisseur pour obtenir un devis couvrant le remplissage et l’assemblage."
+          ]
+        }
+      ]
+    }
+  }
+}

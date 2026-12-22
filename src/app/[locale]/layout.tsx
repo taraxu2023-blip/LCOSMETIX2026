@@ -7,6 +7,7 @@ import "../site-responsive.css";
 import "../home-responsive.css";
 import "../secondary-packaging.css";
 import "../localized.css";
+import "../blog.css";
 
 export default async function LocalizedLayout({ children, params }: {
   children: ReactNode;

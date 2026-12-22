@@ -1,0 +1,130 @@
+{
+  "title": "Blog de envases cosméticos monodosis",
+  "heading": "Blog de envases monodosis",
+  "description": "Guías de compra y listas de comprobación sobre envases, formulación y muestras de belleza.",
+  "indexCta": "¿Preparas un proyecto monodosis?",
+  "indexNote": "Comparte tu fórmula, el mercado objetivo y la cantidad prevista con nuestro equipo.",
+  "articleCta": "Hablemos de tu próximo proyecto",
+  "references": "Referencias",
+  "related": "Artículos relacionados",
+  "back": "Volver al blog",
+  "articles": {
+    "single-dose-cosmetic-packaging-guide": {
+      "title": "Guía de compra de envases cosméticos monodosis",
+      "description": "Compara cápsulas, sobres y ampollas para muestras, kits de tratamiento y venta al por menor.",
+      "category": "Formatos de envase",
+      "alt": "Cápsulas BOBII BALL que dispensan varias texturas cosméticas",
+      "action": "Explorar los envases monodosis BOBII BALL",
+      "sections": [
+        {
+          "heading": "Define el uso",
+          "paragraphs": [
+            "Un envase monodosis contiene una cantidad para una aplicación. Decide si se utilizará como muestra, como parte de un kit de viaje o como formato de venta. Un sérum para el contorno de los ojos, un producto facial y una loción corporal requieren cantidades distintas. Verifica en una muestra cuánto producto puede extraer el cliente."
+          ]
+        },
+        {
+          "heading": "Compara los formatos",
+          "paragraphs": [
+            "Los sobres y los sticks planos pueden ir en un envío o una tarjeta. Las ampollas permiten ordenar varias dosis en un kit. Las cápsulas rígidas o semirrígidas aportan opciones de forma y color. Evalúa cómo se abre y se dispensa el contenido, cuánto producto queda y cómo encaja el envase en el embalaje exterior."
+          ]
+        },
+        {
+          "heading": "Prepara la solicitud de presupuesto",
+          "paragraphs": [
+            "Utiliza el mismo pliego con cada proveedor, con mercado, fórmula y cantidades por referencia."
+          ],
+          "points": [
+            "Indica la cantidad por aplicación y distingue el lote de prueba del primer pedido.",
+            "Pide precios separados de muestra, utillaje, decoración y embalaje exterior.",
+            "Aclara los plazos desde la aprobación y quién realizará los controles con el envase lleno."
+          ]
+        }
+      ]
+    },
+    "single-dose-serum-packaging": {
+      "title": "Cómo especificar un envase para sérum monodosis",
+      "description": "Determina la dosis, la forma de dispensación, los ensayos y las características de la muestra piloto.",
+      "category": "Desarrollo de fórmulas",
+      "alt": "Textura de sérum dorado de borde brillante con pequeñas burbujas",
+      "action": "Consultar el desarrollo de sérums y los servicios OEM/ODM",
+      "sections": [
+        {
+          "heading": "Define una aplicación",
+          "paragraphs": [
+            "Aclara si el sérum cubre el contorno de los ojos, el rostro o rostro y cuello. Acuerda la unidad con quien realizará el llenado. Para pasar de gramos a mililitros se necesita la densidad de la fórmula. Comprueba el llenado nominal y la cantidad que se puede extraer."
+          ]
+        },
+        {
+          "heading": "Adapta el envase a la textura",
+          "paragraphs": [
+            "Un sérum acuoso puede salir muy rápido al abrirlo. Una emulsión más espesa puede necesitar una abertura mayor o una pared flexible. Compara el control de dispensación, el esfuerzo y el residuo utilizando la misma fórmula. Si la fórmula es sensible al oxígeno o a la luz, revisa también el sellado, el proceso y la estabilidad en el envase final."
+          ]
+        },
+        {
+          "heading": "Entrega un pliego al proveedor",
+          "paragraphs": [
+            "Especifica si aportarás la fórmula o si necesitas desarrollo. Incluye el uso, el mercado, la cantidad estimada y cómo se presentará el envase. Solicita muestras piloto con la fórmula, los materiales y el sistema de apertura propuestos. Acordad quién evaluará las muestras y qué resultados requerirán ajustes."
+          ]
+        }
+      ]
+    },
+    "cosmetic-packaging-compatibility-testing": {
+      "title": "Qué comprobar en la compatibilidad de un envase cosmético",
+      "description": "Planifica un estudio con la fórmula real, el material de contacto, el cierre y las condiciones previstas.",
+      "category": "Ensayos de compatibilidad",
+      "alt": "Despiece de las cinco capas de la cápsula BOBII BALL",
+      "action": "Ver opciones de evaluación de la compatibilidad",
+      "sections": [
+        {
+          "heading": "Qué responde el estudio",
+          "paragraphs": [
+            "Comprueba cómo se comportan conjuntamente el cosmético y su envase. Una muestra vacía permite valorar la forma y el manejo, mientras que para evaluar la combinación hay que llenar un envase representativo con la fórmula real. Acuerda condiciones, puntos de control y criterios de aceptación antes de preparar las muestras."
+          ]
+        },
+        {
+          "heading": "Lista de comprobación con el envase lleno",
+          "paragraphs": [
+            "Registra los materiales en contacto, el cierre y la versión del envase. Observa cambios de apariencia, olor, textura o separación."
+          ],
+          "points": [
+            "Comprueba fugas, deformación, integridad del sellado, apertura y dispensación.",
+            "Conserva las condiciones y los resultados para evaluar cambios de fórmula o materiales."
+          ]
+        },
+        {
+          "heading": "Cómo interpretar las cinco capas",
+          "paragraphs": [
+            "BOBII BALL utiliza PE, capas de adhesión y una barrera EVOH. Cada material cumple una función. La eficacia del envase terminado se evalúa con la formulación, la geometría y el sellado previstos."
+          ]
+        }
+      ]
+    },
+    "cosmetic-sample-packaging-buyers-guide": {
+      "title": "Envases de muestras cosméticas para marcas de belleza",
+      "description": "Elige envase y presentación para envíos, pruebas en tienda y kits de varios días.",
+      "category": "Muestras y venta minorista",
+      "alt": "Tarjetas plegables impresas con espacios para cápsulas cosméticas monodosis",
+      "action": "Ver tarros de papel, tiras para colgar y tarjetas plegables",
+      "sections": [
+        {
+          "heading": "Empieza por el canal",
+          "paragraphs": [
+            "Un envío requiere comprobar las dimensiones del conjunto. En un expositor de tienda, la selección de la muestra y las instrucciones deben ser claras. En un kit de varios días, indica el orden de las dosis."
+          ]
+        },
+        {
+          "heading": "Diseña juntos el envase primario y el exterior",
+          "paragraphs": [
+            "Los sobres planos funcionan en insertos si la textura sale bien por la abertura. Una tarjeta o bandeja puede sujetar cápsulas o ampollas. Comprueba que se mantengan en su sitio durante el transporte y se puedan extraer fácilmente. Tarros de papel, cajas y tiras colgantes ofrecen distintas opciones para la exposición."
+          ]
+        },
+        {
+          "heading": "Revisa una muestra completa",
+          "paragraphs": [
+            "Pide una muestra llena y, si es posible, un envase montado con impresión representativa. Verifica la apertura, el espacio de etiquetado y el ajuste en el embalaje de envío o el expositor. Indica el canal y la cantidad para que el proveedor pueda cotizar el llenado y el montaje."
+          ]
+        }
+      ]
+    }
+  }
+}
