@@ -1,4 +1,20 @@
 {
+  "hero": {
+    "headings": [
+      "Pembungkusan kosmetik",
+      "dos tunggal dan",
+      "OEM/ODM"
+    ],
+    "action": "Kenali BOBII BALL",
+    "tagline": "FORMULASI. FORMAT. KEMUNGKINAN.",
+    "contact": "UNTUK JENAMA KECANTIKAN",
+    "animation": {
+      "hint": "Cuba gerakkan kapsul.",
+      "pause": "Jeda animasi kapsul",
+      "play": "Sambung animasi kapsul",
+      "replay": "Main semula kapsul jatuh"
+    }
+  },
   "language": "Bahasa",
   "menu": "Menu",
   "skip": "Ke kandungan",

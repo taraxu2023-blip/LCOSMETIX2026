@@ -1,4 +1,21 @@
 {
+  "hero": {
+    "headings": [
+      "Innovative",
+      "single-Dose",
+      "Beauty Technology"
+    ],
+    "introduction": "We combine scientific research, proprietary technology, and integrated OEM/ODM solutions to help international beauty brands create distinctive, market-ready products.",
+    "action": "Meet BOBII BALL",
+    "tagline": "FORMULA. FORMAT. POSSIBILITY.",
+    "contact": "FOR BEAUTY BRANDS, WITH L COSMETIX",
+    "animation": {
+      "hint": "Go on, give them a nudge.",
+      "pause": "Pause capsule animation",
+      "play": "Play capsule animation",
+      "replay": "Replay falling capsules"
+    }
+  },
   "language": "Language",
   "keywords": {
     "home": [

@@ -1,4 +1,20 @@
 {
+  "hero": {
+    "headings": [
+      "Einzeldosis-",
+      "Kosmetikverpackungen",
+      "und OEM/ODM"
+    ],
+    "action": "BOBII BALL entdecken",
+    "tagline": "FORMEL. FORMAT. MÖGLICHKEITEN.",
+    "contact": "FÜR KOSMETIKMARKEN",
+    "animation": {
+      "hint": "Bewegen Sie die Kapseln.",
+      "pause": "Animation anhalten",
+      "play": "Animation fortsetzen",
+      "replay": "Fallende Kapseln erneut abspielen"
+    }
+  },
   "language": "Sprache",
   "menu": "Menü",
   "skip": "Zum Inhalt",

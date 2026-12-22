@@ -4,6 +4,13 @@
 .language-switcher-list { color: #171714; max-height: min(70vh, 28rem); overflow: auto; }
 .localized-header { align-items: center; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 1.5rem; padding: 1.15rem clamp(1.1rem, 4vw, 4rem); border-bottom: 1px solid #d9d9d5; }
 .localized-header img { width: clamp(7.5rem, 14vw, 13rem); height: auto; display: block; }
+.localized-home { position: relative; }
+.localized-home > .localized-header { position: relative; z-index: 10; border-bottom: 0; }
+.localized-hero .hero-message { max-width: 61%; font-size: .51em; white-space: normal; overflow-wrap: anywhere; }
+.localized-hero .hero-brand { font-size: .86em; margin-inline-start: auto; margin-inline-end: 0; }
+.localized-hero .hero-intro { inset-inline-start: auto; inset-inline-end: 0; }
+[dir="rtl"] .localized-hero .hero-message { letter-spacing: 0; }
+[dir="rtl"] .localized-hero .playground-controls { right: 2.375rem; left: auto; }
 .localized-nav, .localized-footer nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.3rem; }
 .localized-nav a[aria-current="page"], .localized-menu-links a[aria-current="page"] { text-decoration: underline; text-underline-offset: .24em; }
 .localized-header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
@@ -30,11 +37,23 @@
 .localized-footer address { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin-block-start: 1rem; }
 [dir="rtl"] .localized-site { font-family: Arial, sans-serif; }
 [dir="rtl"] .localized-site input[type="email"], [dir="rtl"] .localized-site input[type="tel"] { direction: ltr; text-align: end; }
+@media (min-width: 1200px) {
+  .localized-home > .localized-header { position: absolute; inset: 0 0 auto; }
+}
+@media (max-width: 1199px) {
+  .localized-hero .hero-main { margin-block-start: clamp(1.75rem, 4.5vw, 3.5rem); }
+}
 @media (max-width: 48rem) {
   .localized-nav { display: none; }
   .localized-header { gap: .75rem; }
   .localized-header-actions { gap: .4rem; }
   .localized-header-actions .pill { min-height: 2.5rem; font-size: .8rem; padding-inline: .65rem; }
+  .localized-hero { height: calc(100svh - 7rem); min-height: 40rem; }
+  .localized-hero .hero-title-layout { gap: 1rem; }
+  .localized-hero .hero-message { max-width: 100%; font-size: .72em; }
+  .localized-hero .hero-brand { margin-inline-end: 0; }
+  .localized-hero .hero-intro { margin-inline: auto 0; }
+  [dir="rtl"] .localized-hero .playground-controls { right: 1.25rem; }
   .localized-section:has(img) { grid-template-columns: minmax(0, 1fr); }
   .site-header .language-switcher summary { font-size: .75rem; padding-inline: .45rem; gap: .25rem; }
   .site-header:has(.language-switcher) { gap: .5rem; }

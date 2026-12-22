@@ -1,5 +1,6 @@
 import { getPublishedProducts, productHref } from "../data/products";
 import { locales, localizedPath, type Locale, type TranslatedLocale } from "./i18n";
+import type { HomeHeroCopy } from "../components/HomeHero";
 import en from "../../locales/en.json";
 import fr from "../../locales/fr.json";
 import es from "../../locales/es.json";
@@ -23,6 +24,7 @@ type PageCopy = {
 };
 export type InquiryCopy = typeof en.inquiry;
 export type SiteCopy = {
+  hero: HomeHeroCopy;
   language: string;
   navigation: Record<PageId, string>;
   menu: string;

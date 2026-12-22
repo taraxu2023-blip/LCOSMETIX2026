@@ -1,4 +1,20 @@
 {
+  "hero": {
+    "headings": [
+      "Emballages cosmétiques",
+      "unidoses et services",
+      "OEM/ODM"
+    ],
+    "action": "Découvrir BOBII BALL",
+    "tagline": "FORMULE. FORMAT. POSSIBILITÉS.",
+    "contact": "POUR LES MARQUES DE BEAUTÉ",
+    "animation": {
+      "hint": "Faites bouger les capsules.",
+      "pause": "Mettre l’animation en pause",
+      "play": "Relancer l’animation",
+      "replay": "Rejouer la chute des capsules"
+    }
+  },
   "language": "Langue",
   "menu": "Menu",
   "skip": "Aller au contenu",

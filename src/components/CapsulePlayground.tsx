@@ -38,7 +38,14 @@ type Actor = {
   imageOffsetY: number;
 };
 
-export default function CapsulePlayground() {
+export type CapsuleAnimationCopy = {
+  hint: string;
+  pause: string;
+  play: string;
+  replay: string;
+};
+
+export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy }) {
   const surface = useRef<HTMLDivElement>(null);
   const restart = useRef<() => void>(() => {});
   const pausedRef = useRef(false);
@@ -74,6 +81,8 @@ export default function CapsulePlayground() {
       let cycleCount = 0;
       let width = stage.clientWidth;
       let height = stage.clientHeight;
+      const rtl = getComputedStyle(stage).direction === "rtl";
+      const fromInlineStart = (x: number) => rtl ? width - x : x;
       // Match the desktop reference unit used by home-responsive.css.
       const motionScale = () => matchMedia("(min-width: 1200px)").matches
         ? width / 1870
@@ -133,14 +142,16 @@ export default function CapsulePlayground() {
           // A continuous incline avoids a level ledge where the cap can settle.
           const left = 0;
           const top = Math.max(8, bounds.top - origin.top - 52);
-          const right = Math.min(width - 24, bounds.right - origin.left + (width < 600 ? 30 : 65));
+          const messageEnd = rtl ? origin.right - bounds.left : bounds.right - origin.left;
+          const right = Math.min(width - 24, messageEnd + (width < 600 ? 30 : 65));
           const bottom = Math.min(height - 60, bounds.bottom - origin.top + 14);
-          const shoulder = Math.min(right - 40, first.left - origin.left + first.width * 0.72);
+          const firstStart = rtl ? origin.right - first.right : first.left - origin.left;
+          const shoulder = Math.min(right - 40, firstStart + first.width * 0.72);
           const entryTop = top - Math.min(64, shoulder * 0.25);
           const vertices = [
-            { x: left, y: entryTop },
-            { x: right, y: bottom },
-            { x: left, y: bottom },
+            { x: fromInlineStart(left), y: entryTop },
+            { x: fromInlineStart(right), y: bottom },
+            { x: fromInlineStart(left), y: bottom },
           ];
           const center = Vertices.centre(vertices);
           headlineRamp = Bodies.fromVertices(center.x, center.y, [vertices], {
@@ -192,7 +203,7 @@ export default function CapsulePlayground() {
         const x = staticPose
           ? spriteWidth +
             (spawned / (staticCount - 1)) * (width - spriteWidth * 2)
-          : Math.max(spriteWidth, width * 0.075);
+          : fromInlineStart(Math.max(spriteWidth, width * 0.075));
         const y = staticPose ? height - spriteHeight * 0.52 : -spriteHeight;
         if (!staticPose) stage.dataset.spawnX = String(Math.round(x));
         const ball = Bodies.circle(x, y + spriteWidth * 0.15, radius, {
@@ -222,7 +233,10 @@ export default function CapsulePlayground() {
         const tilt = staticPose ? -0.16 : (Math.random() - 0.5) * 0.5;
         Body.setAngle(body, entryAngles[orientationIndex] + tilt);
         if (!staticPose) {
-          Body.setVelocity(body, { x: (small ? 2.6 : 4.8) * motionScale(), y: 1.8 * motionScale() });
+          Body.setVelocity(body, {
+            x: (small ? 2.6 : 4.8) * motionScale() * (rtl ? -1 : 1),
+            y: 1.8 * motionScale(),
+          });
         }
         Body.setAngularVelocity(body, staticPose ? 0 : (Math.random() - 0.5) * 0.028);
         const node = document.createElement("img");
@@ -484,19 +498,17 @@ export default function CapsulePlayground() {
         data-ready={ready}
       />
       <div className="playground-controls">
-        <span>Go on, give them a nudge.</span>
+        <span>{copy.hint}</span>
         <button
           type="button"
-          aria-label={
-            paused ? "Play capsule animation" : "Pause capsule animation"
-          }
+          aria-label={paused ? copy.play : copy.pause}
           onClick={togglePause}
         >
           {paused ? <Play size="0.9375rem" /> : <Pause size="0.9375rem" />}
         </button>
         <button
           type="button"
-          aria-label="Replay falling capsules"
+          aria-label={copy.replay}
           onClick={replay}
         >
           <ArrowClockwise size="1rem" />

@@ -4,11 +4,10 @@ import { english } from "../../lib/locale-pages";
 import { pageSeo } from "../../data/seo";
 import { pageMetadata } from "../../lib/seo";
 import {
-  ArrowDownRight,
   ArrowUpRight,
   Plus,
 } from "@phosphor-icons/react/dist/ssr";
-import CapsulePlayground from "../../components/CapsulePlayground";
+import HomeHero from "../../components/HomeHero";
 import ColorCollection from "../../components/ColorCollection";
 import ProjectForm from "../../components/ProjectForm";
 import ScrollVideo from "../../components/ScrollVideo";
@@ -30,37 +29,7 @@ export default function Home() {
         Skip to content
       </a>
       <main id="top">
-        <section className="hero" aria-labelledby="hero-heading">
-          <div className="hero-main">
-            <h1 id="hero-heading">
-              <span className="hero-title-layout">
-                <span className="hero-message">
-                  <span>Innovative</span>
-                  <span>single-Dose</span>
-                  <span>Beauty Technology</span>
-                </span>
-                <span className="hero-brand">BOBII BALL.</span>
-              </span>
-            </h1>
-            <div className="hero-intro">
-              <p>
-                We combine scientific research, proprietary technology, and
-                integrated OEM/ODM solutions to help international beauty brands
-                create distinctive, market-ready products.
-              </p>
-              <a href="#capsules">
-                Meet BOBII BALL <ArrowDownRight size="1.1875rem" />
-              </a>
-            </div>
-          </div>
-          <CapsulePlayground />
-          <div className="hero-bottom">
-            <span>FORMULA. FORMAT. POSSIBILITY.</span>
-            <a href="#contact">
-              FOR BEAUTY BRANDS, WITH L COSMETIX <ArrowUpRight size="0.9375rem" />
-            </a>
-          </div>
-        </section>
+        <HomeHero copy={english.hero} introduction={english.hero.introduction} />
 
         <section
           className="intro-section content-width"

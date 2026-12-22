@@ -1,4 +1,19 @@
 {
+  "hero": {
+    "headings": [
+      "일회용 화장품 용기와",
+      "OEM/ODM 개발"
+    ],
+    "action": "BOBII BALL 알아보기",
+    "tagline": "처방. 포장. 가능성.",
+    "contact": "뷰티 브랜드를 위한 개발",
+    "animation": {
+      "hint": "캡슐을 움직여 보세요.",
+      "pause": "캡슐 애니메이션 일시 중지",
+      "play": "캡슐 애니메이션 재생",
+      "replay": "캡슐 낙하 다시 재생"
+    }
+  },
   "language": "언어",
   "menu": "메뉴",
   "skip": "본문으로 이동",

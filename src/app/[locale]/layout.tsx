@@ -4,6 +4,7 @@ import { isLocale, languages } from "../../lib/i18n";
 import "../globals.css";
 import "../information.css";
 import "../site-responsive.css";
+import "../home-responsive.css";
 import "../secondary-packaging.css";
 import "../localized.css";
 

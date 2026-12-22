@@ -1,4 +1,19 @@
 {
+  "hero": {
+    "headings": [
+      "使い切り化粧品容器",
+      "とOEM・ODM"
+    ],
+    "action": "BOBII BALLを見る",
+    "tagline": "処方。形状。可能性。",
+    "contact": "化粧品ブランドのために",
+    "animation": {
+      "hint": "カプセルを動かしてみましょう。",
+      "pause": "アニメーションを一時停止",
+      "play": "アニメーションを再開",
+      "replay": "カプセルの落下を再生"
+    }
+  },
   "language": "言語",
   "menu": "メニュー",
   "skip": "本文へ移動",
