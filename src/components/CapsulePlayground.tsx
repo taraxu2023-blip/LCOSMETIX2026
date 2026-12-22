@@ -83,6 +83,7 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
       let width = stage.clientWidth;
       let height = stage.clientHeight;
       const rtl = getComputedStyle(stage).direction === "rtl";
+      const compactHero = matchMedia("(max-width: 760px), (max-width: 1024px) and (max-height: 550px)");
       const fromInlineStart = (x: number) => rtl ? width - x : x;
       // Match the desktop reference unit used by home-responsive.css.
       const motionScale = () => matchMedia("(min-width: 1200px)").matches
@@ -97,6 +98,7 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
       reducedMotionRef.current = motion.matches;
 
       const capsuleWidth = () => {
+        if (compactHero.matches) return Math.min(48, Math.max(23, width * 0.078));
         if (width < 600) return 32;
         return matchMedia("(min-width: 1200px)").matches
           ? 73 * motionScale()
@@ -121,11 +123,11 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
         const hero = stage.closest(".hero");
         const message = hero?.querySelector<HTMLElement>(".hero-message");
         const brand = hero?.querySelector<HTMLElement>(".hero-brand");
-        const localized = hero?.classList.contains("localized-hero");
-        // On narrow layouts the brand sits below the steps, in the landing path.
-        const brandBelowSteps = localized && message && brand &&
+        const useSteps = compactHero.matches || hero?.classList.contains("localized-hero");
+        // Reserve the full width for the falling capsules on compact screens.
+        const brandBelowSteps = useSteps && message && brand &&
           brand.getBoundingClientRect().top >= message.getBoundingClientRect().bottom;
-        letters = brand && !brandBelowSteps
+        letters = brand && !compactHero.matches && !brandBelowSteps
           ? getGlyphRectangles(brand, origin).map((rect) =>
             Bodies.rectangle(
               rect.x + rect.width / 2,
@@ -144,7 +146,7 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
           : [];
         Composite.add(engine.world, letters);
         const firstLine = message?.firstElementChild;
-        if (message && localized) {
+        if (message && useSteps) {
           const lineText = document.createRange();
           const exitClearance = capsuleWidth() * 2;
           const ramps = Array.from(message.children).map((line, index) => {

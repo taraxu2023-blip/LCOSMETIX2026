@@ -32,7 +32,10 @@ export default function LocalizedSite({ locale, id, path, children }: {
         </a>
         <details className="localized-menu">
           <summary className="pill">{dictionary.menu}<List size="1.125rem" /></summary>
-          <nav aria-label={dictionary.menu} className="localized-menu-links">{navigationLinks}{blogLink}</nav>
+          <nav aria-label={dictionary.menu} className="localized-menu-links">
+            {navigationLinks}{blogLink}
+            {id === "home" && <a className="localized-compact-quote" href="#inquiry">{dictionary.quote}</a>}
+          </nav>
         </details>
       </div>
     </header>
