@@ -22,15 +22,12 @@
 }
 @media (max-width: 760px) {
   .secondary-packaging { padding-block: 2.75rem; }
-  .packaging-heading { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; margin-bottom: 2rem; }
-  .packaging-heading h2 { font-size: 2.75rem; }
-  .packaging-heading > p { font-size: 1rem; }
+  .packaging-heading { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1rem; margin-bottom: 2rem; }
+  .packaging-heading h2 { font-size: clamp(1.25rem, 5vw, 2.75rem); overflow-wrap: anywhere; }
+  .packaging-heading > p { font-size: clamp(.8125rem, 2.7vw, 1rem); }
   .packaging-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 1rem; }
   .packaging-image { margin-bottom: .9rem; }
   .packaging-image--hanging-strip { padding: .5rem; }
-  .packaging-copy h3 { font-size: 1.25rem; }
+  .packaging-copy h3 { font-size: clamp(1rem, 3.8vw, 1.25rem); overflow-wrap: anywhere; }
   .packaging-project { margin-top: 2.5rem; }
-}
-@media (max-width: 480px) {
-  .packaging-grid { grid-template-columns: minmax(0, 1fr); }
 }

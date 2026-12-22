@@ -42,8 +42,10 @@
 @media (max-width: 760px) {
   .concept-library { padding-block: 2.75rem; }
   .concept-library-intro { margin-bottom: 1.25rem; }
-  .concept-collection-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .concept-collection-grid { gap: 1.75rem .875rem; }
   .concept-card-top { margin-bottom: 0.875rem; }
-  .concept-collection-card h3 { max-width: 19.375rem; font-size: 2rem; }
+  .concept-collection-card h3 { max-width: 19.375rem; font-size: clamp(1rem, 4.4vw, 1.625rem); }
+  .concept-collection-card { overflow-wrap: anywhere; }
+  .concept-card-details summary { gap: .375rem; }
   .concept-library-footer { margin-top: 2rem; }
 }

@@ -54,19 +54,19 @@
   .about-page section[id] { scroll-margin-top: 5.625rem; }
   .about-content-section { padding-block: 2.75rem; }
   .about-section-nav { gap: 0.75rem 1.25rem; line-height: 1.6; }
-  .about-principles, .about-capability-columns, .about-services { grid-template-columns: 1fr; gap: 1.25rem; }
+  .about-principles, .about-capability-columns, .about-services { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   .about-principles, .about-services { margin-top: 2rem; }
   .about-section-lead { margin-bottom: 1.75rem; }
   .about-capability-columns { gap: 1.875rem; }
-  .about-principles h3, .about-services h3, .about-capability-list h3 { font-size: 1.75rem; }
+  .about-page :is(.about-principles, .about-services, .about-capability-list, .about-integrated-grid, .about-network-grid) h3 {
+    font-size: clamp(1rem, 4.25vw, 1.5rem);
+    overflow-wrap: anywhere;
+  }
   .about-approach-intro { margin-block: 1.5rem; }
   .about-focus-areas { margin-block: 1.375rem; }
-  .about-integrated-grid,
-  .about-network-grid,
-  .about-commercial-hub { grid-template-columns: minmax(0, 1fr); }
   .about-integrated-grid { gap: 1.375rem; margin-top: 1.875rem; }
-  .about-commercial-hub { gap: 1.25rem; padding: 1.375rem; }
-  .about-commercial-hub h3 { font-size: 2rem; }
+  .about-commercial-hub { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .875rem; padding: .875rem; }
+  .about-commercial-hub h3 { font-size: clamp(1.125rem, 4.5vw, 1.75rem); }
   .about-network-grid { gap: 1.375rem; margin-top: 1.75rem; }
 }
 
@@ -76,5 +76,11 @@
 .about-lead-copy > p:first-child { margin-top: 0; }
 .about-lead-copy > .text-link { margin-top: 0.5rem; }
 @media (max-width: 760px) {
-  .about-page .about-lead { grid-template-columns: 1fr; gap: 1.75rem; }
+  .about-page .about-lead {
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+    align-items: start;
+    gap: clamp(.75rem, 4vw, 1.75rem);
+  }
+  .inner-page.about-page .about-lead .about-lead-copy > p:not(.eyebrow) { line-height: 1.55; }
+  .about-lead-copy .text-link { gap: .5rem; }
 }

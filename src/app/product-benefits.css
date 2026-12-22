@@ -33,8 +33,7 @@
   .product-benefits-story { padding-block: 2.75rem; }
   .product-benefits-heading { margin-bottom: 2rem; }
   .product-benefits-heading h2 { font-size: 2.75rem; }
-  .benefit-story { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-block: 2.5rem; }
-  .benefit-story--reversed .benefit-media { order: 0; }
+  .benefit-story { gap: clamp(.8125rem, 4vw, 1.75rem); padding-block: 2.5rem; }
   .benefit-layer-details h4 { margin-top: 0; }
   .benefit-media { width: 100%; }
   .benefit-media img { max-height: 24rem; }
@@ -42,6 +41,8 @@
   .benefit-media--travel img { max-height: none; }
   .benefit-media--custom img { max-height: none; }
   .benefit-media--materials { padding-inline: .5rem; }
-  .benefit-story-copy h3 { margin-block: 1rem; font-size: 2rem; }
+  .benefit-story-copy h3 { margin-block: .875rem; font-size: clamp(1.125rem, 4.5vw, 2rem); overflow-wrap: anywhere; }
+  .benefit-story-copy > p { font-size: clamp(.8125rem, 2.8vw, 1rem); }
+  .benefit-story-copy > .text-link { gap: .5rem; }
   .benefit-story-copy ul { margin-top: 1.25rem; gap: .5rem 1rem; }
 }

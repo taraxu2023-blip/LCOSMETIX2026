@@ -25,4 +25,10 @@
 .blog-cta { border-block: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; padding-block: 1.8rem; margin-block-start: 3.5rem; }
 .blog-cta p { margin: 0; }
 .blog-cta a:not(.pill) { display: inline-flex; align-items: center; gap: .5rem; }
-@media (max-width: 42rem) { .blog-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 42rem) {
+  .blog-grid { gap: 1.75rem .875rem; }
+  .blog-card h2 { gap: .25rem; font-size: clamp(1rem, 4.1vw, 1.5rem); overflow-wrap: anywhere; }
+  .blog-card h2 svg { width: .8em; height: .8em; }
+  .blog-card .blog-meta { font-size: .6875rem; }
+  .blog-card p:not(.blog-meta) { font-size: .8125rem; overflow-wrap: anywhere; }
+}

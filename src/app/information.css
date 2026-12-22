@@ -97,16 +97,26 @@
   .inner-page { padding-top: 6.25rem; }
   .inner-container { width: calc(100% - 2.5rem); }
   .inner-intro { padding-block: 2.1875rem 2.8125rem; }
-  .inner-intro h1 { font-size: 3.4375rem; }
-  .inner-split, .inner-contact-callout, .faq-section { grid-template-columns: 1fr; gap: 1.875rem; }
+  .inner-intro h1 { font-size: clamp(1.875rem, 7vw, 3.4375rem); overflow-wrap: anywhere; }
+  .inner-split, .inner-contact-callout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(.8125rem, 4vw, 1.875rem);
+  }
+  .inner-split > *, .inner-contact-callout > * { min-width: 0; overflow-wrap: anywhere; }
+  .inner-split h2, .inner-contact-callout > h2 { font-size: clamp(1.25rem, 4.9vw, 2.75rem); }
+  .inner-split > div > p:not(.eyebrow) { font-size: clamp(.8125rem, 2.6vw, .9375rem); }
+  .faq-section { grid-template-columns: 1fr; gap: 1.875rem; }
   .about-lead { margin-block: 2.375rem; }
   .company-stats { gap: 0.75rem; padding-block: 1.375rem; margin-block: 1.75rem; }
   .company-stats dd, .manufacturing-heading .company-stats dd { font-size: 1.9375rem; }
   .company-stats dt { font-size: 0.75rem; }
   .about-factory, .about-markets, .inner-contact-callout, .layer-section, .product-specifications, .applications-section, .faq-section { padding-block: 2.75rem; }
-  .application-grid { grid-template-columns: 1fr; gap: 1.125rem; margin-top: 1.625rem; }
-  .applications-section .homepage-formula-grid { grid-template-columns: 1fr; }
-  .application-grid h3 { margin-bottom: 0.75rem; }
+  .application-grid, .applications-section .homepage-formula-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.125rem;
+    margin-top: 1.625rem;
+  }
+  .application-grid h3 { font-size: clamp(1rem, 4.3vw, 1.625rem); margin-bottom: .5rem; }
   .factory-preview img { height: 18.125rem; }
   .company-contact { max-width: 19.375rem; }
   .contact-heading .inquiry-logo { width: 13.75rem; margin-bottom: 1.5rem; }
@@ -155,51 +165,51 @@
   .product-actions .text-link { padding-block: .375rem; }
   .product-actions svg { flex: 0 0 auto; width: .875rem; height: .875rem; }
 
-  .product-detail .color-collection {
+  :is(.product-detail, .intro-section) .color-collection {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
     gap: .625rem clamp(.75rem, 4vw, 2rem);
     margin-top: clamp(1.25rem, 5vw, 2.5rem);
   }
-  .product-detail .color-copy { display: contents; }
-  .product-detail .color-description { align-self: center; min-width: 0; }
-  .product-detail .color-description .eyebrow {
+  .color-collection .color-copy { display: contents; }
+  .color-collection .color-description { align-self: center; min-width: 0; }
+  .color-collection .color-description .eyebrow {
     margin-bottom: .5rem;
     font-size: .625rem;
     letter-spacing: .08em;
   }
-  .product-detail .color-description h2 {
+  .color-collection .color-description :is(h2, h3) {
     margin-bottom: .5rem;
     font-size: clamp(1.125rem, 4.5vw, 2.25rem);
     line-height: 1.15;
   }
-  .inner-page.product-detail .color-collection .color-description > p:not(.eyebrow) {
+  :is(.inner-page.product-detail, .intro-section) .color-collection .color-description > p:not(.eyebrow) {
     font-size: clamp(.75rem, 3.25vw, .9375rem);
     line-height: 1.5;
   }
-  .product-detail .color-feature {
+  :is(.product-detail, .intro-section) .color-feature {
     align-self: stretch;
     min-height: 0;
     grid-template-rows: auto auto minmax(0, 1fr) auto;
     padding: clamp(.625rem, 3vw, 1.25rem);
     gap: .3125rem;
   }
-  .product-detail .color-feature :is(.product-name, .color-specs, .color-name) { position: static; justify-self: stretch; }
-  .product-detail .color-feature .color-specs { gap: .125rem; padding: 0; white-space: normal; }
-  .product-detail .color-feature > img { width: min(76%, 11rem); max-width: none; height: auto; margin-block: .25rem; }
-  .product-detail .color-feature .color-name { align-items: baseline; flex-wrap: wrap; gap: .125rem .375rem; }
-  .product-detail .color-selector,
-  .product-detail .color-copy > .fine-print { grid-column: 1 / -1; }
-  .product-detail .color-selector {
+  .color-collection .color-feature :is(.product-name, .color-specs, .color-name) { position: static; justify-self: stretch; }
+  .color-collection .color-feature .color-specs { gap: .125rem; padding: 0; white-space: normal; }
+  .color-collection .color-feature > img { width: min(76%, 11rem); max-width: none; height: auto; margin-block: .25rem; }
+  .color-collection .color-feature .color-name { align-items: baseline; flex-wrap: wrap; gap: .125rem .375rem; }
+  .color-collection .color-copy > :is(.color-selector, .fine-print, .text-link) { grid-column: 1 / -1; }
+  .color-collection .color-copy > .text-link { justify-self: start; }
+  .color-collection .color-selector {
     display: grid;
     grid-template-columns: repeat(8, minmax(0, 2.75rem));
     gap: .125rem;
     margin: 0;
   }
-  .product-detail .color-selector button { display: grid; place-items: center; width: 100%; height: 2.75rem; }
+  .color-collection .color-selector button { display: grid; place-items: center; width: 100%; height: 2.75rem; }
 }
 
 @media (max-width: 374px) {
-  .product-detail .color-selector { grid-template-columns: repeat(4, minmax(0, 2.75rem)); }
+  .color-collection .color-selector { grid-template-columns: repeat(4, minmax(0, 2.75rem)); }
 }
