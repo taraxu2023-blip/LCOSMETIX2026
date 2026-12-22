@@ -1,10 +1,12 @@
 "use client";
 
-import { useRef, useState } from "react";
-import { ArrowUpRight, Check } from "@phosphor-icons/react";
+import { useState } from "react";
+import { ArrowUpRight } from "@phosphor-icons/react";
 import { company } from "../data/company";
 import { getPublishedProducts } from "../data/products";
 import { getPublishedConceptCollections } from "../data/concepts";
+
+const inquiryEmail = "tara.xu@lcosmetix.com";
 
 export default function ProjectForm({ productId }: { productId?: string }) {
   const availableProducts = getPublishedProducts();
@@ -13,30 +15,42 @@ export default function ProjectForm({ productId }: { productId?: string }) {
   const [selectedConceptId, setSelectedConceptId] = useState("");
   const conceptCollections = getPublishedConceptCollections(selectedProductId);
   const [intent, setIntent] = useState("Samples");
-  const [receipt, setReceipt] = useState<string | null>(null);
-  const [error, setError] = useState("");
-  const [pending, setPending] = useState(false);
-  const form = useRef<HTMLFormElement>(null);
-  const submitting = useRef(false);
+  const [draft, setDraft] = useState<{ href: string; details: string } | null>(null);
 
-  async function submitInquiry(event: React.FormEvent<HTMLFormElement>) {
+  function submitInquiry(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (submitting.current) return;
-    submitting.current = true;
-    setPending(true);
-    setError("");
-    const data = Object.fromEntries(new FormData(event.currentTarget));
-    try {
-      const response = await fetch("/api/inquiries", {
-        method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, interest: intent }),
-      });
-      const result = await response.json();
-      if (!response.ok || result.success !== true || typeof result.reference !== "string") throw new Error(result.error || "Your inquiry could not be saved. Please try again.");
-      setReceipt(result.reference);
-    } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "Connection interrupted. Please try again or email us.");
-    } finally { submitting.current = false; setPending(false); }
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    const field = (name: string) => String(data.get(name) ?? "").trim();
+    if (field("website")) return;
+
+    const optionText = (name: string) => {
+      const select = form.elements.namedItem(name);
+      return select instanceof HTMLSelectElement ? select.selectedOptions[0]?.text.trim() : "";
+    };
+    const subject = `L COSMETIX website inquiry - ${intent}`;
+    const fields = [
+      ["Inquiry type", intent],
+      ["Name", field("name")],
+      ["Company", field("company")],
+      ["Work email", field("email")],
+      ["Country / region", field("country")],
+      ["Product", optionText("productId")],
+      ["Product concept", optionText("conceptId")],
+      ["WhatsApp", field("whatsapp")],
+      ["Target market", field("targetMarket")],
+      ["Estimated order volume", field("estimatedQuantity")],
+      ["Product requirement", field("productRequirement")],
+    ];
+    const body = [
+      ...fields.filter(([, value]) => value).map(([label, value]) => `${label}: ${value}`),
+      "",
+      "Message:",
+      field("message"),
+    ].join("\n").replace(/\r?\n/g, "\r\n").toWellFormed();
+    const href = `mailto:${inquiryEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setDraft({ href, details: `To: ${inquiryEmail}\r\nSubject: ${subject}\r\n\r\n${body}` });
+    window.location.href = href;
   }
 
   return (
@@ -52,22 +66,8 @@ export default function ProjectForm({ productId }: { productId?: string }) {
         </address>
       </div>
       <div>
-        {receipt && (
-          <div className="brief-success" role="status">
-            <Check size="2rem" />
-            <h3>Thank you. Your inquiry has been saved.</h3>
-            <p>Keep this reference for any follow-up with our team.</p>
-            <p className="inquiry-reference">{receipt}</p>
-            <a className="text-link" href={`mailto:${company.email}?subject=${encodeURIComponent(`BOBII BALL inquiry ${receipt}`)}`}>
-              Email our team <ArrowUpRight size="1.125rem" />
-            </a>
-            <button className="text-link" type="button" onClick={() => { form.current?.reset(); setIntent("Samples"); setSelectedProductId(initialProductId); setSelectedConceptId(""); setReceipt(null); }}>
-              Start another inquiry <ArrowUpRight size="1.125rem" />
-            </button>
-          </div>
-        )}
-        <form ref={form} onSubmit={submitInquiry} className="project-form" hidden={!!receipt}>
-          <fieldset disabled={pending}>
+        <form onSubmit={submitInquiry} onChange={() => setDraft(null)} className="project-form">
+          <fieldset>
             <legend>I’m interested in</legend>
             <div className="intent-options">
               {["Samples", "Private label", "Custom development"].map((option) => (
@@ -107,8 +107,17 @@ export default function ProjectForm({ productId }: { productId?: string }) {
           <label>Product requirement *<input name="productRequirement" required placeholder="Format, formula type, estimated quantity…" maxLength={500} /></label>
           <label>Message *<textarea name="message" required rows={3} placeholder="Tell us about your project and launch plans." maxLength={4000} /></label>
           <div className="form-honeypot" aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
-          {error && <p className="form-error" role="alert">{error}</p>}
-          <button type="submit" className="pill dark-pill" disabled={pending}>{pending ? "Saving your inquiry…" : "Get a Quote"} <ArrowUpRight size="1.25rem" /></button>
+          <button type="submit" className="pill dark-pill">Get a Quote <ArrowUpRight size="1.25rem" /></button>
+          {draft && (
+            <div className="brief-success">
+              <p role="status">Your draft is ready. Review it in your email app and click Send.</p>
+              <a className="text-link" href={draft.href}>Open email draft <ArrowUpRight size="1.125rem" /></a>
+              <details>
+                <summary>Copy details for webmail</summary>
+                <textarea aria-label="Inquiry email details" readOnly rows={8} value={draft.details} onFocus={(event) => event.currentTarget.select()} />
+              </details>
+            </div>
+          )}
           <p className="fine-print">Required fields are marked *. Your contact details and project information are used to respond to your inquiry.</p>
         </form>
       </div>
