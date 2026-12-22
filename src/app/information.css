@@ -97,7 +97,7 @@
   .inner-page { padding-top: 6.25rem; }
   .inner-container { width: calc(100% - 2.5rem); }
   .inner-intro { padding-block: 2.1875rem 2.8125rem; }
-  .inner-intro h1, .product-detail .inner-intro h1 { font-size: 3.4375rem; }
+  .inner-intro h1 { font-size: 3.4375rem; }
   .inner-split, .inner-contact-callout, .faq-section { grid-template-columns: 1fr; gap: 1.875rem; }
   .about-lead { margin-block: 2.375rem; }
   .company-stats { gap: 0.75rem; padding-block: 1.375rem; margin-block: 1.75rem; }
@@ -111,7 +111,6 @@
   .company-contact { max-width: 19.375rem; }
   .contact-heading .inquiry-logo { width: 13.75rem; margin-bottom: 1.5rem; }
   .footer-contact { gap: 0.625rem; font-size: 0.6875rem; }
-  .product-detail .color-collection { gap: 1.875rem; }
   .product-benefits { grid-template-columns: 1fr; gap: 1.25rem; padding-block: 2.5rem; }
   .product-benefits article + article { border-top: 1px solid var(--line); padding-top: 1.5rem; }
   .layer-list { grid-template-columns: 1fr; gap: 0; margin-bottom: 1.25rem; }
@@ -119,5 +118,88 @@
   .layer-list li > span { padding-top: 0.3125rem; }
   .layer-list h3 { margin-top: 0; }
   .product-summary { font-size: 1rem; }
-  .product-actions { align-items: start; gap: 1.375rem; }
+}
+
+@media (max-width: 760px) {
+  .product-detail {
+    padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  .product-detail .inner-intro {
+    width: calc(100% - clamp(2rem, 8.8vw, 3.75rem));
+    padding-block: .5rem 2.5rem;
+  }
+  .product-detail .breadcrumbs { gap: .625rem; margin-bottom: 1.125rem; }
+  .product-detail .inner-intro h1 {
+    margin: .75rem 0 1rem;
+    font-size: clamp(1.25rem, 6.3vw, 3rem);
+    line-height: 1.12;
+    overflow-wrap: break-word;
+  }
+  .product-detail .product-summary { font-size: clamp(.875rem, 3.6vw, 1rem); line-height: 1.6; }
+  .product-actions {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    justify-items: start;
+    gap: .625rem;
+    margin-top: .875rem;
+  }
+  .product-actions :is(.dark-pill, .text-link) {
+    align-items: center;
+    min-height: 2.75rem;
+    gap: .4375rem;
+    font-size: .8125rem;
+  }
+  .product-actions .dark-pill { padding: .5rem .75rem; }
+  .product-actions .text-link { padding-block: .375rem; }
+  .product-actions svg { flex: 0 0 auto; width: .875rem; height: .875rem; }
+
+  .product-detail .color-collection {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: .625rem clamp(.75rem, 4vw, 2rem);
+    margin-top: clamp(1.25rem, 5vw, 2.5rem);
+  }
+  .product-detail .color-copy { display: contents; }
+  .product-detail .color-description { align-self: center; min-width: 0; }
+  .product-detail .color-description .eyebrow {
+    margin-bottom: .5rem;
+    font-size: .625rem;
+    letter-spacing: .08em;
+  }
+  .product-detail .color-description h2 {
+    margin-bottom: .5rem;
+    font-size: clamp(1.125rem, 4.5vw, 2.25rem);
+    line-height: 1.15;
+  }
+  .inner-page.product-detail .color-collection .color-description > p:not(.eyebrow) {
+    font-size: clamp(.75rem, 3.25vw, .9375rem);
+    line-height: 1.5;
+  }
+  .product-detail .color-feature {
+    align-self: stretch;
+    min-height: 0;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    padding: clamp(.625rem, 3vw, 1.25rem);
+    gap: .3125rem;
+  }
+  .product-detail .color-feature :is(.product-name, .color-specs, .color-name) { position: static; justify-self: stretch; }
+  .product-detail .color-feature .color-specs { gap: .125rem; padding: 0; white-space: normal; }
+  .product-detail .color-feature > img { width: min(76%, 11rem); max-width: none; height: auto; margin-block: .25rem; }
+  .product-detail .color-feature .color-name { align-items: baseline; flex-wrap: wrap; gap: .125rem .375rem; }
+  .product-detail .color-selector,
+  .product-detail .color-copy > .fine-print { grid-column: 1 / -1; }
+  .product-detail .color-selector {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 2.75rem));
+    gap: .125rem;
+    margin: 0;
+  }
+  .product-detail .color-selector button { display: grid; place-items: center; width: 100%; height: 2.75rem; }
+}
+
+@media (max-width: 374px) {
+  .product-detail .color-selector { grid-template-columns: repeat(4, minmax(0, 2.75rem)); }
 }

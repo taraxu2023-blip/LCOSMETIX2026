@@ -27,16 +27,18 @@ export default function ColorCollection({ product, headingLevel = 3 }: { product
         </span>
       </div>
       <div className="color-copy">
-        <p className="eyebrow">A FORM YOUR BRAND CAN OWN</p>
-        <Heading>
-          Small format.
-          <br />
-          Full of personality.
-        </Heading>
-        <p>
-          A distinctive capsule for your next skincare idea. Explore colors,
-          textures and a format made to stand out.
-        </p>
+        <div className="color-description">
+          <p className="eyebrow">A FORM YOUR BRAND CAN OWN</p>
+          <Heading>
+            Small format.
+            <br />
+            Full of personality.
+          </Heading>
+          <p>
+            A distinctive capsule for your next skincare idea. Explore colors,
+            textures and a format made to stand out.
+          </p>
+        </div>
         <div
           className="color-selector"
           role="group"

@@ -470,7 +470,7 @@ h2 {
   line-height: 1.15;
   margin-bottom: 1.375rem;
 }
-.color-copy > p:not(.eyebrow):not(.fine-print) {
+.color-description > p:not(.eyebrow) {
   font-size: 1rem;
   line-height: 1.7;
   color: #666660;
@@ -1007,7 +1007,7 @@ legend {
   .color-copy :is(h2, h3) {
     font-size: 2.5rem;
   }
-  .color-copy > p:not(.eyebrow):not(.fine-print) {
+  .color-description > p:not(.eyebrow) {
     max-width: 100%;
     font-size: 0.875rem;
   }
