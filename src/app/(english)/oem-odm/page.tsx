@@ -28,7 +28,7 @@ export default function OemOdm() {
       <section className="inner-container inner-intro" id="oem-content">
         <nav className="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>OEM / ODM</span></nav>
         <p className="eyebrow">OEM / ODM SOLUTIONS</p>
-        <h1>OEM / ODM.<br /><span>From idea to product.</span></h1>
+        <h1>Cosmetic OEM / ODM.<br /><span>From idea to product.</span></h1>
         <div className="inner-split oem-intro-copy">
           <p className="large-copy">Your formula.<br />A development route of its own.</p>
           <div>
@@ -49,7 +49,12 @@ export default function OemOdm() {
           <p className="eyebrow">FORMULATION DEVELOPMENT</p>
           <div className="inner-split">
             <h2 id="oem-concepts-heading">Formulation concepts.<br /><span>Explore product innovations.</span></h2>
-            <div><p>Explore {collections.length} formulation collections and {conceptCount} development concepts on the Product Innovations page. Each concept is a starting point for project-specific formulation and packaging development.</p><a className="text-link" href={productConceptsHref}>Explore {collections.length} formulation collections <ArrowUpRight size="1.1875rem" /></a></div>
+            <div>
+              <p>Explore {collections.length} formulation collections and {conceptCount} development concepts on the Product Innovations page. Each concept is a starting point for project-specific formulation and packaging development.</p>
+              <p>Developing a private-label single-dose serum? Share your target dose, texture, launch market and estimated order volume so we can evaluate the formula and packaging together.</p>
+              <a className="text-link" href={productConceptsHref}>Explore {collections.length} formulation collections <ArrowUpRight size="1.1875rem" /></a>
+              <a className="text-link" href="/blog/single-dose-serum-packaging">Read the single-dose serum packaging checklist <ArrowUpRight size="1.1875rem" /></a>
+            </div>
           </div>
         </section>
       }

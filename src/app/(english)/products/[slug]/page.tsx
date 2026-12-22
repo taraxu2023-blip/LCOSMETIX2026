@@ -32,9 +32,9 @@ export default async function ProductDetail({ params }: { params: Promise<{ slug
       <section className="inner-container inner-intro" id="product-content">
         <nav className="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>{product.category}</span></nav>
         <p className="eyebrow">{product.category.toUpperCase()}</p>
-        <h1>{product.brand}.<br /><span>One dose. More possibility.</span></h1>
+        <h1>{product.brand}.<br /><span>{product.id === "bobii-ball" ? "Single-dose cosmetic containers." : product.name}</span></h1>
         <p className="product-summary">{product.summary}</p>
-        <div className="product-actions"><a className="pill dark-pill" href="#inquiry">Get a Quote <ArrowUpRight size="1.1875rem" /></a><span className="text-link" id="product-concepts">Explore formulation concepts <ArrowUpRight size="1.125rem" /></span></div>
+        <div className="product-actions"><a className="pill dark-pill" href="#inquiry">Get a Quote <ArrowUpRight size="1.1875rem" /></a><a className="text-link" href="/single-dose-technology#product-concepts" id="product-concepts">Explore formulation concepts <ArrowUpRight size="1.125rem" /></a></div>
         <ColorCollection product={product} headingLevel={2} />
       </section>
       <ProductBenefits features={product.features} freshnessLayers={product.id === "bobii-ball" ? product.layers : undefined} />

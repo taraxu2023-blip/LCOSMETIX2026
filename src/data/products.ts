@@ -33,7 +33,7 @@ export const products: Product[] = [{
   name: "BOBII BALL Single-Dose Container",
   brand: "BOBII BALL",
   category: "Single-dose cosmetic products",
-  summary: "Explore the BOBII BALL single-dose format, color concepts and brand-specific product development, with customization options defined for your project.",
+  summary: "BOBII BALL is a customizable single-dose packaging format for beauty brands developing skincare, makeup or fragrance. Discuss container shape, color, formula compatibility and samples with L COSMETIX.",
   features: [
     // Advantages and illustrations: supplied BOBII BALL presentation, pp. 9–12.
     // Material options retain the existing project-specific website copy.

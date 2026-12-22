@@ -48,7 +48,12 @@ export const blogArticles: BlogArticle[] = [
         paragraphs: [
           "Give every supplier the same brief. Include the market, use case, formula type, dose and expected first order. Separate the cost of a plain filled sample from individual printing, tooling and the retail pack. That lets you compare quotes on the same scope.",
         ],
-        points: ["Share the intended shelf presentation or distribution channel.", "Ask what samples represent the proposed production materials and opening design.", "Request the timing, responsibility and evidence needed for formula and pack approval."],
+        points: [
+          "Name the formula type and give the target fill per unit in grams or millilitres. Specify whether the buyer or the supplier will provide the formula.",
+          "List the trial quantity and anticipated first production order per SKU. Ask for the minimum order quantity by format and what changes if you add a custom colour or printing.",
+          "Share the intended shelf presentation or distribution channel. Specify whether a paper jar, card, carton or fitted tray should be included in the quote.",
+          "Ask for lead times from approved artwork and samples, the proposed sample materials, and who will coordinate compatibility and shipment checks.",
+        ],
       },
     ],
     next: { href: "/products/bobii-ball-single-dose-container", label: "Explore BOBII BALL single-dose containers" },
