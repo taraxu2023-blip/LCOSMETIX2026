@@ -1,0 +1,28 @@
+.blog-page { padding-bottom: clamp(3rem, 7vw, 7rem); }
+.blog-intro { padding-block: clamp(2.5rem, 6vw, 6rem) clamp(2rem, 5vw, 5rem); max-width: 72rem; }
+.blog-intro h1 { margin: 0 0 1.3rem; font-weight: 400; font-size: clamp(2.55rem, 6.3vw, 6rem); line-height: 1.04; letter-spacing: -.06em; overflow-wrap: anywhere; }
+.blog-intro > p:not(.blog-meta) { color: var(--muted); font-size: clamp(1rem, 2vw, 1.4rem); max-width: 39rem; }
+.blog-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 6vw, 5rem) clamp(1.2rem, 3vw, 3rem); }
+.blog-card { border-top: 1px solid var(--line); padding-top: 1rem; min-width: 0; }
+.blog-card a { display: block; }
+.blog-card-image { aspect-ratio: 16 / 9; background: #f5f5f2; overflow: hidden; }
+.blog-card-image img { width: 100%; height: 100%; object-fit: cover; }
+.blog-card:first-child .blog-card-image img { object-fit: contain; }
+.blog-card p:not(.blog-meta) { color: var(--muted); margin: .65rem 0 0; max-width: 39rem; }
+.blog-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; color: var(--muted); font-size: .875rem; margin: 1rem 0 .5rem; }
+.blog-card h2 { display: flex; align-items: flex-start; gap: .55rem; justify-content: space-between; font-size: clamp(1.32rem, 3vw, 2.55rem); line-height: 1.16; margin: 0; letter-spacing: -.045em; }
+.blog-card h2 svg { flex: none; margin-top: .25em; }
+.blog-card a:hover h2, .blog-reading a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.blog-back { display: inline-block; text-decoration: underline; text-underline-offset: .22em; margin-bottom: 1.4rem; }
+.blog-article-intro, .blog-copy, .blog-article-image { max-width: 57rem; margin-inline: auto; }
+.blog-article-image { width: 100%; max-height: 29rem; object-fit: contain; background: #f5f5f2; }
+.blog-copy { max-width: 44rem; font-size: clamp(1rem, 1.3vw, 1.125rem); line-height: 1.75; }
+.blog-copy section, .blog-reading { margin-top: clamp(2rem, 5vw, 3.75rem); }
+.blog-copy h2, .blog-cta h2 { font-size: clamp(1.45rem, 2.75vw, 2.5rem); letter-spacing: -.035em; margin: 0 0 .8rem; }
+.blog-copy ul { list-style: disc; padding-inline-start: 1.25em; }
+.blog-copy li { padding-block: .2rem; }
+.blog-reading a, .blog-cta a:not(.pill) { text-decoration: underline; text-underline-offset: .2em; }
+.blog-cta { border-block: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; padding-block: 1.8rem; margin-block-start: 3.5rem; }
+.blog-cta p { margin: 0; }
+.blog-cta a:not(.pill) { display: inline-flex; align-items: center; gap: .5rem; }
+@media (max-width: 42rem) { .blog-grid { grid-template-columns: minmax(0, 1fr); } }

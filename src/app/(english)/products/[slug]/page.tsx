@@ -43,7 +43,7 @@ export default async function ProductDetail({ params }: { params: Promise<{ slug
           const anchor = topic.href.split("#")[1];
           const onThisPage = anchor === "five-layer-structure" || anchor === "patents";
           return <a className="text-link" key={topic.href} id={onThisPage ? undefined : anchor} href={onThisPage ? `#${anchor}` : topic.href}>{topic.label} <ArrowUpRight size="1.0625rem" /></a>;
-        })}</nav></div></div>
+        })}<a className="text-link" href="/blog/single-dose-cosmetic-packaging-guide">Read the single-dose packaging buyer’s guide <ArrowUpRight size="1.0625rem" /></a></nav></div></div>
       </section>}
       {product.id === "bobii-ball" && <BobiiPatents />}
       {related.length > 0 && <section className="inner-container"><h2>Related products</h2><div className="application-grid">{related.map((item) => <a className="text-link" key={item.id} href={productHref(item)}>{item.name}<ArrowUpRight size="1.125rem" /></a>)}</div></section>}

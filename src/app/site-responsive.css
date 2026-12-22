@@ -31,8 +31,8 @@
     gap: calc(38 * var(--site-unit));
   }
   body .wordmark { width: calc(244 * var(--site-unit)); }
-  body .header-navigation { display: flex; gap: calc(50 * var(--site-unit)); }
-  body .header-navigation > a { font-size: calc(22 * var(--site-unit)); padding-block: calc(14 * var(--site-unit)); }
+  body .header-navigation { display: flex; gap: calc(34 * var(--site-unit)); }
+  body .header-navigation > a { font-size: calc(21 * var(--site-unit)); padding-block: calc(14 * var(--site-unit)); }
   body .header-actions { gap: calc(10 * var(--site-unit)); }
   body .site-header .header-actions .pill {
     display: inline-flex;

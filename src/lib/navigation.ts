@@ -27,4 +27,5 @@ export const siteNavigation: readonly NavigationItem[] = [
   { label: singleDoseMenu.label, href: singleDoseMenu.href, description: singleDoseMenu.description },
   { label: "OEM / ODM Solutions", href: "/oem-odm", description: "Explore formulation concepts, development and manufacturing." },
   { label: "About Us", href: "/about", description: "Meet our company, capabilities and partner network." },
+  { label: "Blog", href: "/blog", description: "Buyer guides for single-dose cosmetic packaging and sampling." },
 ] as const;

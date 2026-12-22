@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowUpRight, List, X } from "@phosphor-icons/react";
 import { siteNavigation } from "../lib/navigation";
 
-export default function Navigation({ languageSwitcher }: { languageSwitcher?: ReactNode }) {
+export default function Navigation({ languageSwitcher, activePath }: { languageSwitcher?: ReactNode; activePath?: string }) {
   const [open, setOpen] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
 
@@ -38,7 +38,7 @@ export default function Navigation({ languageSwitcher }: { languageSwitcher?: Re
         </a>
         <nav className="header-navigation" aria-label="Primary navigation">
           {siteNavigation.map(({ label, href }) => (
-            <a href={href} key={href}>{label}</a>
+            <a href={href} key={href} aria-current={activePath === href ? "page" : undefined}>{label}</a>
           ))}
         </nav>
         <div className="header-actions">
@@ -94,7 +94,7 @@ export default function Navigation({ languageSwitcher }: { languageSwitcher?: Re
           </div>
           <nav className="mega-menu-links" aria-label="Main navigation">
             {siteNavigation.map(({ label, href, description }, index) => (
-              <a key={href} href={href} onClick={closeMenu}>
+              <a key={href} href={href} aria-current={activePath === href ? "page" : undefined} onClick={closeMenu}>
                 <span className="mega-menu-number">0{index + 1}</span>
                 <span className="mega-menu-link-copy">
                   <span className="mega-menu-link-title">{label}</span>

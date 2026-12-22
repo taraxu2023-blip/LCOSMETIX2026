@@ -25,6 +25,7 @@ type PageCopy = {
 export type InquiryCopy = typeof en.inquiry;
 export type SiteCopy = {
   hero: HomeHeroCopy;
+  blog: string;
   language: string;
   navigation: Record<PageId, string>;
   menu: string;
