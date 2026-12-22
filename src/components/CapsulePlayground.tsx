@@ -70,7 +70,8 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
       let actors: Actor[] = [];
       let walls: Body[] = [];
       let letters: Body[] = [];
-      let headlineRamp: Body | null = null;
+      let headlineRamps: Body[] = [];
+      let stairEntry: { x: number; speed: number } | null = null;
       let frame = 0;
       let lastTime = 0;
       let nextSpawn = 0;
@@ -95,6 +96,12 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
       const motion = matchMedia("(prefers-reduced-motion: reduce)");
       reducedMotionRef.current = motion.matches;
 
+      const capsuleWidth = () => {
+        if (width < 600) return 32;
+        return matchMedia("(min-width: 1200px)").matches
+          ? 73 * motionScale()
+          : Math.min(73, width * 0.052);
+      };
       const render = (actor: Actor) => {
         const offsetX = -Math.sin(actor.body.angle) * actor.imageOffsetY;
         const offsetY = Math.cos(actor.body.angle) * actor.imageOffsetY;
@@ -107,15 +114,19 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
       };
       const rebuildObstacles = () => {
         letters.forEach((letter) => Composite.remove(engine.world, letter));
-        if (headlineRamp) Composite.remove(engine.world, headlineRamp);
-        headlineRamp = null;
+        headlineRamps.forEach((ramp) => Composite.remove(engine.world, ramp));
+        headlineRamps = [];
+        stairEntry = null;
         const origin = stage.getBoundingClientRect();
         const hero = stage.closest(".hero");
-        const text = hero?.querySelectorAll<HTMLElement>(
-          ".hero-brand",
-        );
-        letters = [...(text ?? [])].flatMap((element) =>
-          getGlyphRectangles(element, origin).map((rect) =>
+        const message = hero?.querySelector<HTMLElement>(".hero-message");
+        const brand = hero?.querySelector<HTMLElement>(".hero-brand");
+        const localized = hero?.classList.contains("localized-hero");
+        // On narrow layouts the brand sits below the steps, in the landing path.
+        const brandBelowSteps = localized && message && brand &&
+          brand.getBoundingClientRect().top >= message.getBoundingClientRect().bottom;
+        letters = brand && !brandBelowSteps
+          ? getGlyphRectangles(brand, origin).map((rect) =>
             Bodies.rectangle(
               rect.x + rect.width / 2,
               rect.y + rect.height / 2,
@@ -129,12 +140,37 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
                 restitution: 0.6,
               },
             ),
-          ),
-        );
+          )
+          : [];
         Composite.add(engine.world, letters);
-        const message = hero?.querySelector<HTMLElement>(".hero-message");
         const firstLine = message?.firstElementChild;
-        if (message && firstLine) {
+        if (message && localized) {
+          const lineText = document.createRange();
+          const exitClearance = capsuleWidth() * 2;
+          const ramps = Array.from(message.children).map((line, index) => {
+            lineText.selectNodeContents(line);
+            const bounds = lineText.getBoundingClientRect();
+            const start = Math.max(0, (rtl ? origin.right - bounds.right : bounds.left - origin.left) - 8);
+            const end = Math.min(width - exitClearance, (rtl ? origin.right - bounds.left : bounds.right - origin.left) + Math.min(18, bounds.height * 0.24));
+            const y = Math.max(4, bounds.top - origin.top + bounds.height * 0.07);
+            const run = end - start;
+            const drop = Math.min(bounds.height * 0.34, run * 0.22);
+            const thickness = 12;
+            const angle = Math.atan2(drop, run);
+            const body = Bodies.rectangle(
+              fromInlineStart((start + end) / 2 - Math.sin(angle) * thickness / 2),
+              y + drop / 2 + Math.cos(angle) * thickness / 2,
+              Math.hypot(run, drop),
+              thickness,
+              { angle: rtl ? -angle : angle, isStatic: true, label: `headline-ramp-step-${index + 1}`, friction: 0.022, frictionStatic: 0.035, restitution: 0.38 },
+            );
+            if (index === 0) stairEntry = { x: start + run * 0.58, speed: Math.min(1.25, run * 0.012) };
+            return { body, start: { x: fromInlineStart(start), y }, end: { x: fromInlineStart(end), y: y + drop } };
+          });
+          headlineRamps = ramps.map(({ body }) => body);
+          Composite.add(engine.world, headlineRamps);
+          stage.dataset.rampVertices = JSON.stringify(ramps.flatMap(({ start, end }) => [start, end]));
+        } else if (message && firstLine) {
           const bounds = message.getBoundingClientRect();
           const firstText = document.createRange();
           firstText.selectNodeContents(firstLine);
@@ -154,13 +190,14 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
             { x: fromInlineStart(left), y: bottom },
           ];
           const center = Vertices.centre(vertices);
-          headlineRamp = Bodies.fromVertices(center.x, center.y, [vertices], {
+          const headlineRamp = Bodies.fromVertices(center.x, center.y, [vertices], {
             isStatic: true,
             label: "headline-ramp",
             friction: 0.01,
             frictionStatic: 0.015,
             restitution: 0.48,
           });
+          headlineRamps = [headlineRamp];
           Composite.add(engine.world, headlineRamp);
           stage.dataset.rampVertices = JSON.stringify(vertices);
         }
@@ -184,26 +221,48 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
           if (pair.bodyA.parent.label === "headline-letter" || pair.bodyB.parent.label === "headline-letter") {
             stage.dataset.textHits = String(++textHits);
           }
-          if (pair.bodyA.parent.label === "headline-ramp" || pair.bodyB.parent.label === "headline-ramp") {
+          const ramp = [pair.bodyA.parent, pair.bodyB.parent].find((body) => body.label.startsWith("headline-ramp"));
+          if (ramp) {
             stage.dataset.rampHits = String(++rampHits);
+            if (ramp.label.startsWith("headline-ramp-step-")) stage.dataset.rampLevel = ramp.label.slice("headline-ramp-step-".length);
+          }
+        }
+      });
+      Events.on(engine, "collisionActive", ({ pairs }) => {
+        if (!stairEntry) return;
+        const direction = rtl ? -1 : 1;
+        const rollingSpeed = Math.min(7.5, width * 0.013);
+        for (const { bodyA, bodyB } of pairs) {
+          const a = bodyA.parent;
+          const b = bodyB.parent;
+          const ramp = headlineRamps.includes(a) ? a : b;
+          const capsule = ramp === a ? b : a;
+          if (!headlineRamps.includes(ramp) || capsule.isStatic || capsule === dragging?.actor.body) continue;
+          const offset = Vector.rotate(Vector.sub(capsule.position, ramp.position), -ramp.angle);
+          if (offset.y >= 0) continue;
+
+          const velocity = Body.getVelocity(capsule);
+          // Keep a capsule rolling even when it lands on its flat tip.
+          if (velocity.x * direction < rollingSpeed) {
+            Sleeping.set(capsule, false);
+            Body.setVelocity(capsule, {
+              x: direction * Math.min(rollingSpeed, Math.max(0, velocity.x * direction) + 0.65),
+              y: velocity.y,
+            });
           }
         }
       });
       const targetCount = () => (width < 600 ? 13 : 24);
       const spawn = (staticPose = false) => {
         const small = width < 600;
-        const spriteWidth = small
-          ? 32
-          : matchMedia("(min-width: 1200px)").matches
-            ? 73 * motionScale()
-            : Math.min(73, width * 0.052);
+        const spriteWidth = capsuleWidth();
         const spriteHeight = spriteWidth * (1127 / 764);
         const radius = spriteWidth * 0.465;
         const staticCount = small ? 7 : 13;
         const x = staticPose
           ? spriteWidth +
             (spawned / (staticCount - 1)) * (width - spriteWidth * 2)
-          : fromInlineStart(Math.max(spriteWidth, width * 0.075));
+          : fromInlineStart(stairEntry?.x ?? Math.max(spriteWidth, width * 0.075));
         const y = staticPose ? height - spriteHeight * 0.52 : -spriteHeight;
         if (!staticPose) stage.dataset.spawnX = String(Math.round(x));
         const ball = Bodies.circle(x, y + spriteWidth * 0.15, radius, {
@@ -234,7 +293,7 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
         Body.setAngle(body, entryAngles[orientationIndex] + tilt);
         if (!staticPose) {
           Body.setVelocity(body, {
-            x: (small ? 2.6 : 4.8) * motionScale() * (rtl ? -1 : 1),
+            x: (stairEntry?.speed ?? (small ? 2.6 : 4.8)) * motionScale() * (rtl ? -1 : 1),
             y: 1.8 * motionScale(),
           });
         }
@@ -294,6 +353,7 @@ export default function CapsulePlayground({ copy }: { copy: CapsuleAnimationCopy
         rampHits = 0;
         stage.dataset.textHits = "0";
         stage.dataset.rampHits = "0";
+        delete stage.dataset.rampLevel;
         nextSpawn = 0;
         if (reducedMotionRef.current) {
           const count = width < 600 ? 7 : 13;

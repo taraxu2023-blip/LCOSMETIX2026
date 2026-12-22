@@ -6,7 +6,8 @@
 .localized-header img { width: clamp(7.5rem, 14vw, 13rem); height: auto; display: block; }
 .localized-home { position: relative; }
 .localized-home > .localized-header { position: relative; z-index: 10; border-bottom: 0; }
-.localized-hero .hero-message { max-width: 61%; font-size: .51em; white-space: normal; overflow-wrap: anywhere; }
+.localized-hero .hero-message { align-items: flex-start; max-width: 61%; font-size: .58em; white-space: nowrap; }
+html:is([lang="zh-Hans"], [lang="ja"], [lang="ko"]) .localized-hero .hero-message { font-size: .67em; }
 .localized-hero .hero-brand { font-size: .86em; margin-inline-start: auto; margin-inline-end: 0; }
 .localized-hero .hero-intro { inset-inline-start: auto; inset-inline-end: 0; }
 [dir="rtl"] .localized-hero .hero-message { letter-spacing: 0; }
@@ -42,6 +43,13 @@
 }
 @media (max-width: 1199px) {
   .localized-hero .hero-main { margin-block-start: clamp(1.75rem, 4.5vw, 3.5rem); }
+  .localized-hero .capsule-playground { top: 0; }
+}
+@media (min-width: 761px) and (max-width: 1199px) {
+  .localized-hero .hero-intro { top: calc(100% + .5rem); }
+}
+@media (max-width: 760px) {
+  .localized-hero .hero-message { line-height: max(1.18em, 2.5rem); }
 }
 @media (max-width: 48rem) {
   .localized-nav { display: none; }
@@ -50,7 +58,7 @@
   .localized-header-actions .pill { min-height: 2.5rem; font-size: .8rem; padding-inline: .65rem; }
   .localized-hero { height: calc(100svh - 7rem); min-height: 40rem; }
   .localized-hero .hero-title-layout { gap: 1rem; }
-  .localized-hero .hero-message { max-width: 100%; font-size: .72em; }
+  .localized-hero .hero-message { max-width: 100%; font-size: min(.72em, 7.6vw); }
   .localized-hero .hero-brand { margin-inline-end: 0; }
   .localized-hero .hero-intro { margin-inline: auto 0; }
   [dir="rtl"] .localized-hero .playground-controls { right: 1.25rem; }
