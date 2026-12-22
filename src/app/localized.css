@@ -5,7 +5,15 @@
 .localized-header { align-items: center; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 1.5rem; padding: 1.15rem clamp(1.1rem, 4vw, 4rem); border-bottom: 1px solid #d9d9d5; }
 .localized-header img { width: clamp(7.5rem, 14vw, 13rem); height: auto; display: block; }
 .localized-nav, .localized-footer nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.3rem; }
-.localized-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: .24em; }
+.localized-nav a[aria-current="page"], .localized-menu-links a[aria-current="page"] { text-decoration: underline; text-underline-offset: .24em; }
+.localized-header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.localized-header-quote { background: #f1f1ee; }
+.localized-header-quote, .localized-menu summary { gap: .5rem; padding-inline: .8rem; }
+.localized-menu { position: relative; }
+.localized-menu summary { border: 1px solid #d4d4cf; cursor: pointer; list-style: none; }
+.localized-menu summary::-webkit-details-marker { display: none; }
+.localized-menu-links { position: absolute; inset-inline-end: 0; z-index: 50; display: grid; gap: .7rem; min-width: 13rem; padding: .9rem; margin-block-start: .5rem; border: 1px solid #deded8; border-radius: .75rem; background: #fff; }
+.localized-menu-links a:hover { text-decoration: underline; }
 .localized-main { padding-block: clamp(2rem, 6vw, 6rem); }
 .localized-intro { padding-block-end: clamp(2rem, 5vw, 5rem); max-width: 68rem; }
 .localized-intro h1 { font-size: clamp(2.3rem, 6vw, 5rem); line-height: 1.11; overflow-wrap: anywhere; }
@@ -23,7 +31,10 @@
 [dir="rtl"] .localized-site { font-family: Arial, sans-serif; }
 [dir="rtl"] .localized-site input[type="email"], [dir="rtl"] .localized-site input[type="tel"] { direction: ltr; text-align: end; }
 @media (max-width: 48rem) {
-  .localized-nav { order: 3; width: 100%; font-size: .9rem; }
+  .localized-nav { display: none; }
+  .localized-header { gap: .75rem; }
+  .localized-header-actions { gap: .4rem; }
+  .localized-header-actions .pill { min-height: 2.5rem; font-size: .8rem; padding-inline: .65rem; }
   .localized-section:has(img) { grid-template-columns: minmax(0, 1fr); }
   .site-header .language-switcher summary { font-size: .75rem; padding-inline: .45rem; gap: .25rem; }
   .site-header:has(.language-switcher) { gap: .5rem; }

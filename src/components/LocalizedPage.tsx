@@ -1,3 +1,4 @@
+import { ArrowUpRight, List } from "@phosphor-icons/react/dist/ssr";
 import { company } from "../data/company";
 import { getProductById } from "../data/products";
 import { bobiiPatents } from "../data/patents";
@@ -22,6 +23,8 @@ export default function LocalizedPage({ locale, id, path }: { locale: Translated
   const page = dictionary.pages[id];
   const home = localizedPath(locale, "/");
   const navigation = translatedPages.filter(({ id }) => id !== "home");
+  const navigationLinks = navigation.map((item) => <a key={item.path} href={localizedPath(locale, item.path)}
+    aria-current={item.id === id ? "page" : undefined}>{dictionary.navigation[item.id]}</a>);
   const featureImages = product?.features.map(({ media }) => media.images[0]) ?? [];
   const images = id === "product" ? featureImages
     : id === "home" || id === "innovations" ? [featureImages[0], featureImages[1]]
@@ -31,11 +34,15 @@ export default function LocalizedPage({ locale, id, path }: { locale: Translated
     <a href="#content" className="skip-link">{dictionary.skip}</a>
     <header className="localized-header">
       <a href={home}><img src={logo} width="256" height="34" alt={company.displayName} /></a>
-      <nav aria-label={dictionary.menu} className="localized-nav">
-        {navigation.map((item) => <a key={item.path} href={localizedPath(locale, item.path)}
-          aria-current={item.id === id ? "page" : undefined}>{dictionary.navigation[item.id]}</a>)}
-      </nav>
-      <LanguageSwitcher locale={locale} path={path} label={dictionary.language} />
+      <nav aria-label={dictionary.menu} className="localized-nav">{navigationLinks}</nav>
+      <div className="localized-header-actions">
+        <LanguageSwitcher locale={locale} path={path} label={dictionary.language} />
+        <a href="#inquiry" className="pill localized-header-quote">{dictionary.quote}<ArrowUpRight size="1rem" /></a>
+        <details className="localized-menu">
+          <summary className="pill">{dictionary.menu}<List size="1.125rem" /></summary>
+          <nav aria-label={dictionary.menu} className="localized-menu-links">{navigationLinks}</nav>
+        </details>
+      </div>
     </header>
     <main id="content" className="inner-container localized-main">
       <section className="localized-intro">
