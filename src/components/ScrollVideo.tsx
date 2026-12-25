@@ -16,7 +16,11 @@ export default function ScrollVideo({ src, poster, label, width, height, style }
 
   useEffect(() => {
     const video = ref.current;
-    if (!video || !window.IntersectionObserver) return;
+    if (!video) return;
+    if (!window.IntersectionObserver) {
+      video.poster = poster;
+      return;
+    }
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     let inView = false;
     let manuallyPaused = false;
@@ -67,6 +71,11 @@ export default function ScrollVideo({ src, poster, label, width, height, style }
       if (!inView || document.hidden) pauseAutomatically();
     }
 
+    const posterObserver = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      video.poster = poster;
+      posterObserver.disconnect();
+    }, { rootMargin: "200px 0px" });
     const observer = new IntersectionObserver(([entry]) => {
       const visible = entry.isIntersecting && entry.intersectionRatio >= 0.35;
       if (visible === inView) return;
@@ -78,11 +87,13 @@ export default function ScrollVideo({ src, poster, label, width, height, style }
     video.addEventListener("play", onPlay);
     document.addEventListener("visibilitychange", syncPlayback);
     reducedMotion.addEventListener("change", syncPlayback);
+    posterObserver.observe(video);
     observer.observe(video);
 
     return () => {
       disposed = true;
       inView = false;
+      posterObserver.disconnect();
       observer.disconnect();
       video.removeEventListener("pause", onPause);
       video.removeEventListener("play", onPlay);
@@ -90,9 +101,9 @@ export default function ScrollVideo({ src, poster, label, width, height, style }
       reducedMotion.removeEventListener("change", syncPlayback);
       video.pause();
     };
-  }, [src]);
+  }, [src, poster]);
 
-  return <video ref={ref} controls muted playsInline loop preload="none" poster={poster}
+  return <video ref={ref} controls muted playsInline loop preload="none"
     width={width} height={height} style={style} aria-label={label}>
     <source src={src} type="video/mp4" />
     Your browser does not support this video. <a href={src}>Open the video</a>.

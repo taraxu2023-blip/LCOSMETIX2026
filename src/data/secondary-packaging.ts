@@ -50,7 +50,7 @@ export const secondaryPackaging = [
     description: "",
     advantages: [],
     bestFor: "",
-    alt: "Pink Gachapon machine filled with colourful single-dose capsules", width: 1400, height: 1400, smallWidth: 700,
+    alt: "Pink Gachapon machine filled with colourful single-dose capsules", width: 1792, height: 1344, smallWidth: 700,
     source: "次抛扭蛋机图片.png",
   },
   {

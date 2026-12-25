@@ -1,4 +1,5 @@
 import { decemberArticles } from "./blog-2026-12-25";
+import { capsuleStructureImage } from "./media";
 import type { Locale } from "../lib/i18n";
 
 type BlogSection = {
@@ -14,6 +15,7 @@ export type BlogArticle = {
   description: string;
   category: string;
   image: { src: string; alt: string; width: number; height: number };
+  cardImage?: { src: string; width: number; height: number };
   publishedAt: string;
   sections: BlogSection[];
   next: { href: string; label: string };
@@ -107,7 +109,8 @@ export const blogArticles: BlogArticle[] = [
     title: "Cosmetic Packaging Compatibility Testing: What To Check",
     description: "Plan a cosmetic packaging compatibility study with the actual formula, contact materials, closure and expected storage and use conditions.",
     category: "Compatibility testing",
-    image: { src: "/assets/five-layer.png", alt: "Exploded diagram of the five material layers in the BOBII BALL capsule", width: 1834, height: 1601 },
+    image: { ...capsuleStructureImage.full, alt: "Exploded diagram of the five material layers in the BOBII BALL capsule" },
+    cardImage: capsuleStructureImage.preview,
     publishedAt: "2026-12-22",
     sections: [
       {

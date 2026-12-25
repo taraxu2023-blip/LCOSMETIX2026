@@ -59,7 +59,7 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
       <div className="blog-grid">
         {articles.map((article) => <article className="blog-card" key={article.slug}>
           <a href={localizedPath(locale, articlePath(article))}>
-            <div className="blog-card-image"><img {...article.image} loading="lazy" decoding="async" /></div>
+            <div className="blog-card-image"><img {...(article.cardImage ?? article.image)} alt={article.image.alt} loading="lazy" decoding="async" /></div>
             <p className="blog-meta">{article.category} <span aria-hidden="true">·</span> <time dateTime={article.publishedAt}>{articleDate(article.publishedAt, language)}</time></p>
             <h2>{article.title} <ArrowUpRight size="1.25rem" aria-hidden="true" /></h2>
             <p>{article.description}</p>

@@ -1,3 +1,5 @@
+import { capsuleStructureImage } from "./media.ts";
+
 export type ProductFeature = {
   id: string;
   title: string;
@@ -50,7 +52,7 @@ export const products: Product[] = [{
       description: "A co-extruded PE / adhesive / EVOH / adhesive / PE shell helps limit oxygen permeation and protect formula freshness. Inner PE contacts the formula, while outer PE provides mechanical protection.",
       details: ["Five-layer co-extrusion", "EVOH oxygen barrier", "Protective PE layers"],
       media: { layout: "structure", images: [
-        { src: "/assets/five-layer.png", alt: "Exploded BOBII BALL shell showing the five protective layers", width: 1834, height: 1601 },
+        { ...capsuleStructureImage.full, alt: "Exploded BOBII BALL shell showing the five protective layers" },
       ] },
     },
     {
@@ -66,7 +68,7 @@ export const products: Product[] = [{
       description: "A clip-on single-dose format designed for travel, everyday bags and on-the-go routines. The carabiner-style holder keeps capsules visible and easy to carry, while each dose stays protected until use.",
       details: ["Clip-on carry", "Visible capsule selection", "Travel-ready format"],
       media: { layout: "travel", images: [
-        { src: "/assets/benefits/portable-carabiner.png", alt: "Pink and turquoise L COSMETIX single-dose capsules in clip-on carabiner holders", width: 1160, height: 1356 },
+        { src: "/assets/benefits/portable-carabiner.webp", alt: "Pink and turquoise L COSMETIX single-dose capsules in clip-on carabiner holders", width: 1160, height: 1356 },
       ] },
     },
     {
@@ -103,7 +105,7 @@ export const products: Product[] = [{
   ],
   specifications: { capacityMl: null, dimensionsMm: null, moq: null, leadTimeDays: null, model: null },
   media: {
-    structure: "/assets/five-layer.png",
+    structure: capsuleStructureImage.full.src,
     video: null,
     videoWidth: null,
     videoHeight: null,
