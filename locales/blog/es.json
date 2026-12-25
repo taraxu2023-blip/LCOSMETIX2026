@@ -9,6 +9,123 @@
   "related": "Artículos relacionados",
   "back": "Volver al blog",
   "articles": {
+    "fragrance-sample-packaging-spray-vial-single-dose": {
+      "title": "Envases para muestras de perfume: vaporizador, aplicador o monodosis",
+      "description": "Compare viales con spray, viales de aplicación directa, tarjetas perfumadas y monodosis según la prueba, el canal de distribución y las verificaciones necesarias.",
+      "category": "Muestras de fragancias",
+      "alt": "Líquido dorado translúcido que ilustra una fórmula de fragancia",
+      "action": "Consultar una combinación de fórmula y envase",
+      "sections": [
+        {
+          "heading": "Empiece por la forma de probar la fragancia",
+          "paragraphs": [
+            "Si la muestra debe reproducir una pulverización, elija un vial con spray. Para aplicar directamente una pequeña cantidad, valore un vial de toque o una monodosis. Una tarjeta perfumada sirve para una primera impresión sobre papel. Defina ese gesto antes de fijar el volumen, la forma o la tarjeta de presentación.",
+            "Un set de descubrimiento puede permitir comparar tres fragancias durante varios días. En cambio, una muestra de aceite perfumado de mostrador puede estar pensada para una sola aplicación. Cambian las exigencias de apertura, dosificación y sujeción."
+          ]
+        },
+        {
+          "heading": "Compare cuatro formatos",
+          "points": [
+            "Vial con spray. Revise el patrón de pulverización, el cebado, el número de pulsaciones útiles y la protección del pulsador. Compárelo con el tamaño de venta si el gesto debe coincidir.",
+            "Vial de aplicación directa. Compruebe la transferencia al aplicador y el cierre entre usos, si procede. Evalúe la fórmula real con los componentes seleccionados.",
+            "Monodosis. Defina cuánto producto exige una aplicación y compare la cantidad envasada con la realmente dispensada. Revise la fuerza de apertura, los derrames y el residuo.",
+            "Tarjeta perfumada. Evalúe la fragancia sobre el soporte previsto y en el momento esperado de uso. Si la campaña requiere una prueba en piel, prevea otra muestra."
+          ]
+        },
+        {
+          "heading": "Describa la fórmula y el canal al proveedor",
+          "paragraphs": [
+            "Indique si la base es alcohólica, oleosa o de otro tipo y proporcione una muestra o ficha adecuada. Especifique volumen, aplicación, almacenamiento y canal. Pruebe el inserto de comercio electrónico dentro del envío real. En un set, compruebe que cada fragancia se reconoce al sacarla de su bandeja.",
+            "Acuerde cómo comprobar fugas, cambios de olor o aspecto, compatibilidad y manipulación. Use la fórmula final y un envase representativo. La maqueta vacía sirve para revisar el diseño y la unidad llena se evalúa por separado."
+          ]
+        },
+        {
+          "heading": "¿Sirve un formato para todas las fragancias?",
+          "paragraphs": [
+            "Un spray alcohólico y un aceite de aplicación directa pueden comportarse de forma distinta aunque compartan fragancia. Antes de aprobar las muestras de producción, identifique la fórmula, los componentes y los criterios de aceptación de cada versión."
+          ]
+        }
+      ]
+    },
+    "secondary-packaging-single-dose-cosmetics": {
+      "title": "Embalaje secundario para cosméticos monodosis: tarjetas, bandejas y bolsas",
+      "description": "Compare tarjetas, estuches, bandejas, bolsas y tiras colgantes. Defina el número de dosis, la sujeción y las pruebas de distribución antes de aprobar el arte final.",
+      "category": "Embalaje secundario",
+      "alt": "Estuche de cartón y bandeja ajustada para envases cosméticos monodosis",
+      "action": "Ver el embalaje secundario de L COSMETIX",
+      "sections": [
+        {
+          "heading": "Defina la función del embalaje exterior",
+          "paragraphs": [
+            "El embalaje secundario agrupa y presenta los envases primarios llenos. Para elegirlo, indique cuántas unidades se venden juntas, en qué orden se usan y por qué canal llegan al cliente. Una tarjeta de muestra, una rutina de siete dosis y una bolsa de recargas sueltas exigen distinta sujeción e información.",
+            "Describa la unidad de venta en una frase. Por ejemplo, siete unidades selladas por separado y vendidas juntas, con extracción individual y orden impreso dentro del estuche."
+          ]
+        },
+        {
+          "heading": "Adapte la estructura al canal de venta",
+          "points": [
+            "Tarjeta plegada. Útil para unas pocas dosis con instrucciones o una llamada a la acción. Compruebe que la unidad llena no se suelta y que se retira sin romper el texto útil.",
+            "Estuche con bandeja ajustada. Considérelo para sets de descubrimiento, regalos y rutinas numeradas. Las dosis restantes deben quedar en su sitio tras extraer la primera.",
+            "Bolsa. Puede servir para recargas sueltas o kits sin un orden fijo. Revise la facilidad de cierre y el estado de las dosis tras la manipulación.",
+            "Tira colgante o blíster en caja. Compruebe el ajuste en el expositor y la visibilidad con el envase lleno, a la distancia de observación real."
+          ]
+        },
+        {
+          "heading": "Apruebe un prototipo montado antes de cerrar el troquel",
+          "paragraphs": [
+            "Entregue al transformador las dimensiones de la unidad llena, sus tolerancias, el número de dosis y la orientación. Revise sujeción, holgura para la tapa, sentido de apertura, espacio de etiqueta y tiempo de montaje. Incluya el folleto o la tarjeta previstos.",
+            "Determine qué daño vuelve inutilizable el paquete antes de definir la prueba de transporte. Para venta directa, evalúe el kit en el envío habitual con los insertos y el relleno. Para tienda, comunique la caja completa y el recorrido al centro de ensayos."
+          ]
+        },
+        {
+          "heading": "¿Qué debe incluir la solicitud de presupuesto?",
+          "paragraphs": [
+            "Indique dimensiones, dosis por unidad de venta, canal, volúmenes, artes finales, responsables de montaje y lugar de entrega. Pida precios separados para embalaje exterior, inserto, preparación gráfica y montaje."
+          ]
+        }
+      ]
+    },
+    "cosmetic-packaging-rfq-moq-tooling-checklist": {
+      "title": "Solicitud de presupuesto para envases cosméticos: MOQ, moldes y muestras",
+      "description": "Prepare una solicitud comparable: especifique fórmula, dosis, volúmenes, decoración, moldes y aprobación de muestras.",
+      "category": "Compra de envases",
+      "alt": "Distintos colores y acabados de los envases cosméticos BOBII BALL",
+      "action": "Conocer el proceso de desarrollo de L COSMETIX",
+      "sections": [
+        {
+          "heading": "Fije un alcance común antes de pedir precios",
+          "paragraphs": [
+            "En la solicitud de presupuesto (RFQ), indique si necesita envases vacíos, unidades llenas o kits listos para vender. Aclare quién aporta la fórmula, quién llena y monta y dónde deben entregarse los productos.",
+            "Envíe el mismo resumen de fórmula, dosis, volúmenes y requisitos de decoración a todos. Una unidad llena y un envase vacío pueden verse iguales en una foto y tener costes distintos."
+          ]
+        },
+        {
+          "heading": "Incluya siete datos en la consulta",
+          "points": [
+            "Fórmula y uso. Indique categoría, textura, ingredientes sensibles o disolventes relevantes y método de aplicación.",
+            "Dosis y formato. Especifique cantidad, unidad de medida, forma, apertura y dimensiones para el estuche, bandeja o máquina.",
+            "Cantidad. Distinga entre lote piloto y comercial. Indique variantes y cantidades por color o arte final.",
+            "Decoración. Detalle colores, acabados, versiones y la muestra que debe aprobarse antes de imprimir.",
+            "Embalaje y montaje. Informe de las unidades por paquete y de qué insertos, estuches, montaje o preparación debe incluir la oferta.",
+            "Destino e hito. Indique mercado, punto de entrega y si la fecha corresponde a la primera muestra, un piloto o producto terminado.",
+            "Validación. Defina quién aporta las muestras llenas, las pruebas incluidas y el criterio para autorizar la producción."
+          ]
+        },
+        {
+          "heading": "Compare MOQ, moldes y plazos con el mismo criterio",
+          "paragraphs": [
+            "Pregunte si el pedido mínimo (MOQ) se aplica al envase, a cada color, a cada impresión o al lote de llenado. Indique las cantidades por variante para saber qué mínimo condiciona el pedido.",
+            "Separe el coste unitario de los cargos puntuales por moldes y arte final. Aclare el alcance y la propiedad de los moldes, así como posibles costes de preparación en pedidos posteriores. Pida el punto de partida del plazo, como la aprobación gráfica, la muestra llena o la recepción de materiales."
+          ]
+        },
+        {
+          "heading": "Cierre la consulta con una muestra aprobada",
+          "paragraphs": [
+            "Pida una muestra representativa del material, la decoración y el cierre, y un piloto lleno si necesita comprobar compatibilidad o funcionamiento en línea. Registre responsables, cambios que requieren aprobación y costes excluidos en la hoja de comparación."
+          ]
+        }
+      ]
+    },
     "single-dose-cosmetic-packaging-guide": {
       "title": "Guía de compra de envases cosméticos monodosis",
       "description": "Compara cápsulas, sobres y ampollas para muestras, kits de tratamiento y venta al por menor.",

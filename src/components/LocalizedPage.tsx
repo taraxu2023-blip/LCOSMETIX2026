@@ -2,7 +2,7 @@ import { company } from "../data/company";
 import { getProductById } from "../data/products";
 import { bobiiPatents } from "../data/patents";
 import { dictionaries, type PageId } from "../lib/locale-pages";
-import type { TranslatedLocale } from "../lib/i18n";
+import type { TranslatedSiteLocale } from "../lib/i18n";
 import HomeHero from "./HomeHero";
 import LocalizedSite from "./LocalizedSite";
 import ProjectForm from "./ProjectForm";
@@ -17,7 +17,7 @@ const sectionsByPage: Record<PageId, readonly string[]> = {
 };
 const product = getProductById("bobii-ball");
 
-export default function LocalizedPage({ locale, id, path }: { locale: TranslatedLocale; id: PageId; path: string }) {
+export default function LocalizedPage({ locale, id, path }: { locale: TranslatedSiteLocale; id: PageId; path: string }) {
   const dictionary = dictionaries[locale];
   const page = dictionary.pages[id];
   const featureImages = product?.features.map(({ media }) => media.images[0]) ?? [];

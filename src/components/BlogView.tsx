@@ -1,8 +1,8 @@
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { articleDate, articlePath, blogArticles, blogPath, isBlogArticleAvailable, type BlogArticle } from "../data/blog";
 import { blogCopy, localizeBlogArticle } from "../lib/blog-content";
-import { languages, localizedPath, type Locale } from "../lib/i18n";
-import { dictionaries, english } from "../lib/locale-pages";
+import { languages, localizedPath, siteLocaleFor, type Locale } from "../lib/i18n";
+import { dictionaries, english, traditionalBlogNavigation } from "../lib/locale-pages";
 import { siteUrl } from "../lib/seo";
 import Footer from "./Footer";
 import LanguageSwitcher from "./LanguageSwitcher";
@@ -13,8 +13,9 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
   const copy = blogCopy(locale);
   const language = languages[locale].tag;
   const path = original ? articlePath(original) : blogPath;
-  const quote = locale === "en" ? english.inquiry.submit : dictionaries[locale].quote;
-  const quoteLink = localizedPath(locale, "/") + "#contact";
+  const quote = locale === "en" ? english.inquiry.submit : locale === "zh-hant" ? traditionalBlogNavigation.quote : dictionaries[locale].quote;
+  const siteLocale = siteLocaleFor(locale);
+  const quoteLink = localizedPath(siteLocale, "/") + "#contact";
   const articles = blogArticles.filter((article) => isBlogArticleAvailable(article, locale)).map((article) => localizeBlogArticle(article, locale));
   const published = original && localizeBlogArticle(original, locale);
   const content = <main id="content" className={locale === "en" ? "inner-page blog-page" : "blog-page localized-blog-page"}>
@@ -28,8 +29,8 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
         datePublished: published.publishedAt,
         inLanguage: language,
         mainEntityOfPage: siteUrl + localizedPath(locale, path),
-        author: { "@type": "Organization", name: "L COSMETIX", url: siteUrl + localizedPath(locale, "/about") },
-        publisher: { "@type": "Organization", name: "L COSMETIX", url: siteUrl + localizedPath(locale, "/") },
+        author: { "@type": "Organization", name: "L COSMETIX", url: siteUrl + localizedPath(siteLocale, "/about") },
+        publisher: { "@type": "Organization", name: "L COSMETIX", url: siteUrl + localizedPath(siteLocale, "/") },
       }).replace(/</g, "\\u003c") }} />
       <header className="blog-intro blog-article-intro">
         <a href={localizedPath(locale, blogPath)} className="blog-back"><span aria-hidden="true">{languages[locale].dir === "rtl" ? "→" : "←"}</span> {copy.back}</a>
@@ -45,7 +46,7 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
           {section.points && <ul>{section.points.map((point) => <li key={point}>{point}</li>)}</ul>}
         </section>)}
         <aside className="blog-cta">
-          <div><h2>{copy.articleCta}</h2><a href={localizedPath(locale, published.next.href)}>{published.next.label} <ArrowUpRight size="1rem" /></a></div>
+          <div><h2>{copy.articleCta}</h2><a href={localizedPath(siteLocale, published.next.href)}>{published.next.label} <ArrowUpRight size="1rem" /></a></div>
           <a className="pill dark-pill" href={quoteLink}>{quote} <ArrowUpRight size="1rem" /></a>
         </aside>
         <nav className="blog-reading" aria-label={copy.related}>

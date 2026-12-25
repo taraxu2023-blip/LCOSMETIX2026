@@ -1,6 +1,6 @@
 import type { BlogArticle } from "./blog";
 
-const edition = { publishedAt: "2026-12-25", locales: ["en", "zh"] } as const;
+const edition = { publishedAt: "2026-12-25" } as const;
 
 export const decemberArticles: BlogArticle[] = [
   {

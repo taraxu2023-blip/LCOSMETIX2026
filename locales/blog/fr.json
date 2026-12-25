@@ -9,6 +9,123 @@
   "related": "Articles associés",
   "back": "Retour au blog",
   "articles": {
+    "fragrance-sample-packaging-spray-vial-single-dose": {
+      "title": "Échantillons de parfum : flacon spray, flacon à tamponner ou unidose ?",
+      "description": "Comparez sprays, flacons à tamponner, cartes parfumées et unidoses selon le rituel d’essai, le canal de distribution et les tests à prévoir.",
+      "category": "Échantillonnage de parfum",
+      "alt": "Une texture liquide dorée translucide illustrant une formule parfumée",
+      "action": "Échanger sur votre combinaison formule-emballage",
+      "sections": [
+        {
+          "heading": "Partir du geste d’essai",
+          "paragraphs": [
+            "Choisissez un flacon spray si l’échantillon doit reproduire une pulvérisation. Pour appliquer une petite quantité directement sur la peau, étudiez un flacon à tamponner ou une unidose. Une carte parfumée permet une première découverte sur papier. Définissez le geste avant le volume, la forme ou le support.",
+            "Dans un coffret de découverte, le client peut comparer trois parfums sur plusieurs jours. Une huile parfumée distribuée en boutique peut être destinée à une seule application. Les exigences d’ouverture, de dosage et de maintien diffèrent."
+          ]
+        },
+        {
+          "heading": "Comparer quatre formats",
+          "points": [
+            "Flacon spray. Contrôlez la forme du jet, l’amorçage, le nombre de pulvérisations utiles et la protection du bouton. Comparez l’échantillon au produit grand format si le geste doit être similaire.",
+            "Flacon à tamponner. Vérifiez le transfert vers l’applicateur et la fermeture après usage si le flacon doit resservir. Testez la formule réelle avec les composants retenus.",
+            "Unidose. Définissez la quantité nécessaire par application et comparez le volume rempli à la quantité réellement délivrée. Vérifiez l’effort d’ouverture, les débordements et le résidu.",
+            "Carte parfumée. Évaluez l’odeur sur le support prévu, au moment où la carte sera utilisée. Prévoyez un autre échantillon si l’essai sur la peau est essentiel."
+          ]
+        },
+        {
+          "heading": "Préciser la formule et le canal au fournisseur",
+          "paragraphs": [
+            "Indiquez le type de base, alcoolique, huileuse ou autre, et joignez un échantillon ou un résumé. Précisez le volume, le mode d’application, la durée de stockage et le canal. Testez un échantillon de vente en ligne dans son colis réel. Dans un coffret, vérifiez que le parfum reste identifiable après son retrait du plateau.",
+            "Convenez des critères de fuite, d’évolution olfactive et visuelle, de compatibilité et de manipulation. Utilisez la formule finale et un emballage représentatif. Une maquette vide aide à valider la forme, puis le pack rempli fait l’objet de sa propre évaluation."
+          ]
+        },
+        {
+          "heading": "Un format convient-il à tous les parfums ?",
+          "paragraphs": [
+            "Un spray alcoolique et une huile à appliquer directement peuvent se comporter différemment, même avec la même senteur. Avant de valider les échantillons de production, identifiez pour chaque version la formule, les composants et les critères d’acceptation."
+          ]
+        }
+      ]
+    },
+    "secondary-packaging-single-dose-cosmetics": {
+      "title": "Emballage secondaire des cosmétiques unidoses : cartes, plateaux et sachets",
+      "description": "Comparez les cartes, étuis, plateaux, sachets et bandes à suspendre. Fixez le nombre de doses, leur maintien et les essais de transport avant de valider le graphisme.",
+      "category": "Emballage secondaire",
+      "alt": "Un étui en carton et un plateau ajusté pour des unidoses cosmétiques",
+      "action": "Voir les concepts d’emballage secondaire de L COSMETIX",
+      "sections": [
+        {
+          "heading": "Définir le rôle de l’emballage extérieur",
+          "paragraphs": [
+            "L’emballage secondaire regroupe et présente les contenants primaires remplis. Le nombre de doses, l’ordre d’utilisation et le canal déterminent le choix. Une carte d’échantillon, une routine de sept doses et des recharges en sachet demandent des solutions de maintien et d’information différentes.",
+            "Décrivez l’unité de vente en une phrase. Par exemple, sept doses scellées séparément, vendues ensemble, prélevées une à une, avec leur ordre imprimé à l’intérieur de l’étui."
+          ]
+        },
+        {
+          "heading": "Adapter la structure au canal",
+          "points": [
+            "Carte pliée. Utile pour quelques doses avec des instructions ou un message imprimé. Vérifiez que les doses restent fixées et se détachent sans déchirer le texte utile.",
+            "Étui avec plateau ajusté. Adapté aux coffrets découverte, aux cadeaux et aux routines numérotées. Vérifiez le maintien des doses restantes après le retrait de la première.",
+            "Sachet souple. À étudier pour des recharges en vrac ou des kits sans ordre imposé. Vérifiez la fermeture et l’intégrité des doses après manipulation.",
+            "Bande à suspendre ou blister en boîte. Testez la fixation et la visibilité du pack rempli dans les conditions réelles de présentation."
+          ]
+        },
+        {
+          "heading": "Valider un prototype assemblé avant le tracé de découpe",
+          "paragraphs": [
+            "Transmettez les dimensions des doses remplies, leurs tolérances, leur nombre et leur orientation. Contrôlez le maintien, le dégagement du bouchon, le sens d’ouverture, la place du texte et le temps de montage. Intégrez la notice ou la carte prévue au prototype.",
+            "Définissez les dommages qui rendent le pack inutilisable avant de choisir l’essai. Pour la vente directe, testez l’ensemble dans son colis habituel avec les inserts et le calage. Pour le commerce de détail, communiquez au prestataire la caisse complète et le circuit de distribution."
+          ]
+        },
+        {
+          "heading": "Que mettre dans la demande de devis ?",
+          "paragraphs": [
+            "Indiquez les dimensions, le nombre de doses par unité de vente, le canal, les volumes, les versions graphiques, les responsabilités d’assemblage et le lieu de livraison. Faites chiffrer séparément l’extérieur, l’insert, la préparation graphique et le montage."
+          ]
+        }
+      ]
+    },
+    "cosmetic-packaging-rfq-moq-tooling-checklist": {
+      "title": "Devis d’emballage cosmétique : MOQ, outillage et échantillons",
+      "description": "Préparez une demande de devis comparable poste par poste en précisant la formule, la dose, les quantités, le décor, l’outillage et la validation des échantillons.",
+      "category": "Achats d’emballages",
+      "alt": "Différentes couleurs et finitions décoratives de contenants BOBII BALL",
+      "action": "Découvrir le processus de développement de L COSMETIX",
+      "sections": [
+        {
+          "heading": "Fixer un périmètre commun avant de chiffrer",
+          "paragraphs": [
+            "Précisez si la demande de devis (RFQ) couvre des contenants vides, des unités remplies ou des kits prêts à vendre. Indiquez qui fournit la formule, assure le remplissage et l’assemblage, et à quel endroit les produits doivent être livrés.",
+            "Envoyez à chaque fournisseur le même résumé de formule, la dose cible, les quantités et les attentes de décor. Une unité remplie et un contenant vide peuvent sembler identiques en photo tout en ayant des coûts différents."
+          ]
+        },
+        {
+          "heading": "Joindre sept éléments à la demande",
+          "points": [
+            "Formule et usage. Donnez la catégorie, la texture, les ingrédients sensibles ou solvants pertinents et le geste d’application.",
+            "Dose et format. Précisez la quantité, l’unité, la forme, l’ouverture et les dimensions imposées par l’étui, le plateau ou la machine.",
+            "Quantités. Distinguez le lot pilote de la commande commerciale et indiquez la répartition par teinte ou version graphique.",
+            "Décor. Listez les couleurs, finitions, fichiers et échantillons requis avant impression.",
+            "Conditionnement et montage. Indiquez le nombre de doses par pack et les inserts, étuis, opérations d’emballage ou de préparation à inclure.",
+            "Destination et échéance. Précisez le marché, le lieu de livraison et si la date vise un échantillon, un pilote ou des produits finis.",
+            "Validation. Définissez qui fournit les packs remplis, les essais inclus et la validation qui autorise la production."
+          ]
+        },
+        {
+          "heading": "Comparer MOQ, outillage et délais sur la même base",
+          "paragraphs": [
+            "Demandez si la quantité minimale (MOQ) s’applique au contenant, à chaque couleur, au décor ou au lot de remplissage. Donnez le volume de chaque version pour identifier le seuil déterminant.",
+            "Séparez le prix récurrent des frais ponctuels d’outillage et de préparation graphique. Précisez ce que l’outillage couvre, son propriétaire et les frais éventuels de remise en route. Demandez le point de départ du délai, par exemple le bon à tirer, l’approbation du pack rempli ou la réception des matières."
+          ]
+        },
+        {
+          "heading": "Clore la consultation avec un échantillon approuvé",
+          "paragraphs": [
+            "Demandez un échantillon représentatif des matières, du décor et de la fermeture, ainsi qu’un pilote rempli si la compatibilité ou la ligne de production doit être vérifiée. Consignez les signataires, les changements à faire revalider et les coûts exclus dans le tableau comparatif."
+          ]
+        }
+      ]
+    },
     "single-dose-cosmetic-packaging-guide": {
       "title": "Emballage cosmétique unidose, le guide de l’acheteur",
       "description": "Comparez capsules, sachets et ampoules pour vos échantillons, coffrets ou formats de vente.",

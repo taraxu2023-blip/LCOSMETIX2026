@@ -11,7 +11,7 @@ type Props = { params: Promise<{ locale: string; segments?: string[] }> };
 export const dynamicParams = false;
 export function generateStaticParams() {
   return locales.filter((locale) => locale !== "en").flatMap((locale) =>
-    [...translatedPages.map(({ path }) => path), blogPath, ...blogArticles.filter((article) => isBlogArticleAvailable(article, locale)).map(articlePath)]
+    [...(locale === "zh-hant" ? [] : translatedPages.map(({ path }) => path)), blogPath, ...blogArticles.filter((article) => isBlogArticleAvailable(article, locale)).map(articlePath)]
       .map((path) => ({ locale, segments: path.split("/").filter(Boolean) })),
   );
 }
@@ -25,6 +25,7 @@ async function resolvePage(params: Props["params"]) {
     if (!article || !isBlogArticleAvailable(article, locale)) notFound();
     return { kind: "blog", locale, article } as const;
   }
+  if (locale === "zh-hant") notFound();
   const page = translatedPages.find((candidate) => candidate.path === path);
   if (!page) notFound();
   return { kind: "site", locale, page } as const;

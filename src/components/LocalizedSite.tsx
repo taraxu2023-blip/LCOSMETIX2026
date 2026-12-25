@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import { ArrowUpRight, List } from "@phosphor-icons/react/dist/ssr";
 import { blogPath } from "../data/blog";
 import { company } from "../data/company";
-import { localizedPath, type TranslatedLocale } from "../lib/i18n";
-import { dictionaries, translatedPages, type PageId } from "../lib/locale-pages";
+import { localizedPath, siteLocaleFor, type TranslatedLocale } from "../lib/i18n";
+import { dictionaries, traditionalBlogNavigation, translatedPages, type PageId } from "../lib/locale-pages";
 import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function LocalizedSite({ locale, id, path, children }: {
@@ -12,10 +12,11 @@ export default function LocalizedSite({ locale, id, path, children }: {
   path: string;
   children: ReactNode;
 }) {
-  const dictionary = dictionaries[locale];
-  const home = localizedPath(locale, "/");
+  const dictionary = locale === "zh-hant" ? traditionalBlogNavigation : dictionaries[locale];
+  const siteLocale = siteLocaleFor(locale);
+  const home = localizedPath(siteLocale, "/");
   const navigationLinks = translatedPages.filter(({ id }) => id !== "home").map((item) => (
-    <a key={item.path} href={localizedPath(locale, item.path)} aria-current={item.id === id ? "page" : undefined}>
+    <a key={item.path} href={localizedPath(siteLocale, item.path)} aria-current={item.id === id ? "page" : undefined}>
       {dictionary.navigation[item.id]}
     </a>
   ));
@@ -42,7 +43,7 @@ export default function LocalizedSite({ locale, id, path, children }: {
     {children}
     <footer className="inner-container localized-footer">
       <nav aria-label={dictionary.menu}>{translatedPages.map((item) =>
-        <a key={item.path} href={localizedPath(locale, item.path)}>{dictionary.navigation[item.id]}</a>)}{blogLink}</nav>
+        <a key={item.path} href={localizedPath(siteLocale, item.path)}>{dictionary.navigation[item.id]}</a>)}{blogLink}</nav>
       <address><a href={`mailto:${company.email}`}>{company.email}</a><span>{company.address}</span></address>
     </footer>
   </div>;
