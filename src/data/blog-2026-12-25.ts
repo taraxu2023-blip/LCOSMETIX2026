@@ -9,7 +9,7 @@ export const decemberArticles: BlogArticle[] = [
     title: "Fragrance Sample Packaging: Spray Vials vs. Single-Dose Packs",
     description: "Compare spray vials, dab vials, scented cards and single-dose packs. Choose a fragrance sample by how customers will try it, where it ships and what to test.",
     category: "Fragrance sampling",
-    image: { src: "/assets/formulas/fragrance-liquid-swatch.webp", alt: "A translucent golden liquid swatch illustrating a fragrance formula", width: 1600, height: 900 },
+    image: { src: "/assets/formulas/fragrance-liquid-swatch-retouched.webp", alt: "A translucent golden liquid swatch illustrating a fragrance formula", width: 1600, height: 900 },
     sections: [
       {
         heading: "Start with how the customer will try the fragrance",
