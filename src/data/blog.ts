@@ -1,3 +1,6 @@
+import { decemberArticles } from "./blog-2026-12-25";
+import type { Locale } from "../lib/i18n";
+
 type BlogSection = {
   heading: string;
   paragraphs?: string[];
@@ -5,6 +8,7 @@ type BlogSection = {
 };
 
 export type BlogArticle = {
+  locales?: readonly Locale[];
   slug: string;
   title: string;
   description: string;
@@ -20,6 +24,7 @@ export const blogPath = "/blog";
 export const articlePath = (article: Pick<BlogArticle, "slug">) => `${blogPath}/${article.slug}`;
 
 export const blogArticles: BlogArticle[] = [
+  ...decemberArticles,
   {
     slug: "single-dose-cosmetic-packaging-guide",
     title: "Single-Dose Cosmetic Packaging: A Buyer’s Guide",
@@ -170,6 +175,10 @@ export const blogArticles: BlogArticle[] = [
 
 export function getBlogArticle(slug: string) {
   return blogArticles.find((article) => article.slug === slug);
+}
+
+export function isBlogArticleAvailable(article: BlogArticle, locale: Locale) {
+  return article.locales?.includes(locale) ?? true;
 }
 
 export const blogPaths = [blogPath, ...blogArticles.map(articlePath)];

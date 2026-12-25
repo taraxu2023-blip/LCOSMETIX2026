@@ -1,5 +1,5 @@
 import { getPublishedProducts, productHref } from "../data/products";
-import { blogPaths } from "../data/blog";
+import { articlePath, blogArticles, blogPath, isBlogArticleAvailable } from "../data/blog";
 import { locales, localizedPath, type Locale, type TranslatedLocale } from "./i18n";
 import type { HomeHeroCopy } from "../components/HomeHero";
 import en from "../../locales/en.json";
@@ -48,7 +48,9 @@ const pages = [
 const bobii = getPublishedProducts().find(({ id }) => id === "bobii-ball");
 export const translatedPages = bobii ? [...pages, { id: "product" as const, path: productHref(bobii) }] : pages;
 export function availableLocales(path: string): Locale[] {
-  return blogPaths.includes(path) || translatedPages.some((page) => page.path === path) ? locales : ["en"];
+  const article = blogArticles.find((entry) => articlePath(entry) === path);
+  if (article) return locales.filter((locale) => isBlogArticleAvailable(article, locale));
+  return path === blogPath || translatedPages.some((page) => page.path === path) ? locales : ["en"];
 }
 export function pageLinks(path: string) {
   return availableLocales(path).map((locale) => ({ locale, href: localizedPath(locale, path) }));

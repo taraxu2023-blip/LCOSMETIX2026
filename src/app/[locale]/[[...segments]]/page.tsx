@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import BlogView from "../../../components/BlogView";
 import LocalizedPage from "../../../components/LocalizedPage";
-import { blogPaths, blogPath, getBlogArticle } from "../../../data/blog";
+import { articlePath, blogArticles, blogPath, getBlogArticle, isBlogArticleAvailable } from "../../../data/blog";
 import { blogMetadata } from "../../../lib/blog-content";
 import { isLocale, locales } from "../../../lib/i18n";
 import { dictionaries, translatedPages } from "../../../lib/locale-pages";
@@ -10,9 +10,9 @@ import { pageMetadata } from "../../../lib/seo";
 type Props = { params: Promise<{ locale: string; segments?: string[] }> };
 export const dynamicParams = false;
 export function generateStaticParams() {
-  const paths = [...translatedPages.map(({ path }) => path), ...blogPaths];
   return locales.filter((locale) => locale !== "en").flatMap((locale) =>
-    paths.map((path) => ({ locale, segments: path.split("/").filter(Boolean) })),
+    [...translatedPages.map(({ path }) => path), blogPath, ...blogArticles.filter((article) => isBlogArticleAvailable(article, locale)).map(articlePath)]
+      .map((path) => ({ locale, segments: path.split("/").filter(Boolean) })),
   );
 }
 async function resolvePage(params: Props["params"]) {
@@ -22,7 +22,7 @@ async function resolvePage(params: Props["params"]) {
   if (path === blogPath) return { kind: "blog", locale } as const;
   if (segments[0] === "blog" && segments.length === 2) {
     const article = getBlogArticle(segments[1]);
-    if (!article) notFound();
+    if (!article || !isBlogArticleAvailable(article, locale)) notFound();
     return { kind: "blog", locale, article } as const;
   }
   const page = translatedPages.find((candidate) => candidate.path === path);

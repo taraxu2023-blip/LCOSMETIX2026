@@ -1,5 +1,5 @@
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
-import { articleDate, articlePath, blogArticles, blogPath, type BlogArticle } from "../data/blog";
+import { articleDate, articlePath, blogArticles, blogPath, isBlogArticleAvailable, type BlogArticle } from "../data/blog";
 import { blogCopy, localizeBlogArticle } from "../lib/blog-content";
 import { languages, localizedPath, type Locale } from "../lib/i18n";
 import { dictionaries, english } from "../lib/locale-pages";
@@ -15,7 +15,7 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
   const path = original ? articlePath(original) : blogPath;
   const quote = locale === "en" ? english.inquiry.submit : dictionaries[locale].quote;
   const quoteLink = localizedPath(locale, "/") + "#contact";
-  const articles = blogArticles.map((article) => localizeBlogArticle(article, locale));
+  const articles = blogArticles.filter((article) => isBlogArticleAvailable(article, locale)).map((article) => localizeBlogArticle(article, locale));
   const published = original && localizeBlogArticle(original, locale);
   const content = <main id="content" className={locale === "en" ? "inner-page blog-page" : "blog-page localized-blog-page"}>
     {published ? <article className="inner-container">
