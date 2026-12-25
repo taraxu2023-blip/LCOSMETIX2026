@@ -1,3 +1,4 @@
+import { bobiiDevelopmentArticles } from "./blog-2026-12-26";
 import { decemberArticles } from "./blog-2026-12-25";
 import { capsuleStructureImage } from "./media";
 import type { Locale } from "../lib/i18n";
@@ -26,6 +27,7 @@ export const blogPath = "/blog";
 export const articlePath = (article: Pick<BlogArticle, "slug">) => `${blogPath}/${article.slug}`;
 
 export const blogArticles: BlogArticle[] = [
+  ...bobiiDevelopmentArticles,
   ...decemberArticles,
   {
     slug: "single-dose-cosmetic-packaging-guide",

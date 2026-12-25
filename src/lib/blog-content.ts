@@ -12,6 +12,8 @@ import ms from "../../locales/blog/ms.json";
 import zh from "../../locales/blog/zh.json";
 import zhDecember from "../../locales/blog/zh-2026-12-25.json";
 import traditionalChinese from "../../locales/blog/zh-hant.json";
+import zhBobiiDevelopment from "../../locales/blog/zh-2026-12-26.json";
+import traditionalBobiiDevelopment from "../../locales/blog/zh-hant-2026-12-26.json";
 import ko from "../../locales/blog/ko.json";
 
 const englishBlog = {
@@ -31,7 +33,10 @@ type ArticleCopy = Pick<BlogArticle, "title" | "description" | "category" | "sec
   action: string;
 };
 const localizedBlog: Record<TranslatedLocale, typeof englishBlog & { articles: Record<string, ArticleCopy> }> = {
-  fr, es, ja, de, ru, ar, ms, zh: { ...zh, articles: { ...zh.articles, ...zhDecember } }, "zh-hant": traditionalChinese, ko,
+  fr, es, ja, de, ru, ar, ms,
+  zh: { ...zh, articles: { ...zh.articles, ...zhDecember, ...zhBobiiDevelopment } },
+  "zh-hant": { ...traditionalChinese, articles: { ...traditionalChinese.articles, ...traditionalBobiiDevelopment } },
+  ko,
 };
 
 export function blogCopy(locale: Locale) {
