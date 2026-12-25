@@ -44,10 +44,6 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
           {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           {section.points && <ul>{section.points.map((point) => <li key={point}>{point}</li>)}</ul>}
         </section>)}
-        <section className="blog-reading">
-          <h2>{copy.references}</h2>
-          <ul>{published.sources.map(({ href, label }) => <li key={href}><a href={href} lang="en">{label}</a></li>)}</ul>
-        </section>
         <aside className="blog-cta">
           <div><h2>{copy.articleCta}</h2><a href={localizedPath(locale, published.next.href)}>{published.next.label} <ArrowUpRight size="1rem" /></a></div>
           <a className="pill dark-pill" href={quoteLink}>{quote} <ArrowUpRight size="1rem" /></a>
