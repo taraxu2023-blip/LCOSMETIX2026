@@ -21,7 +21,12 @@ export default function ProjectForm({ productId, copy = english.inquiry }: { pro
   const [draft, setDraft] = useState<{ href: string; details: string } | null>(null);
   const [ready, setReady] = useState(false);
 
-  useEffect(() => { setReady(true); }, []);
+  useEffect(() => {
+    const requestedInterest = new URLSearchParams(window.location.search).get("interest");
+    const option = intentOptions.find((value) => value === requestedInterest);
+    if (option) setIntent(option);
+    setReady(true);
+  }, []);
 
   function submitInquiry(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();

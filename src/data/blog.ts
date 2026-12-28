@@ -19,6 +19,7 @@ export type BlogArticle = {
   cardImage?: { src: string; width: number; height: number };
   publishedAt: string;
   sections: BlogSection[];
+  bodyInquiry?: { afterSection: number; intent: "Samples" | "Custom development" };
   next: { href: string; label: string };
   sources: { href: string; label: string }[];
 };
@@ -103,6 +104,7 @@ export const blogArticles: BlogArticle[] = [
         ],
       },
     ],
+    bodyInquiry: { afterSection: 1, intent: "Samples" },
     next: { href: "/oem-odm", label: "Discuss serum development and OEM/ODM services" },
     sources: [{ href: "https://www.intertek.com/beauty-personal-care/cosmetic-stability-testing/", label: "Intertek · Stability and compatibility testing" }],
   },

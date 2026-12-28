@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { articleDate, articlePath, blogArticles, blogPath, isBlogArticleAvailable, type BlogArticle } from "../data/blog";
-import { blogCopy, localizeBlogArticle } from "../lib/blog-content";
+import { blogCopy, blogInquiryCopy, localizeBlogArticle } from "../lib/blog-content";
 import { languages, localizedPath, siteLocaleFor, type Locale } from "../lib/i18n";
 import { dictionaries, english, traditionalBlogNavigation } from "../lib/locale-pages";
 import { siteUrl } from "../lib/seo";
@@ -15,9 +15,12 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
   const path = original ? articlePath(original) : blogPath;
   const quote = locale === "en" ? english.inquiry.submit : locale === "zh-hant" ? traditionalBlogNavigation.quote : dictionaries[locale].quote;
   const siteLocale = siteLocaleFor(locale);
-  const quoteLink = localizedPath(siteLocale, "/") + "#contact";
+  const contactPath = localizedPath(siteLocale, "/");
+  const quoteLink = contactPath + "#contact";
   const articles = blogArticles.filter((article) => isBlogArticleAvailable(article, locale)).map((article) => localizeBlogArticle(article, locale));
   const published = original && localizeBlogArticle(original, locale);
+  const bodyInquiry = published?.bodyInquiry;
+  const bodyInquiryCopy = bodyInquiry && blogInquiryCopy[locale][bodyInquiry.intent];
   const content = <main id="content" className={locale === "en" ? "inner-page blog-page" : "blog-page localized-blog-page"}>
     {published ? <article className="inner-container">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
@@ -40,10 +43,18 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
       </header>
       <img className="blog-article-image" {...published.image} decoding="async" />
       <div className="blog-copy">
-        {published.sections.map((section) => <section key={section.heading}>
+        {published.sections.map((section, index) => <section key={section.heading}>
           <h2>{section.heading}</h2>
           {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           {section.points && <ul>{section.points.map((point) => <li key={point}>{point}</li>)}</ul>}
+          {bodyInquiry && bodyInquiryCopy && index === bodyInquiry.afterSection && (
+            <div className="blog-inline-inquiry">
+              <p>{bodyInquiryCopy.note}</p>
+              <a className="pill dark-pill" href={`${contactPath}?interest=${encodeURIComponent(bodyInquiry.intent)}#contact`}>
+                {bodyInquiryCopy.label} <ArrowUpRight size="1rem" aria-hidden="true" />
+              </a>
+            </div>
+          )}
         </section>)}
         <aside className="blog-cta">
           <div><h2>{copy.articleCta}</h2><a href={localizedPath(siteLocale, published.next.href)}>{published.next.label} <ArrowUpRight size="1rem" /></a></div>

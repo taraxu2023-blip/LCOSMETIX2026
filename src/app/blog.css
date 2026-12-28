@@ -21,6 +21,18 @@
 .blog-copy h2, .blog-cta h2 { font-size: clamp(1.45rem, 2.75vw, 2.5rem); letter-spacing: -.035em; margin: 0 0 .8rem; }
 .blog-copy ul { list-style: disc; padding-inline-start: 1.25em; }
 .blog-copy li { padding-block: .2rem; }
+.blog-inline-inquiry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .85rem 1.25rem;
+  margin-block-start: 1.5rem;
+  padding: 1.25rem;
+  background: var(--soft);
+}
+.blog-inline-inquiry p { flex: 1 1 17rem; margin: 0; }
+.blog-inline-inquiry .pill { max-width: 100%; }
+.blog-inline-inquiry svg { flex: none; }
 .blog-reading a, .blog-cta a:not(.pill) { text-decoration: underline; text-underline-offset: .2em; }
 .blog-cta { border-block: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; padding-block: 1.8rem; margin-block-start: 3.5rem; }
 .blog-cta p { margin: 0; }

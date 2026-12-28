@@ -15,6 +15,12 @@ import traditionalChinese from "../../locales/blog/zh-hant.json";
 import zhBobiiDevelopment from "../../locales/blog/zh-2026-12-26.json";
 import traditionalBobiiDevelopment from "../../locales/blog/zh-hant-2026-12-26.json";
 import ko from "../../locales/blog/ko.json";
+import inquiryCopy from "../../locales/blog/inquiry-cta.json";
+
+export const blogInquiryCopy: Record<Locale, {
+  Samples: { note: string; label: string };
+  "Custom development"?: { note: string; label: string };
+}> = inquiryCopy;
 
 const englishBlog = {
   title: "Single-Dose Cosmetic Packaging Blog",

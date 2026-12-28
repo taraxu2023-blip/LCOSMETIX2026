@@ -1,0 +1,80 @@
+{
+  "en": {
+    "Samples": {
+      "note": "Share your serum texture and target dose so we can suggest a BOBII BALL sample for your project.",
+      "label": "Request samples"
+    },
+    "Custom development": {
+      "note": "Tell us whether your formula is ready and how many units you expect to order. We can discuss OEM/ODM or contract filling with you.",
+      "label": "Share your project details"
+    }
+  },
+  "fr": {
+    "Samples": {
+      "note": "Indiquez la texture de votre sérum et la dose souhaitée pour que nous puissions vous proposer un échantillon BOBII BALL adapté à votre projet.",
+      "label": "Demander des échantillons"
+    }
+  },
+  "es": {
+    "Samples": {
+      "note": "Indícanos la textura de tu sérum y la dosis prevista para que podamos recomendarte una muestra BOBII BALL para tu proyecto.",
+      "label": "Solicitar muestras"
+    }
+  },
+  "ja": {
+    "Samples": {
+      "note": "美容液のテクスチャーと目標とする1回分の量をお知らせください。プロジェクトに合うBOBII BALLのサンプルをご提案します。",
+      "label": "サンプルを依頼する"
+    }
+  },
+  "de": {
+    "Samples": {
+      "note": "Nennen Sie uns die Textur Ihres Serums und die gewünschte Dosis. So können wir ein BOBII BALL-Muster für Ihr Projekt vorschlagen.",
+      "label": "Muster anfragen"
+    }
+  },
+  "ru": {
+    "Samples": {
+      "note": "Расскажите о текстуре сыворотки и желаемом объёме одной порции. Мы сможем предложить образец BOBII BALL для вашего проекта.",
+      "label": "Запросить образцы"
+    }
+  },
+  "ar": {
+    "Samples": {
+      "note": "أخبرنا بقوام السيروم والكمية المستهدفة للاستخدام الواحد كي نقترح عينة BOBII BALL لمشروعك.",
+      "label": "طلب عينات"
+    }
+  },
+  "ms": {
+    "Samples": {
+      "note": "Beritahu kami tekstur serum dan dos sasaran supaya kami dapat mencadangkan sampel BOBII BALL untuk projek anda.",
+      "label": "Minta sampel"
+    }
+  },
+  "zh": {
+    "Samples": {
+      "note": "告诉我们精华的质地和目标单次用量，方便我们为你的项目推荐合适的 BOBII BALL 样品。",
+      "label": "索取样品"
+    },
+    "Custom development": {
+      "note": "告诉我们配方是否已准备好，以及预计订购数量。我们可以和你讨论适合项目的 OEM/ODM 或委托灌装方式。",
+      "label": "提交项目需求"
+    }
+  },
+  "zh-hant": {
+    "Samples": {
+      "note": "告訴我們精華液的質地和目標單次用量，方便我們為你的專案推薦合適的 BOBII BALL 樣品。",
+      "label": "索取樣品"
+    },
+    "Custom development": {
+      "note": "告訴我們配方是否已備妥，以及預計訂購數量。我們可以和你討論適合專案的 OEM/ODM 或委託充填方式。",
+      "label": "提交專案需求"
+    }
+  },
+  "ko": {
+    "Samples": {
+      "note": "세럼의 제형과 원하는 1회 사용량을 알려주시면 프로젝트에 맞는 BOBII BALL 샘플을 제안해 드릴 수 있습니다.",
+      "label": "샘플 요청"
+    }
+  }
+}

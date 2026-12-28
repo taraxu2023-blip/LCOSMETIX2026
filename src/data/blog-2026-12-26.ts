@@ -105,6 +105,7 @@ export const bobiiDevelopmentArticles: BlogArticle[] = [
         ],
       },
     ],
+    bodyInquiry: { afterSection: 0, intent: "Custom development" },
     next: { href: "/oem-odm", label: "Discuss your development and filling scope" },
     sources: [],
   },
