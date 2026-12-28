@@ -1,4 +1,3 @@
-import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { getLatestNews } from "../data/news";
 
 export default function LatestNews() {
@@ -8,15 +7,12 @@ export default function LatestNews() {
       <p className="eyebrow">FROM L COSMETIX</p>
       <h2 id="latest-news-heading">Latest<br />news.</h2>
     </div>
-    <div className="latest-news-list">{news.map((item) => <article key={item.id}>
-      <a className="news-story-link" href={item.href}>
-        <div className="news-story-image"><img src={item.image.src} alt={item.image.alt} width={item.image.width} height={item.image.height} loading="lazy" /></div>
-        <div className="news-story-copy">
-          <div className="news-story-meta"><span>{item.category}</span>{item.dateLabel && (item.publishedAt ? <time dateTime={item.publishedAt}>{item.dateLabel}</time> : <span>{item.dateLabel}</span>)}</div>
-          <h3>{item.title}</h3><p>{item.summary}</p>
-        </div>
-        <ArrowUpRight className="news-story-arrow" size="1.25rem" aria-hidden="true" />
-      </a>
+    <div className="latest-news-list">{news.map((item) => <article className="news-story" key={item.id}>
+      <div className="news-story-image"><img src={item.image.src} alt={item.image.alt} width={item.image.width} height={item.image.height} loading="lazy" /></div>
+      <div className="news-story-copy">
+        <div className="news-story-meta"><span>{item.category}</span>{item.dateLabel && (item.publishedAt ? <time dateTime={item.publishedAt}>{item.dateLabel}</time> : <span>{item.dateLabel}</span>)}</div>
+        <h3>{item.title}</h3><p>{item.summary}</p>
+      </div>
     </article>)}</div>
   </section>;
 }
