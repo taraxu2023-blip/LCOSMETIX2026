@@ -13,7 +13,7 @@ export const aboutProfile = {
       body: "We believe technology should create meaningful value for brands and better experiences for consumers.",
     },
   },
-  leadership: { name: "Tara Xu", role: "CEO" },
+  leadership: { role: "Founders", name: "WENFEN NI & TARA XU" },
   introduction: "L COSMETIX is an R&D-driven cosmetics supply chain company working with beauty brands on client-focused product development. We connect ingredients, formulations, packaging and manufacturing across facial care, body care, hair care, intimate care, makeup and beauty devices.",
   positioning: "We bring research, design and supply-chain coordination into the same development conversation, so your product brief guides the technical work.",
   focusAreas: ["Facial care", "Body care", "Hair care", "Intimate care", "Makeup", "Beauty devices"],

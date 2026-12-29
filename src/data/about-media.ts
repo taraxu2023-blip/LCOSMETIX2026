@@ -9,11 +9,11 @@ export const aboutMedia = {
     sourceFile: "莱度公司图片.jpg",
   },
   leadership: {
-    src: "/assets/tara-xu-ceo-hd-1920.webp",
-    srcSet: "/assets/tara-xu-ceo-hd-640.webp 640w, /assets/tara-xu-ceo-hd-1280.webp 1280w, /assets/tara-xu-ceo-hd-1920.webp 1920w",
-    width: 1920,
-    height: 2880,
-    alt: "Tara Xu, CEO of L COSMETIX",
-    sourceFile: "莱度独立站boss图片.jpg",
+    src: "/assets/lcosmetix-founders-1280.webp",
+    srcSet: "/assets/lcosmetix-founders-480.webp 480w, /assets/lcosmetix-founders-800.webp 800w, /assets/lcosmetix-founders-1280.webp 1280w",
+    width: 1280,
+    height: 1932,
+    alt: "Portrait of L COSMETIX founders Wenfen Ni and Tara Xu",
+    sourceFile: "老板图片.png",
   },
 } as const;

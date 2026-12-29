@@ -58,14 +58,17 @@ export default function About() {
             <img
               src={aboutMedia.leadership.src}
               srcSet={aboutMedia.leadership.srcSet}
-              sizes="auto, (max-width: 760px) min(calc(100vw - 40px), 352px), 25vw"
+              sizes="auto, (max-width: 520px) min(calc(100vw - 40px), 352px), (max-width: 760px) 42vw, (max-width: 1100px) 256px, 384px"
               alt={aboutMedia.leadership.alt}
               width={aboutMedia.leadership.width}
               height={aboutMedia.leadership.height}
               loading="lazy"
               decoding="async"
             />
-            <figcaption><span className="about-leadership-name">{aboutProfile.leadership.name}</span><span className="about-leadership-role">{aboutProfile.leadership.role}</span></figcaption>
+            <figcaption translate="no">
+              <span className="about-leadership-role">{aboutProfile.leadership.role}</span>
+              <span className="about-leadership-name">{aboutProfile.leadership.name}</span>
+            </figcaption>
           </figure>
         </div>
       </section>
