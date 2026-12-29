@@ -1,13 +1,16 @@
+import { siteText } from "../lib/site-details";
+import type { Locale } from "../lib/i18n";
 import { secondaryPackaging } from "../data/secondary-packaging";
 
-export default function SecondaryPackaging({ labels, section, quote }: { labels?: string[]; section?: { heading: string; body: string }; quote?: string }) {
+export default function SecondaryPackaging({ labels, section, quote, locale = "en" }: { labels?: string[]; section?: { heading: string; body: string }; quote?: string; locale?: Locale }) {
+  const t = siteText(locale);
   return <section className="inner-container secondary-packaging" id="secondary-packaging" aria-labelledby="secondary-packaging-heading">
     <header className="packaging-heading">
-      <div><p className="eyebrow">SECONDARY PACKAGING / {secondaryPackaging.length} DIRECTIONS</p><h2 id="secondary-packaging-heading" lang={section ? undefined : "en"}>{section?.heading ?? <>Beyond the capsule.<br /><span>Designed for your brand.</span></>}</h2></div>
-      <p lang={section ? undefined : "en"}>{section?.body ?? ("Explore " + secondaryPackaging.length + " outer-packaging formats for single-dose beauty.")}</p>
+      <div><p className="eyebrow">{t("SECONDARY PACKAGING / {count} DIRECTIONS", {count: secondaryPackaging.length})}</p><h2 id="secondary-packaging-heading">{section?.heading ?? <>{t("Beyond the capsule.")}<br /><span>{t("Designed for your brand.")}</span></>}</h2></div>
+      <p>{section?.body ?? t("Explore {count} outer-packaging formats for single-dose beauty.", {count: secondaryPackaging.length})}</p>
     </header>
     <PackagingGrid labels={labels} />
-    <div className="packaging-project"><a className="text-link" href="#inquiry">{quote ?? "Discuss your packaging"} <span aria-hidden="true">↗</span></a></div>
+    <div className="packaging-project"><a className="text-link" href="#inquiry">{quote ?? t("Discuss your packaging")} <span aria-hidden="true">↗</span></a></div>
   </section>;
 }
 

@@ -1,6 +1,6 @@
 import type { BlogArticle } from "./blog";
 
-const edition = { publishedAt: "2026-12-26", locales: ["en", "zh", "zh-hant"] } as const;
+const edition = { publishedAt: "2026-12-26" } as const;
 
 export const bobiiDevelopmentArticles: BlogArticle[] = [
   {

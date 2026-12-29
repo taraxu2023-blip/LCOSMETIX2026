@@ -1,0 +1,247 @@
+{
+  "single-dose-skincare-packaging-serum-launch-formats": {
+    "title": "Emballage unidose : trois façons de lancer le même sérum",
+    "description": "Comparez l’échantillon d’une dose, le coffret découverte de trois doses et le coffret de sept doses. Calculez les quantités du premier lot.",
+    "category": "Lancement de soins",
+    "alt": "Cartons blancs et jaunes de BOBII avec une bande de capsules rondes",
+    "action": "Découvrir l’emballage extérieur BOBII BALL",
+    "imageCaption": "BOBII BALL carton et slide-out tray emballage exemple.",
+    "bodyInquiryCopy": {
+      "note": "Dites-nous votre canal, la dose cible et combien de paquets une, trois ou sept que vous prévoyez de lancer.",
+      "label": "Planifier mes paquets de lancement"
+    },
+    "sections": [
+      {
+        "heading": "Donnez à chaque paquet un emploi avant de définir le compte",
+        "paragraphs": [
+          "Un séro peut soutenir trois offres différentes. Un échantillon à une dose unique peut introduire la texture et l'application. Un paquet à trois doses peut aider un client à décider si le produit correspond à leur routine. Un ensemble de sept doses peut être vendu comme une semaine d'utilisation lorsque les directions appellent à une application par jour.",
+          "Commencez par l'application prévue, comme le visage complet ou le cou et la quantité dont les gens en ont besoin. Vérifiez la dose utilisable avec votre sérum et la capsule prévue. Utilisez la même dose cible dans tous les trois paquets afin que le compte de paquets reflète combien de temps l'offre dure. Si la routine appelle à deux applications par jour, étiquettez un set de sept applications."
+        ]
+      },
+      {
+        "heading": "Comparer trois offres en utilisant le même sérum",
+        "table": {
+          "columns": [
+            "Offre",
+            "Où ça va",
+            "Que faire clair"
+          ],
+          "rows": [
+            [
+              "1 dose de l'échantillon",
+              "E-Commerce insert ou contre giveaway",
+              "Une application, une préparation et où trouver le produit complet."
+            ],
+            [
+              "Pack de découverte 3",
+              "Test payé, cadeau avec achat ou découverte",
+              "Trois applications, quand les utiliser et quelle SKU de taille complète choisir."
+            ],
+            [
+              "Sélection de 7 doses",
+              "Un kit de départ ou une offre de voyage",
+              "Sept applications, la fréquence prévue et la façon de la remplir."
+            ]
+          ]
+        },
+        "figures": [
+          {
+            "src": "/assets/blog/bobii-ball-detachable-capsule-strips.webp",
+            "width": 860,
+            "height": 608,
+            "alt": "Capsules en rondes multi-colorées sur des couches séparables à côté de deux capsules louses",
+            "caption": "Des couches détachables pour organiser des capsules en groupes."
+          },
+          {
+            "src": "/assets/blog/bobii-ball-daily-capsule-layout.webp",
+            "width": 860,
+            "height": 608,
+            "alt": "L COSMETIX carte d'affichage avec sept groupes étiquetés de capsules rondes multi-colorées",
+            "caption": "Un layout par jour avec plusieurs capsules par jour."
+          },
+          {
+            "src": "/assets/blog/bobii-ball-seven-capsule-hang-card.webp",
+            "width": 860,
+            "height": 645,
+            "alt": "Sept capsules rondes arrangées dans une ligne sur une carte blanche",
+            "caption": "Sept capsules arrêtées à côté sur une carte d'engagement."
+          }
+        ]
+      },
+      {
+        "heading": "Travailler des capsules utilisables aux paquets finis",
+        "paragraphs": [
+          "Supposons que 6 000 capsules remplies sont disponibles pour l'emballage après l'approbation et l'allocation interne de l'échantillon. Ce qui produit 6 000 échantillons à dose unique, 2000 paquets à trois doses ou 857 paquets à sept doses avec une capsule laissée, avant toute autorisation d'emballage.",
+          "Par exemple, 1200 échantillons gratuits, 600 paquets à trois doses et 400 paquets à sept doses utilisent 5 800 capsules. Les 200 restants peuvent être alloués avant la confirmation de la commande. Demandez à votre fournisseur des quantités de composants par format, y compris les cartes, les traces et les cartons, à côté du nombre de capsules."
+        ]
+      },
+      {
+        "heading": "Utilisez la première ronde pour décider ce que vous devez réparer",
+        "paragraphs": [
+          "Donnez à chaque format une simple mesure de succès avant le lancement. Pour une inscription, suivez combien de destinataires retournent à la page du produit ou achetez la SKU de taille complète en utilisant un lien ou un code spécifique au canal. Pour un paquet de découverte payé, regardez combien d'acheteurs commander le produit complet. Pour un ensemble de sept doses, suivez les ventes et les commandes dans son propre canal.",
+          "Un bref colis est prêt à discuter lorsqu'il indique la texture du sérum, la dose cible, le nombre d'applications dans chaque offre, le canal de vente et les quantités d'emballage attendues. Demandez un échantillon rempli et un colis extérieur assemblé afin que votre équipe puisse confirmer l'expérience de livraison et le layout avant d'approuver l'œuvre d'art."
+        ]
+      }
+    ]
+  },
+  "custom-single-dose-cosmetic-capsules-brand-colors-shapes": {
+    "title": "Capsules cosmétiques unidoses personnalisées : couleurs et formes",
+    "description": "Préparez un projet de personnalisation portant sur la couleur, la finition, le décor ou la forme de la capsule, puis définissez les échantillons nécessaires.",
+    "category": "Conception de capsules",
+    "alt": "Cinq couches de blister colorées qui tiennent des capsules rondes",
+    "action": "Voir les options de personnalisation BOBII BALL",
+    "imageCaption": "La même forme de capsule en cinq couleurs, avec l'art de coordination sur chaque bande de blister.",
+    "bodyInquiryCopy": {
+      "note": "Partagez vos couleurs de marque, la catégorie de produit et la dose cible.Nous pouvons discuter d'un bref échantillon pour l'apparence, la forme et les besoins de distribution de la capsule.",
+      "label": "Partager les couleurs pour un échantillon personnalisé"
+    },
+    "sections": [
+      {
+        "heading": "Déterminer ce qui rend la gamme reconnaissable",
+        "paragraphs": [
+          "Commencez par une fonction que les clients peuvent reconnaître à travers la gamme: une silhouette partagée, une couleur de marque ou un détail répété sur le paquet. Puis donner à chaque formule un identifiant que l'utilisateur peut voir après avoir supprimé la capsule de son carton ou de son trait.",
+          "Par exemple, un gél, un serum de lait et un serum d'huile pourraient partager la forme d'une capsule en utilisant des couleurs d'accent séparées et des noms clairs sur la trace."
+        ]
+      },
+      {
+        "heading": "Choisissez combien de personnaliser",
+        "table": {
+          "columns": [
+            "Choix de design",
+            "Ce que l'acheteur peut comparer",
+            "Que vérifier sur un échantillon"
+          ],
+          "rows": [
+            [
+              "Formes partagées, différentes couleurs",
+              "Une palette coordonnée et des identifiants de formule distinctes.",
+              "Comparez les échantillons de couleur physique ensemble et vérifiez si l'utilisateur peut choisir la bonne formule sous l'éclairage normal."
+            ],
+            [
+              "Formes partagées, différentes finitions et œuvres d'art",
+              "Effets opaces, translucents ou perlescents en tant que directions de conception.",
+              "Vérifiez l'aspect avec la formule réelle remplie, la légibilité d'impression et comment les capsules apparaissent dans le carton fini."
+            ],
+            [
+              "Coup de silhouette",
+              "Un profil développé autour de la marque, de la routine ou du layout de pack.",
+              "Vérifiez la prise, l'ouverture, la dose utilisable, la compatibilité avec la trace et les exigences de formation, de remplissage et de fermeture."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "L'approbation de l'apparence séparée de l'approbation de l'emballage",
+        "paragraphs": [
+          "Une référence de couleur ou une image de concept est utile pour s'accorder sur une direction. Comparaissez les échantillons physiques contre la référence de couleur choisie, puis évaluer l'apparence avec la formule prévue à l'intérieur.",
+          "Pour une nouvelle forme, incluez la façon dont le client prendra, tourne et déchire la capsule dans le design bref. Confirmez la dose cible et testez-la dans la géométrie proposée. Vérifiez comment le nouveau profil correspond à l'intérieur et demandez quelles vérifications de production et d'outils s'appliquent avant d'accord avec un pilote."
+        ]
+      },
+      {
+        "heading": "Envoyez un bref dessin qui peut être éprouvé",
+        "points": [
+          "Partagez votre référence de couleur de marque, la catégorie de produit et toute œuvre d'art que vous pouvez partager, ainsi que votre marché cible et les quantités d'emballage attendues.",
+          "Décrivez la dose cible et la texture de la formule.Disons au fournisseur si la formule est prête ou encore en développement.",
+          "Nommez les fonctionnalités qui sont les plus importantes pour le lancement et qui peuvent rester avec la forme existante.",
+          "Accordez ce que la référence approuvée devrait inclure: la forme de la capsule, la couleur physique et la finition, la position de l'extérieur et l'expérience d'ouverture et de livraison prévue."
+        ]
+      }
+    ]
+  },
+  "twist-open-cosmetic-capsule-dispensing-test": {
+    "title": "Capsules cosmétiques à ouverture par torsion : comment tester la distribution",
+    "description": "Préparez un essai avec la formule finale pour vérifier l’ouverture, la quantité utilisable et le produit résiduel.",
+    "category": "Distribution et emballage",
+    "alt": "Quatre capsules de BOBII BALL dispensant des formules cosmétiques avec des textures différentes",
+    "action": "Découvrir la capsule BOBII BALL",
+    "sections": [
+      {
+        "heading": "Commencez par le montant dont le client a besoin",
+        "paragraphs": [
+          "Une capsule cosmétique ouverte passe par trois actions: tourner, squeez et appliquer. définir un objectif pour la quantité que le client peut dépenser en une utilisation, puis vérifier avec la formule et l'emballage prévus. le poids de la capsule et la quantité qui vient peut différer parce que certains produits peuvent rester dans le shell ou l'outlet.",
+          "Par exemple, une crème pour le visage peut avoir besoin de sortir comme une petite portion contrôlée. Un huile destinée à l'application directe peut avoir besoin d'un outlet qui limite le flux soudain lorsque la couverture s'éteint."
+        ]
+      },
+      {
+        "heading": "Faire un essai avec des échantillons remplis",
+        "points": [
+          "Ouverture: Demandez aux utilisateurs représentatifs où ils se tiennent la capsule, s'ils peuvent le tourner ouvert comme indiqué et s'ils se déchirent la formule lors de la suppression de la capsule.",
+          "Dépensation: Poids le même échantillon juste avant et juste après la dispensation, avec la couverture inclus dans les deux poids. Utilisez une surface de collecte tendue pour distinguer la dose prévue de n'importe quel débit.",
+          "Résistance : Comparaissez la quantité collectée avec le remplissage initial confirmé. Inspectez le shell et l'extrait pour le matériel resté derrière, et notez si le résidu est concentré dans un seul endroit.",
+          "Variation : Répétez avec des unités représentatives et dans les conditions de stockage ou de traitement pertinentes au projet."
+        ]
+      },
+      {
+        "heading": "Utilisez le résultat pour choisir ce qu'il faut changer",
+        "paragraphs": [
+          "Si la dose varie largement, le document où la variation commence. Une grippe d'éclairage, une ouverture inconsistante ou une formule qui nécessite des appels d'éclairage persistants pour une adaptation différente. Déterminer si changer la forme, l'extrait ou la formule, puis réexaminer la combinaison révisée avec la même procédure.",
+          "BOBII BALL peut être évalué avec des crèmes, des emulsions, des huiles et des formules à base d'eau. partagez votre dose cible et les résultats qui sont les plus importants pour votre équipe afin que la prochaine ronde d'échantillons puisse les traiter."
+        ]
+      }
+    ]
+  },
+  "single-dose-skincare-regimen-kit-design": {
+    "title": "Comment concevoir un coffret de soins unidoses",
+    "description": "Adaptez le nombre de capsules, les indications matin et soir et leur disposition au rituel de soin, puis observez la première utilisation.",
+    "category": "Développement de produits de beauté",
+    "alt": "Un conteneur contenant une collection de capsules de BOBII BALL à dose unique",
+    "action": "Découvrir les applications et emballages BOBII BALL",
+    "sections": [
+      {
+        "heading": "Choisir une occasion et une routine",
+        "paragraphs": [
+          "Un kit de régime donne aux clients une séquence à suivre. Un kit de voyage du week-end peut soutenir une routine familière tout en étant loin de la maison. Un programme plus long peut organiser les produits par jour ou par le matin et le soir. Définir qui l'utilisera, où il sera utilisé et quelle partie de la routine le kit est destiné à couvrir.",
+          "Pour un kit de voyage de deux jours avec une application matinale et une application soirale par jour, le courte commence avec quatre capsules. Si une routine appelle deux produits à chaque application, liste les deux séparément."
+        ]
+      },
+      {
+        "heading": "Mettez la séquence avant de concevoir un artwork",
+        "points": [
+          "Faites la première utilisation facile à trouver. Donnez chaque capsule position un jour et une étape quand la commande est importante, et montrer comment revenir après une utilisation manquée.",
+          "Vérifiez si les utilisateurs peuvent identifier la bonne capsule sous l'éclairage ordinaire et quand deux couleurs ressemblent.",
+          "Déterminez ce que les utilisateurs vont emmener du paquet extérieur.Si ils prennent des capsules individuelles pour les voyages, vérifiez si les instructions sont encore faciles à trouver.",
+          "Demandez un mock-up dans le carton ou le titulaire prévu. Vérifiez que la livraison et le traitement ne perturbent pas la séquence ou rendent les unités difficiles à éliminer."
+        ]
+      },
+      {
+        "heading": "Une première utilisation non assistée",
+        "paragraphs": [
+          "Donnez aux testateurs le kit et ses instructions prévues. Demandez-leur de sélectionner la première capsule, de l'ouvrir, de l'utiliser et d'identifier la prochaine étape. Enregistrez où ils hésitent ou de choisir la mauvaise capsule. Utilisez ces observations pour réviser les étiquettes ou tray avant l'approbation de l'art.",
+          "Lors de l'enregistrement de L COSMETIX, il y a le nombre d'applications, la formule pour chaque étape, le canal cible et les exigences de carton."
+        ]
+      }
+    ]
+  },
+  "single-dose-cosmetic-oem-odm-contract-filling": {
+    "title": "Cosmétiques unidoses : OEM/ODM ou remplissage à façon ?",
+    "description": "Comparez les modèles de production et définissez qui prend en charge la formule, l’outillage, l’essai pilote et l’autorisation de mise en production.",
+    "category": "OEM et remplissage à façon",
+    "alt": "BOBII BALL Capsules cosmétiques organisées sur l'équipement de production",
+    "action": "Discuter de la portée du développement et du remplissage",
+    "sections": [
+      {
+        "heading": "Choisissez le modèle autour de ce que votre marque est prête",
+        "paragraphs": [
+          "Choisissez une discussion OEM/ODM lorsque vous avez besoin d'un partenaire pour coordonner le développement de la formule, l'ingénierie d'emballage et la production. La remplissage du contrat est un point de départ utile lorsque votre marque a déjà une formule et a besoin d'un processus de remplissage et d'emballage compatibles. Un partenariat d'équipement et de technologie est une conversation séparée sur la production à votre propre ou à une installation désignée.",
+          "Les deux citations peuvent dire « remplir le contrat » tout en assignant la responsabilité pour les composants, la préparation de la formule, l'inspection et la livraison des produits terminés différemment."
+        ]
+      },
+      {
+        "heading": "Déterminer les responsabilités devant le pilote",
+        "points": [
+          "Formule : Identifier qui fournit la formule courte ou bulle, qui peut approuver les modifications et quelle version de formulation est utilisée pour le pilote.",
+          "Emballage et outil : enregistrement qui spécifie et approuve le shell et l'outil, qui possède l'outil où il est applicable et qui s'enregistre sur les composants révisés.",
+          "Remplir et libérer: acceptez ce que le pilote doit démontrer et qui approuve les échantillons remplis. confirmer qui définit les critères d'inspection et les signes sur la libération de production.",
+          "Site et livraison: Pour un partenariat d'équipement, clarifier ce que l'installation, la formation des opérateurs, la maintenance et l'approvisionnement en emballage sont inclus dans la portée proposée."
+        ]
+      },
+      {
+        "heading": "Envoyer un bref que l'équipe peut utiliser pour couvrir le travail",
+        "paragraphs": [
+          "Commencez par votre type de produit, votre état de formule, la dose souhaitée, le marché cible et les quantités attendues. Incluez une fenêtre de lancement prévue et indiquez quelles activités votre équipe va gérer. Cela donne à L COSMETIX une base pour discuter d'une voie de développement appropriée de BOBII BALL, le prochain échantillon et les décisions nécessaires avant la production.",
+          "Si vous avez une formule de travail mais que vous l'avez testé dans un autre conteneur, établissez un pilote séparé pour le paquet à dose unique prévu."
+        ]
+      }
+    ]
+  }
+}

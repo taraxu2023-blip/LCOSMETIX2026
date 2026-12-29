@@ -1,5 +1,6 @@
 "use client";
 
+import { makeTranslator, type SiteMessages } from "../lib/detail-translator";
 import { useEffect, useRef, type CSSProperties } from "react";
 
 type Props = {
@@ -9,9 +10,11 @@ type Props = {
   width?: number;
   height?: number;
   style?: CSSProperties;
+  messages?: SiteMessages;
 };
 
-export default function ScrollVideo({ src, poster, label, width, height, style }: Props) {
+export default function ScrollVideo({ src, poster, label, width, height, style, messages }: Props) {
+  const t = makeTranslator(messages);
   const ref = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -62,7 +65,7 @@ export default function ScrollVideo({ src, poster, label, width, height, style }
     }
 
     function onPause() {
-      if (automaticPauseEvents > 0) { automaticPauseEvents -= 1; return; }
+      if (automaticPauseEvents> 0) { automaticPauseEvents -= 1; return; }
       if (inView && !document.hidden) manuallyPaused = true;
     }
 
@@ -77,7 +80,7 @@ export default function ScrollVideo({ src, poster, label, width, height, style }
       posterObserver.disconnect();
     }, { rootMargin: "200px 0px" });
     const observer = new IntersectionObserver(([entry]) => {
-      const visible = entry.isIntersecting && entry.intersectionRatio >= 0.35;
+      const visible = entry.isIntersecting && entry.intersectionRatio>= 0.35;
       if (visible === inView) return;
       inView = visible;
       syncPlayback();
@@ -106,6 +109,6 @@ export default function ScrollVideo({ src, poster, label, width, height, style }
   return <video ref={ref} controls muted playsInline loop preload="none"
     width={width} height={height} style={style} aria-label={label}>
     <source src={src} type="video/mp4" />
-    Your browser does not support this video. <a href={src}>Open the video</a>.
+    {t("Your browser does not support this video.")} <a href={src}>{t("Open the video")}</a>.
   </video>;
 }

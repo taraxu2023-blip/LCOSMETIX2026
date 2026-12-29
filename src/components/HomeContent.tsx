@@ -1,3 +1,4 @@
+import { siteText, siteMessages } from "../lib/site-details";
 import { dictionaries, english } from "../lib/locale-pages";
 import {
   ArrowUpRight,
@@ -15,6 +16,7 @@ import { localizedPath, type Locale } from "../lib/i18n";
 import "../app/latest-news.css";
 
 export default function HomeContent({ locale = "en" }: { locale?: Locale }) {
+  const t = siteText(locale);
   const product = getPublishedProducts()[0];
   const dictionary = locale === "en" ? undefined : dictionaries[locale];
   const hero = dictionary?.hero ?? english.hero;
@@ -26,73 +28,73 @@ export default function HomeContent({ locale = "en" }: { locale?: Locale }) {
           className="intro-section content-width"
           id="capsules"
           aria-labelledby="capsule-heading"
-        >
+       >
           <div className="section-heading">
             <p className="eyebrow">BOBII BALL</p>
-            <h2 id="capsule-heading">{copy ? copy.sections[0].heading : <>A little capsule.<br /><span>A whole new perspective.</span></>}</h2>
+            <h2 id="capsule-heading">{copy ? copy.sections[0].heading : <>{t("A little capsule.")}<br /><span>{t("A whole new perspective.")}</span></>}</h2>
           </div>
-          {product && <ColorCollection product={product} locale={locale} description={copy?.sections[0].body} />}
+          {product && <ColorCollection messages={siteMessages(locale, "ColorCollection")} product={product} locale={locale} description={copy?.sections[0].body} />}
         </section>
 
         <section
           className="technology-section content-width"
           id="technology"
           aria-labelledby="technology-heading"
-        >
+       >
           <div className="technology-copy">
-            <p className="eyebrow">THINKING INSIDE THE CAPSULE</p>
-            <h2 id="technology-heading">{copy ? copy.sections[1].heading : <>More than<br />meets the eye.</>}</h2>
+            <p className="eyebrow">{t("THINKING INSIDE THE CAPSULE")}</p>
+            <h2 id="technology-heading">{copy ? copy.sections[1].heading : <>{t("More than")}<br />{t("meets the eye.")}</>}</h2>
             <p>{copy?.sections[1].body ?? "A five-layer shell, built around your formula. BOBII BALL brings materials, design and single-dose filling into one development project."}</p>
             <div className="tech-detail">
               <Plus size="1.0625rem" />
-              <span>Five-layer shell</span>
-              <span>PE / EVOH / PE + bonding layers</span>
+              <span>{t("Five-layer shell")}</span>
+              <span>{t("PE / EVOH / PE + bonding layers")}</span>
             </div>
             <div className="tech-detail">
               <Plus size="1.0625rem" />
-              <span>Formula compatibility</span>
-              <span>Evaluated for your project</span>
+              <span>{t("Formula compatibility")}</span>
+              <span>{t("Evaluated for your project")}</span>
             </div>
             <a href={localizedPath(locale, "/single-dose-technology#formula-compatibility")} className="text-link">
-              Explore Single-Dose Technology <ArrowUpRight size="1.375rem" />
+              {t("Explore Single-Dose Technology")} <ArrowUpRight size="1.375rem" />
             </a>
           </div>
           <div className="technical-image technical-video">
-            <ScrollVideo
+            <ScrollVideo messages={siteMessages(locale, "ScrollVideo")}
               src={homepageMedia.capsuleStructure.src}
               poster={homepageMedia.capsuleStructure.poster}
               width={homepageMedia.capsuleStructure.width}
               height={homepageMedia.capsuleStructure.height}
-              label={homepageMedia.capsuleStructure.title}
+              label={t(homepageMedia.capsuleStructure.title)}
             />
-            <span>BOBII BALL® / CAPSULE STRUCTURE</span>
+            <span>{t("BOBII BALL® / CAPSULE STRUCTURE")}</span>
           </div>
         </section>
 
         {product && <section className="applications-section content-width" id="applications" aria-labelledby="applications-heading">
-          <p className="eyebrow">ONE FORMAT. MANY POSSIBILITIES.</p>
-          <h2 id="applications-heading">{copy ? copy.sections[2].heading : <>Your formula.<br />A new way to experience it.</>}</h2>{copy && <p>{copy.sections[2].body}</p>}
+          <p className="eyebrow">{t("ONE FORMAT. MANY POSSIBILITIES.")}</p>
+          <h2 id="applications-heading">{copy ? copy.sections[2].heading : <>{t("Your formula.")}<br />{t("A new way to experience it.")}</>}</h2>{copy && <p>{copy.sections[2].body}</p>}
           <div className="application-grid homepage-formula-grid">{product.applications.map((application) => {
             const media = technologyCompatibilityMedia[application.name as keyof typeof technologyCompatibilityMedia];
             return <article key={application.name}>
               <figure className="formula-application-media">
-                <img src={media.src} alt={media.alt} loading="lazy" decoding="async" />
+                <img src={media.src} alt={t(media.alt)} loading="lazy" decoding="async" />
               </figure>
-              <div className="formula-application-copy" lang="en" dir="ltr"><h3>{application.name}</h3><p>{application.description}</p></div>
+              <div className="formula-application-copy"><h3>{t(application.name)}</h3><p>{t(application.description)}</p></div>
             </article>;
           })}</div>
-          <a href={localizedPath(locale, "/oem-odm#applications")} className="text-link">Explore applications <ArrowUpRight size="1.1875rem" /></a>
-          <p className="fine-print">Formula compatibility and performance are evaluated for each project.</p>
+          <a href={localizedPath(locale, "/oem-odm#applications")} className="text-link">{t("Explore applications")} <ArrowUpRight size="1.1875rem" /></a>
+          <p className="fine-print">{t("Formula compatibility and performance are evaluated for each project.")}</p>
         </section>}
         <LatestNews locale={locale} />
 
         <section
           className="contact-section content-width"
           id="contact"
-          aria-label={dictionary?.quote ?? "Discuss your capsule project"}
-        >
+          aria-label={dictionary?.quote ?? t("Discuss your capsule project")}
+       >
           <span id="inquiry" />
-          <ProjectForm copy={dictionary?.inquiry} />
+          <ProjectForm messages={siteMessages(locale, "ProjectForm")} copy={dictionary?.inquiry} />
         </section>
       </main>;
 }

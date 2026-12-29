@@ -1,5 +1,6 @@
 "use client";
 
+import { makeTranslator, type SiteMessages } from "../lib/detail-translator";
 import { useEffect, useState } from "react";
 import { ArrowUpRight } from "@phosphor-icons/react";
 import { company } from "../data/company";
@@ -11,7 +12,8 @@ import type { InquiryCopy } from "../lib/locale-pages";
 const inquiryEmail = "tara.xu@lcosmetix.com";
 const intentOptions = ["Samples", "Private label", "Custom development"] as const;
 
-export default function ProjectForm({ productId, copy = english.inquiry }: { productId?: string; copy?: InquiryCopy }) {
+export default function ProjectForm({ productId, copy = english.inquiry, messages }: { productId?: string; copy?: InquiryCopy; messages?: SiteMessages }) {
+  const t = makeTranslator(messages);
   const availableProducts = getPublishedProducts();
   const initialProductId = productId || availableProducts[0]?.id || "";
   const [selectedProductId, setSelectedProductId] = useState(initialProductId);
@@ -39,28 +41,28 @@ export default function ProjectForm({ productId, copy = english.inquiry }: { pro
       const select = form.elements.namedItem(name);
       return select instanceof HTMLSelectElement ? select.selectedOptions[0]?.text.trim() : "";
     };
-    const subject = `L COSMETIX website inquiry - ${intent}`;
+    const subject = t("L COSMETIX website inquiry - {intent}", {intent: copy.intents[intentOptions.indexOf(intent)]});
     const fields = [
-      ["Inquiry type", intent],
-      ["Name", field("name")],
-      ["Company", field("company")],
-      ["Work email", field("email")],
-      ["Country / region", field("country")],
-      ["Product", optionText("productId")],
-      ["Product concept", optionText("conceptId")],
+      [copy.interest, copy.intents[intentOptions.indexOf(intent)]],
+      [copy.name, field("name")],
+      [copy.company, field("company")],
+      [copy.email, field("email")],
+      [copy.country, field("country")],
+      [copy.product, optionText("productId")],
+      [copy.concept, optionText("conceptId")],
       ["WhatsApp", field("whatsapp")],
-      ["Target market", field("targetMarket")],
-      ["Estimated order volume", field("estimatedQuantity")],
-      ["Product requirement", field("productRequirement")],
+      [copy.market, field("targetMarket")],
+      [copy.quantity, field("estimatedQuantity")],
+      [copy.requirement, field("productRequirement")],
     ];
     const body = [
       ...fields.filter(([, value]) => value).map(([label, value]) => `${label}: ${value}`),
       "",
-      "Message:",
+      copy.message + ":",
       field("message"),
     ].join("\n").replace(/\r?\n/g, "\r\n").toWellFormed();
     const href = `mailto:${inquiryEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    setDraft({ href, details: `To: ${inquiryEmail}\r\nSubject: ${subject}\r\n\r\n${body}` });
+    setDraft({ href, details: `${t("To")}: ${inquiryEmail}\r\n${t("Subject")}: ${subject}\r\n\r\n${body}` });
     window.location.href = href;
   }
 
@@ -107,9 +109,9 @@ export default function ProjectForm({ productId, copy = english.inquiry }: { pro
             </select></label>
             <label>WhatsApp<input type="tel" name="whatsapp" autoComplete="tel" maxLength={60} /></label>
           </div>
-          {conceptCollections.length > 0 && <label>{copy.concept}<select name="conceptId" value={selectedConceptId} onChange={(event) => setSelectedConceptId(event.target.value)}>
+          {conceptCollections.length> 0 && <label>{copy.concept}<select name="conceptId" value={selectedConceptId} onChange={(event) => setSelectedConceptId(event.target.value)}>
             <option value="">{copy.undecided}</option>
-            {conceptCollections.map((concept) => <option key={concept.id} value={concept.id}>{concept.name}</option>)}
+            {conceptCollections.map((concept) => <option key={concept.id} value={concept.id}>{t(concept.name)}</option>)}
           </select><span className="form-field-note">{copy.conceptNote}</span></label>}
           <div className="form-pair">
             <label>{copy.market}<input name="targetMarket" maxLength={150} /></label>
@@ -117,7 +119,7 @@ export default function ProjectForm({ productId, copy = english.inquiry }: { pro
           </div>
           <label>{copy.requirement} *<input name="productRequirement" required maxLength={500} /></label>
           <label>{copy.message} *<textarea name="message" required rows={3} maxLength={4000} /></label>
-          <div className="form-honeypot" aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
+          <div className="form-honeypot" aria-hidden="true"><label>{t("Website")}<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
           <button type="submit" className="pill dark-pill" disabled={!ready}>{copy.submit} <ArrowUpRight size="1.25rem" /></button>
           <noscript><a className="text-link" href={`mailto:${inquiryEmail}`}>{copy.open} <ArrowUpRight size="1.125rem" /></a></noscript>
           {draft && (
@@ -126,7 +128,7 @@ export default function ProjectForm({ productId, copy = english.inquiry }: { pro
               <a className="text-link" href={draft.href}>{copy.open} <ArrowUpRight size="1.125rem" /></a>
               <details>
                 <summary>{copy.webmail}</summary>
-                <textarea aria-label={copy.webmail} dir="ltr" readOnly rows={8} value={draft.details} onFocus={(event) => event.currentTarget.select()} />
+                <textarea aria-label={copy.webmail} dir="auto" readOnly rows={8} value={draft.details} onFocus={(event) => event.currentTarget.select()} />
               </details>
             </div>
           )}
