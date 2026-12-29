@@ -16,11 +16,21 @@
 .blog-back { display: inline-block; text-decoration: underline; text-underline-offset: .22em; margin-bottom: 1.4rem; }
 .blog-article-intro, .blog-copy, .blog-article-image { max-width: 57rem; margin-inline: auto; }
 .blog-article-image { width: 100%; max-height: 29rem; object-fit: contain; background: #f5f5f2; }
+.blog-article-figure { max-width: 57rem; margin: 0 auto; }
+.blog-article-figure figcaption { margin-top: .55rem; color: var(--muted); font-size: .8125rem; line-height: 1.5; }
 .blog-copy { max-width: 44rem; font-size: clamp(1rem, 1.3vw, 1.125rem); line-height: 1.75; }
 .blog-copy section, .blog-reading { margin-top: clamp(2rem, 5vw, 3.75rem); }
 .blog-copy h2, .blog-cta h2 { font-size: clamp(1.45rem, 2.75vw, 2.5rem); letter-spacing: -.035em; margin: 0 0 .8rem; }
 .blog-copy ul { list-style: disc; padding-inline-start: 1.25em; }
 .blog-copy li { padding-block: .2rem; }
+.blog-comparison { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: clamp(.79rem, 1.4vw, .95rem); line-height: 1.5; }
+.blog-comparison th, .blog-comparison td { padding: .7rem .48rem; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; overflow-wrap: anywhere; }
+.blog-comparison th:first-child { width: 26%; }
+.blog-comparison thead th { background: var(--soft); }
+.blog-examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: 1rem; margin-block-start: 1.25rem; }
+.blog-examples figure { margin: 0; min-width: 0; }
+.blog-examples img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: #f5f5f2; }
+.blog-examples figcaption { margin-block-start: .4rem; color: var(--muted); font-size: .8125rem; line-height: 1.5; }
 .blog-inline-inquiry {
   display: flex;
   flex-wrap: wrap;

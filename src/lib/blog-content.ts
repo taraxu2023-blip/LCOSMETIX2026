@@ -14,6 +14,8 @@ import zhDecember from "../../locales/blog/zh-2026-12-25.json";
 import traditionalChinese from "../../locales/blog/zh-hant.json";
 import zhBobiiDevelopment from "../../locales/blog/zh-2026-12-26.json";
 import traditionalBobiiDevelopment from "../../locales/blog/zh-hant-2026-12-26.json";
+import zhLaunchAndDesign from "../../locales/blog/zh-2026-12-29.json";
+import traditionalLaunchAndDesign from "../../locales/blog/zh-hant-2026-12-29.json";
 import ko from "../../locales/blog/ko.json";
 import inquiryCopy from "../../locales/blog/inquiry-cta.json";
 
@@ -34,14 +36,15 @@ const englishBlog = {
   back: "Blog",
 };
 
-type ArticleCopy = Pick<BlogArticle, "title" | "description" | "category" | "sections"> & {
+type ArticleCopy = Pick<BlogArticle, "title" | "description" | "category" | "sections" | "imageCaption"> & {
   alt: string;
   action: string;
+  bodyInquiryCopy?: { note: string; label: string };
 };
 const localizedBlog: Record<TranslatedLocale, typeof englishBlog & { articles: Record<string, ArticleCopy> }> = {
   fr, es, ja, de, ru, ar, ms,
-  zh: { ...zh, articles: { ...zh.articles, ...zhDecember, ...zhBobiiDevelopment } },
-  "zh-hant": { ...traditionalChinese, articles: { ...traditionalChinese.articles, ...traditionalBobiiDevelopment } },
+  zh: { ...zh, articles: { ...zh.articles, ...zhDecember, ...zhBobiiDevelopment, ...zhLaunchAndDesign } },
+  "zh-hant": { ...traditionalChinese, articles: { ...traditionalChinese.articles, ...traditionalBobiiDevelopment, ...traditionalLaunchAndDesign } },
   ko,
 };
 
@@ -51,8 +54,12 @@ export function blogCopy(locale: Locale) {
 
 export function localizeBlogArticle(article: BlogArticle, locale: Locale): BlogArticle {
   if (locale === "en") return article;
-  const { alt, action, ...copy } = localizedBlog[locale].articles[article.slug];
-  return { ...article, ...copy, image: { ...article.image, alt }, next: { ...article.next, label: action } };
+  const { alt, action, bodyInquiryCopy, ...copy } = localizedBlog[locale].articles[article.slug];
+  const localized = { ...article, ...copy, image: { ...article.image, alt }, next: { ...article.next, label: action } };
+  if (article.bodyInquiry && bodyInquiryCopy) {
+    localized.bodyInquiry = { ...article.bodyInquiry, copy: bodyInquiryCopy };
+  }
+  return localized;
 }
 
 export function blogMetadata(locale: Locale, original?: BlogArticle): Metadata {

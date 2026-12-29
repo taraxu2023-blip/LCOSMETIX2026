@@ -1,3 +1,4 @@
+import { launchAndDesignArticles } from "./blog-2026-12-29";
 import { bobiiDevelopmentArticles } from "./blog-2026-12-26";
 import { decemberArticles } from "./blog-2026-12-25";
 import { capsuleStructureImage } from "./media";
@@ -7,6 +8,8 @@ type BlogSection = {
   heading: string;
   paragraphs?: string[];
   points?: string[];
+  table?: { columns: string[]; rows: string[][] };
+  figures?: { src: string; alt: string; width: number; height: number; caption: string }[];
 };
 
 export type BlogArticle = {
@@ -16,10 +19,15 @@ export type BlogArticle = {
   description: string;
   category: string;
   image: { src: string; alt: string; width: number; height: number };
+  imageCaption?: string;
   cardImage?: { src: string; width: number; height: number };
   publishedAt: string;
   sections: BlogSection[];
-  bodyInquiry?: { afterSection: number; intent: "Samples" | "Custom development" };
+  bodyInquiry?: {
+    afterSection: number;
+    intent: "Samples" | "Custom development";
+    copy?: { note: string; label: string };
+  };
   next: { href: string; label: string };
   sources: { href: string; label: string }[];
 };
@@ -28,6 +36,7 @@ export const blogPath = "/blog";
 export const articlePath = (article: Pick<BlogArticle, "slug">) => `${blogPath}/${article.slug}`;
 
 export const blogArticles: BlogArticle[] = [
+  ...launchAndDesignArticles,
   ...bobiiDevelopmentArticles,
   ...decemberArticles,
   {

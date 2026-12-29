@@ -20,7 +20,7 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
   const articles = blogArticles.filter((article) => isBlogArticleAvailable(article, locale)).map((article) => localizeBlogArticle(article, locale));
   const published = original && localizeBlogArticle(original, locale);
   const bodyInquiry = published?.bodyInquiry;
-  const bodyInquiryCopy = bodyInquiry && blogInquiryCopy[locale][bodyInquiry.intent];
+  const bodyInquiryCopy = bodyInquiry && (bodyInquiry.copy ?? blogInquiryCopy[locale][bodyInquiry.intent]);
   const content = <main id="content" className={locale === "en" ? "inner-page blog-page" : "blog-page localized-blog-page"}>
     {published ? <article className="inner-container">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
@@ -41,12 +41,25 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
         <p>{published.description}</p>
         <p className="blog-meta">L COSMETIX <span aria-hidden="true">·</span> <time dateTime={published.publishedAt}>{articleDate(published.publishedAt, language)}</time></p>
       </header>
-      <img className="blog-article-image" {...published.image} decoding="async" />
+      {published.imageCaption ? <figure className="blog-article-figure">
+        <img className="blog-article-image" {...published.image} decoding="async" />
+        <figcaption>{published.imageCaption}</figcaption>
+      </figure> : <img className="blog-article-image" {...published.image} decoding="async" />}
       <div className="blog-copy">
         {published.sections.map((section, index) => <section key={section.heading}>
           <h2>{section.heading}</h2>
           {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           {section.points && <ul>{section.points.map((point) => <li key={point}>{point}</li>)}</ul>}
+          {section.table && <table className="blog-comparison">
+            <thead><tr>{section.table.columns.map((column) => <th key={column} scope="col">{column}</th>)}</tr></thead>
+            <tbody>{section.table.rows.map(([label, ...cells]) => <tr key={label}>
+              <th scope="row">{label}</th>{cells.map((cell) => <td key={cell}>{cell}</td>)}
+            </tr>)}</tbody>
+          </table>}
+          {section.figures && <div className="blog-examples">{section.figures.map(({ caption, ...image }) => <figure key={image.src}>
+            <img {...image} loading="lazy" decoding="async" />
+            <figcaption>{caption}</figcaption>
+          </figure>)}</div>}
           {bodyInquiry && bodyInquiryCopy && index === bodyInquiry.afterSection && (
             <div className="blog-inline-inquiry">
               <p>{bodyInquiryCopy.note}</p>
