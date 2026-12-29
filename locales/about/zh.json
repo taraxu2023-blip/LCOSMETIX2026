@@ -1,0 +1,216 @@
+{
+  "intro": {
+    "label": "关于 L COSMETIX",
+    "title": [
+      "以研发为基础。",
+      "以客户为中心。"
+    ],
+    "receptionAlt": "L COSMETIX 接待区，墙上有公司标识",
+    "introduction": "L COSMETIX 是一家以研发为基础的化妆品供应链公司，为美妆品牌提供产品开发支持。我们整合原料、配方、包装与制造，覆盖面部护理、身体护理、头发护理、私密护理、彩妆和美容仪器。",
+    "positioning": "我们把研发、设计与供应链协调放在同一个开发流程中，让您的产品需求指导技术工作。",
+    "established": "公司成立于 {year} 年，服务于{markets}的美妆品牌、进口商、经销商和 OEM 制造商。",
+    "categories": "美妆品类",
+    "focusAreas": [
+      "面部护理",
+      "身体护理",
+      "头发护理",
+      "私密护理",
+      "彩妆",
+      "美容仪器"
+    ],
+    "discuss": "讨论您的项目"
+  },
+  "navigation": {
+    "label": "本页导航",
+    "mission": "使命与愿景",
+    "milestones": "公司发展历程",
+    "story": "综合能力",
+    "network": "全球布局",
+    "manufacturing": "次抛开发",
+    "locations": "联系地点"
+  },
+  "mission": {
+    "title": "我们的使命与愿景",
+    "missionLabel": "使命",
+    "mission": "通过自主技术、以科学为基础的产品开发和整合制造方案，帮助美妆品牌实现产品构想。",
+    "visionLabel": "愿景",
+    "vision": "成为值得信赖的国际美妆技术合作伙伴。",
+    "philosophyLabel": "理念",
+    "statement": "科学是基础，创新带来更多可能。",
+    "philosophy": "我们相信，技术应为品牌创造价值，为消费者带来更好的体验。",
+    "photoAlt": "L COSMETIX 两位创始人 WENFEN NI 与 TARA XU 的合照"
+  },
+  "timeline": {
+    "title": "公司发展历程",
+    "intro": "我们的创新与全球拓展历程。",
+    "label": "公司历史",
+    "entries": [
+      {
+        "title": "品牌咨询起步",
+        "description": "提供韩国美妆品牌咨询。"
+      },
+      {
+        "title": "供应链发展",
+        "description": "开展研发和一体化 OEM／ODM 服务。"
+      },
+      {
+        "title": "全球拓展",
+        "description": "在新加坡、香港和伦敦开展业务。"
+      },
+      {
+        "title": "技术创新",
+        "description": "推出 BOBII BALL 次抛技术。"
+      }
+    ]
+  },
+  "story": {
+    "label": "我们的综合能力",
+    "title": [
+      "从研发",
+      "到美妆成品"
+    ],
+    "paragraphs": [
+      "产品开发从使用场景、目标消费者与市场开始。我们一起讨论配方、包装和使用体验，再明确下一步的开发工作与职责。",
+      "研发及项目团队对接原料、采购、制造与出口环节，支持项目从初步构想推进到设计、样品评估和生产准备。"
+    ],
+    "capabilities": [
+      {
+        "title": "研发",
+        "description": "围绕产品需求探索配方、包装和美容仪器，并根据预期用途明确技术要求。"
+      },
+      {
+        "title": "原料与采购",
+        "description": "将原料研发与供应对接配方需求和目标市场。"
+      },
+      {
+        "title": "包装与设计",
+        "description": "结合配方，统筹包装形式、外观和使用方式。"
+      },
+      {
+        "title": "制造与出口",
+        "description": "协调选定的制造方案、订单执行和出口安排，并按项目明确参与团队和职责。"
+      }
+    ]
+  },
+  "network": {
+    "label": "我们的全球布局",
+    "title": [
+      "汇集专业能力",
+      "明确各方职责"
+    ],
+    "paragraphs": [
+      "新加坡国际商务中心对接广州直营的研发与制造能力。",
+      "南京和新加坡的独立 OEM 制造合作伙伴，为特定产品和国际市场需求提供额外产能与支持。",
+      "广州将配方研究与内部制造结合，支持样品开发和生产准备。",
+      "韩国美妆及制造网络协助品牌探索配方、包装和生产选项。"
+    ],
+    "hub": {
+      "location": "新加坡",
+      "title": "全球商务运营",
+      "description": "新加坡是我们的国际商务中心，负责全球客户关系、业务拓展、项目管理和跨境合作。",
+      "functions": [
+        "全球客户关系",
+        "业务拓展",
+        "项目管理",
+        "跨境合作"
+      ]
+    },
+    "offices": [
+      {
+        "location": "中国广州",
+        "title": "自有研发中心",
+        "description": "广州直营的研发中心专注于化妆品配方、自主次抛技术、BOBII BALL 开发与产品创新。"
+      },
+      {
+        "location": "韩国",
+        "title": "美妆与制造网络",
+        "description": "对接韩国本地的配方、包装及制造资源，协助品牌找到符合产品需求与目标市场的方案。"
+      },
+      {
+        "location": "中国南京",
+        "title": "制造合作伙伴",
+        "description": "南京的独立 OEM 制造合作伙伴为部分化妆品项目提供商业规模生产支持。"
+      },
+      {
+        "location": "新加坡",
+        "title": "制造合作伙伴",
+        "description": "新加坡的独立 OEM 制造合作伙伴为特定产品及国际市场提供额外的委托制造能力。"
+      }
+    ]
+  },
+  "manufacturing": {
+    "label": "次抛开发",
+    "title": [
+      "一种包装形式",
+      "共同开发"
+    ],
+    "intro": "开发需求将配方、包装、样品评估和生产要求连接起来。我们与选定的团队及制造方协调，并在生产前确认规格、职责和验证项目。",
+    "bobii": "BOBII BALL 是我们研发的次抛容器。了解它的五层材料结构、配色构想及配方开发方向，也可以讨论适合您品牌的包装形式。",
+    "technologyLink": "了解 BOBII BALL",
+    "servicesLink": "了解 OEM／ODM 服务"
+  },
+  "approach": {
+    "label": "合作方式",
+    "title": [
+      "清晰的产品需求",
+      "细致的开发流程"
+    ],
+    "intro": "OEM／ODM 页面汇总了配方方向、定制选项以及从提交需求到生产准备的各个步骤。",
+    "link": "查看开发流程"
+  },
+  "markets": {
+    "label": "跨市场合作",
+    "title": [
+      "服务美妆品牌",
+      "跨越地域"
+    ],
+    "regions": [
+      "亚洲",
+      "欧洲",
+      "美国"
+    ],
+    "customers": [
+      "美妆品牌",
+      "进口商与经销商",
+      "OEM 制造商"
+    ],
+    "summary": "我们服务于{markets}的客户。",
+    "invitation": "了解 BOBII BALL，或与我们讨论您的次抛项目。",
+    "link": "了解 BOBII BALL"
+  },
+  "contact": {
+    "title": [
+      "一起开发",
+      "下一款产品。"
+    ],
+    "quote": "获取报价"
+  },
+  "map": {
+    "label": "业务联系地点",
+    "title": [
+      "找到对接团队",
+      "开始沟通"
+    ],
+    "intro": [
+      "联系我们在各地区的团队。",
+      "开发与制造能力见上方介绍。"
+    ],
+    "connected": "跨地区联系",
+    "count": "个联系地点",
+    "selected": "已选",
+    "cityScope": "城市级位置",
+    "countryScope": "国家级位置",
+    "postcode": "邮编",
+    "email": "如需咨询{city}业务，请发邮件联系我们。",
+    "seeCity": "在 Google 地图查看",
+    "seeCountry": "在 Google 地图查看该国家",
+    "cityNames": {
+      "guangzhou": "广州",
+      "hong-kong": "香港",
+      "singapore": "新加坡",
+      "south-korea": "韩国",
+      "nanjing": "南京",
+      "london": "伦敦"
+    }
+  }
+}

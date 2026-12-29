@@ -1,0 +1,216 @@
+{
+  "intro": {
+    "label": "Sobre L COSMETIX",
+    "title": [
+      "La investigación nos guía.",
+      "El cliente es nuestro foco."
+    ],
+    "receptionAlt": "Recepción de L COSMETIX con el logotipo de la empresa en la pared",
+    "introduction": "L COSMETIX es una empresa de la cadena de suministro cosmética que apoya el desarrollo de productos para marcas de belleza mediante la I+D. Conectamos ingredientes, formulación, envases y fabricación en cuidado facial, corporal, capilar e íntimo, maquillaje y dispositivos de belleza.",
+    "positioning": "Integramos investigación, diseño y coordinación de la cadena de suministro para que los requisitos de tu producto orienten el trabajo técnico.",
+    "established": "Fundada en {year}, nuestra empresa trabaja con marcas de belleza, importadores, distribuidores y fabricantes OEM en estos mercados: {markets}.",
+    "categories": "Categorías de belleza",
+    "focusAreas": [
+      "Cuidado facial",
+      "Cuidado corporal",
+      "Cuidado capilar",
+      "Cuidado íntimo",
+      "Maquillaje",
+      "Dispositivos de belleza"
+    ],
+    "discuss": "Hablemos de tu proyecto"
+  },
+  "navigation": {
+    "label": "En esta página",
+    "mission": "Misión y visión",
+    "milestones": "Hitos de la empresa",
+    "story": "Capacidades integradas",
+    "network": "Presencia internacional",
+    "manufacturing": "Desarrollo monodosis",
+    "locations": "Puntos de contacto"
+  },
+  "mission": {
+    "title": "Nuestra misión y visión",
+    "missionLabel": "Misión",
+    "mission": "Impulsar a las marcas de belleza con tecnología propia, desarrollo de productos basado en la ciencia y soluciones integradas de fabricación.",
+    "visionLabel": "Visión",
+    "vision": "Ser un socio internacional de confianza en tecnología para el sector de la belleza.",
+    "philosophyLabel": "Filosofía",
+    "statement": "La ciencia es nuestra base. La innovación abre posibilidades.",
+    "philosophy": "Creemos que la tecnología debe aportar valor a las marcas y mejorar la experiencia de los consumidores.",
+    "photoAlt": "Retrato de las fundadoras de L COSMETIX, WENFEN NI y TARA XU"
+  },
+  "timeline": {
+    "title": "Hitos de la empresa",
+    "intro": "Nuestro recorrido de innovación y expansión internacional.",
+    "label": "Historia de la empresa",
+    "entries": [
+      {
+        "title": "Orígenes en estrategia de marca",
+        "description": "Consultoría de marca en el sector de la belleza de Corea."
+      },
+      {
+        "title": "Cadena de suministro",
+        "description": "I+D y servicios OEM／ODM integrados."
+      },
+      {
+        "title": "Expansión internacional",
+        "description": "Operaciones en Singapur, Hong Kong y Londres."
+      },
+      {
+        "title": "Innovación tecnológica",
+        "description": "Lanzamiento de la tecnología monodosis BOBII BALL."
+      }
+    ]
+  },
+  "story": {
+    "label": "Nuestras capacidades integradas",
+    "title": [
+      "De la investigación",
+      "al producto cosmético terminado."
+    ],
+    "paragraphs": [
+      "El desarrollo empieza con el uso previsto, el cliente y el mercado. Revisamos en conjunto la fórmula, el envase y la experiencia de uso para definir el trabajo y las responsabilidades.",
+      "Nuestros equipos de investigación y proyectos coordinan ingredientes, compras, fabricación y exportación para acompañar el proyecto desde la idea inicial hasta el diseño, la revisión de muestras y la preparación de la producción."
+    ],
+    "capabilities": [
+      {
+        "title": "Investigación y desarrollo",
+        "description": "Estudiamos la formulación, el envase y los dispositivos de belleza de acuerdo con el proyecto y definimos los requisitos técnicos según el uso previsto."
+      },
+      {
+        "title": "Ingredientes y compras",
+        "description": "Vinculamos la investigación y el suministro de materias primas con las necesidades de la fórmula y el mercado objetivo."
+      },
+      {
+        "title": "Envase y diseño",
+        "description": "Valoramos el formato, el aspecto y la forma de uso junto con la formulación."
+      },
+      {
+        "title": "Fabricación y exportación",
+        "description": "Coordinamos el proceso de fabricación, la ejecución de pedidos y la exportación. En cada proyecto se acuerdan los equipos participantes y sus responsabilidades."
+      }
+    ]
+  },
+  "network": {
+    "label": "Nuestra presencia internacional",
+    "title": [
+      "Conectamos especialistas.",
+      "Aclaramos responsabilidades."
+    ],
+    "paragraphs": [
+      "Nuestra sede comercial internacional en Singapur se conecta con las funciones de I+D y fabricación que operamos directamente en Guangzhou.",
+      "Los socios de fabricación OEM independientes en Nanjing y Singapur aportan capacidad adicional para requisitos de productos y mercados internacionales.",
+      "En Guangzhou se combinan la investigación de formulaciones y la fabricación interna para desarrollar muestras y preparar la producción.",
+      "Nuestra red en Corea del Sur conecta a las marcas con opciones de formulación, envase y fabricación."
+    ],
+    "hub": {
+      "location": "Singapur",
+      "title": "Operaciones comerciales internacionales",
+      "description": "Singapur es nuestro centro comercial internacional, desde donde coordinamos las relaciones con los clientes, el desarrollo comercial, la gestión de proyectos y la colaboración entre países.",
+      "functions": [
+        "Relaciones internacionales con clientes",
+        "Desarrollo comercial",
+        "Gestión de proyectos",
+        "Colaboración entre países"
+      ]
+    },
+    "offices": [
+      {
+        "location": "Guangzhou, China",
+        "title": "I+D propia",
+        "description": "Nuestro centro de I+D en Guangzhou se centra en la formulación cosmética, la tecnología monodosis propia, el desarrollo de BOBII BALL y la innovación de productos."
+      },
+      {
+        "location": "Corea del Sur",
+        "title": "Red de belleza y fabricación",
+        "description": "Ponemos a las marcas en contacto con especialistas locales en formulación, envase y fabricación. Les ayudamos a identificar opciones acordes al producto y al mercado objetivo."
+      },
+      {
+        "location": "Nanjing, China",
+        "title": "Socio de fabricación",
+        "description": "Nuestro socio OEM independiente en Nanjing apoya la producción a escala comercial de determinadas aplicaciones cosméticas."
+      },
+      {
+        "location": "Singapur",
+        "title": "Socio de fabricación",
+        "description": "Nuestro socio OEM independiente en Singapur ofrece capacidad complementaria de fabricación por contrato para productos y mercados internacionales específicos."
+      }
+    ]
+  },
+  "manufacturing": {
+    "label": "Desarrollo monodosis",
+    "title": [
+      "Un formato.",
+      "Un desarrollo conjunto."
+    ],
+    "intro": "El documento de proyecto conecta la fórmula, el envase, la evaluación de muestras y los requisitos de producción. Coordinamos el equipo y el proceso de fabricación, y confirmamos las especificaciones, las responsabilidades y los controles antes de producir.",
+    "bobii": "BOBII BALL es nuestro formato de envase cosmético monodosis. Conoce su estructura de cinco capas, las propuestas de color y las opciones de formulación, o consulta un formato para tu marca.",
+    "technologyLink": "Conocer BOBII BALL",
+    "servicesLink": "Ver los servicios OEM／ODM"
+  },
+  "approach": {
+    "label": "Cómo trabajamos juntos",
+    "title": [
+      "Un encargo claro.",
+      "Un proceso bien definido."
+    ],
+    "intro": "En la página de OEM／ODM reunimos las opciones de formulación y personalización, y las etapas desde el encargo inicial hasta la preparación de la producción.",
+    "link": "Ver el proceso de desarrollo"
+  },
+  "markets": {
+    "label": "Colaboración entre mercados",
+    "title": [
+      "Para marcas de belleza.",
+      "Más allá de las fronteras."
+    ],
+    "regions": [
+      "Asia",
+      "Europa",
+      "Estados Unidos"
+    ],
+    "customers": [
+      "Marcas de belleza",
+      "Importadores y distribuidores",
+      "Fabricantes OEM"
+    ],
+    "summary": "Trabajamos con clientes en estos mercados: {markets}.",
+    "invitation": "Descubre BOBII BALL o cuéntanos tu proyecto monodosis.",
+    "link": "Conocer BOBII BALL"
+  },
+  "contact": {
+    "title": [
+      "Desarrollemos juntos",
+      "tu próximo producto."
+    ],
+    "quote": "Solicitar presupuesto"
+  },
+  "map": {
+    "label": "Puntos de contacto comercial",
+    "title": [
+      "Encuentra a tu equipo.",
+      "Empecemos a hablar."
+    ],
+    "intro": [
+      "Contacta con nuestro equipo en distintas regiones.",
+      "Las capacidades de desarrollo y fabricación se describen arriba."
+    ],
+    "connected": "Conexiones internacionales",
+    "count": "puntos de contacto",
+    "selected": "seleccionado",
+    "cityScope": "Ubicación a nivel de ciudad",
+    "countryScope": "Ubicación a nivel de país",
+    "postcode": "Código postal",
+    "email": "Para consultas sobre {city}, escribe a nuestro equipo.",
+    "seeCity": "Ver en Google Maps",
+    "seeCountry": "Ver el país en Google Maps",
+    "cityNames": {
+      "guangzhou": "Guangzhou",
+      "hong-kong": "Hong Kong",
+      "singapore": "Singapur",
+      "south-korea": "Corea del Sur",
+      "nanjing": "Nanjing",
+      "london": "Londres"
+    }
+  }
+}

@@ -28,7 +28,7 @@ export default function LocalizedSite({ locale, id, path, children }: {
       <nav aria-label={dictionary.menu} className="localized-nav">{navigationLinks}{blogLink}</nav>
       <div className="localized-header-actions">
         <LanguageSwitcher locale={locale} path={path} label={dictionary.language} />
-        <a href={id === "blog" ? home + "#contact" : "#inquiry"} className="pill localized-header-quote">
+        <a href={id === "blog" || id === "about" ? home + "#contact" : "#inquiry"} className="pill localized-header-quote">
           {dictionary.quote}<ArrowUpRight size="1rem" />
         </a>
         <details className="localized-menu">

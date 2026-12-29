@@ -39,7 +39,7 @@
 .about-commercial-hub > div { min-width: 0; }
 .about-commercial-hub h3 { margin-block: 0.875rem; font-size: 2.125rem; line-height: 1.15; font-weight: 400; letter-spacing: -.04em; }
 .about-commercial-hub p { color: #73736a; font-size: 0.875rem; line-height: 1.8; }
-.about-commercial-hub ul { display: flex; flex-direction: column; justify-content: center; gap: 0.6875rem; margin: 0; padding-left: 1.1875rem; font-size: 0.875rem; line-height: 1.7; }
+.about-commercial-hub ul { display: flex; flex-direction: column; justify-content: center; gap: 0.6875rem; margin: 0; padding-inline-start: 1.1875rem; font-size: 0.875rem; line-height: 1.7; }
 .about-network-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.875rem; margin-top: 2.25rem; }
 .about-network-grid .about-location-tag,
 .about-commercial-hub .about-location-tag { margin-top: 0; font-size: 0.875rem; line-height: 1.6; overflow-wrap: anywhere; }

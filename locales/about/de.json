@@ -1,0 +1,216 @@
+{
+  "intro": {
+    "label": "Über L COSMETIX",
+    "title": [
+      "Von Forschung geleitet.",
+      "Auf Kunden ausgerichtet."
+    ],
+    "receptionAlt": "Empfangsbereich von L COSMETIX mit Firmenlogo an der Wand",
+    "introduction": "Als forschungsorientiertes Unternehmen der Kosmetiklieferkette unterstützen wir Beauty-Marken bei der Produktentwicklung. Wir verbinden Inhaltsstoffe, Rezepturen, Verpackung und Fertigung für Gesichts-, Körper-, Haar- und Intimpflege, Make-up und Beauty-Geräte.",
+    "positioning": "Wir führen Forschung, Design und Lieferkettenkoordination in einem Entwicklungsprozess zusammen, damit Ihr Produktbriefing die technische Arbeit bestimmt.",
+    "established": "Seit der Gründung im Jahr {year} arbeiten wir mit Beauty-Marken, Importeuren, Vertriebspartnern und OEM-Herstellern in diesen Märkten: {markets}.",
+    "categories": "Beauty-Kategorien",
+    "focusAreas": [
+      "Gesichtspflege",
+      "Körperpflege",
+      "Haarpflege",
+      "Intimpflege",
+      "Make-up",
+      "Beauty-Geräte"
+    ],
+    "discuss": "Projekt besprechen"
+  },
+  "navigation": {
+    "label": "Auf dieser Seite",
+    "mission": "Mission und Vision",
+    "milestones": "Meilensteine",
+    "story": "Integrierte Kompetenzen",
+    "network": "Internationale Präsenz",
+    "manufacturing": "Entwicklung von Einzeldosen",
+    "locations": "Kontaktstandorte"
+  },
+  "mission": {
+    "title": "Unsere Mission und Vision",
+    "missionLabel": "Mission",
+    "mission": "Wir unterstützen Beauty-Marken durch eigene Technologie, wissenschaftlich fundierte Produktentwicklung und integrierte Fertigungslösungen.",
+    "visionLabel": "Vision",
+    "vision": "Wir wollen ein internationaler, verlässlicher Technologiepartner der Beauty-Branche sein.",
+    "philosophyLabel": "Philosophie",
+    "statement": "Wissenschaft ist die Grundlage. Innovation eröffnet Möglichkeiten.",
+    "philosophy": "Technologie soll Marken einen Mehrwert bieten und das Erlebnis für Verbraucher verbessern.",
+    "photoAlt": "Porträt der L-COSMETIX-Gründerinnen WENFEN NI und TARA XU"
+  },
+  "timeline": {
+    "title": "Meilensteine des Unternehmens",
+    "intro": "Unser Weg der Innovation und internationalen Expansion.",
+    "label": "Unternehmensgeschichte",
+    "entries": [
+      {
+        "title": "Anfänge in der Markenberatung",
+        "description": "Markenberatung für koreanische Kosmetik."
+      },
+      {
+        "title": "Lieferkette",
+        "description": "Forschung, Entwicklung und integrierte OEM／ODM-Leistungen."
+      },
+      {
+        "title": "Internationale Expansion",
+        "description": "Aktivitäten in Singapur, Hongkong und London."
+      },
+      {
+        "title": "Technologische Innovation",
+        "description": "Einführung der BOBII BALL Einzeldosentechnologie."
+      }
+    ]
+  },
+  "story": {
+    "label": "Unsere integrierten Kompetenzen",
+    "title": [
+      "Von der Forschung",
+      "zum fertigen Beauty-Produkt."
+    ],
+    "paragraphs": [
+      "Die Entwicklung beginnt mit dem vorgesehenen Einsatz, der Zielgruppe und dem Markt. Wir besprechen Rezeptur, Verpackung und Anwendung gemeinsam und legen die Aufgaben und Verantwortlichkeiten fest.",
+      "Unsere Forschungs- und Projektteams verbinden Rohstoffe, Beschaffung, Fertigung und Export. So begleiten wir Projekte von der ersten Idee über Design und Musterprüfung bis zur Produktionsvorbereitung."
+    ],
+    "capabilities": [
+      {
+        "title": "Forschung und Entwicklung",
+        "description": "Wir prüfen Rezepturen, Verpackungen und Beauty-Geräte anhand des Briefings und definieren technische Anforderungen für den vorgesehenen Einsatz."
+      },
+      {
+        "title": "Inhaltsstoffe und Beschaffung",
+        "description": "Wir stimmen Forschung und Versorgung mit Rohstoffen auf die Rezeptur und den Zielmarkt ab."
+      },
+      {
+        "title": "Verpackung und Design",
+        "description": "Wir betrachten Format, Erscheinungsbild und Anwendung gemeinsam mit der Rezeptur."
+      },
+      {
+        "title": "Fertigung und Export",
+        "description": "Wir koordinieren den Fertigungsweg, die Auftragsabwicklung und die Exportanforderungen. Beteiligte Teams und Zuständigkeiten werden je Projekt festgelegt."
+      }
+    ]
+  },
+  "network": {
+    "label": "Unsere internationale Präsenz",
+    "title": [
+      "Vernetzte Fachkompetenz.",
+      "Klare Verantwortlichkeiten."
+    ],
+    "paragraphs": [
+      "Unsere internationale Geschäftszentrale in Singapur ist mit unserer direkt geführten Forschung und Fertigung in Guangzhou verbunden.",
+      "Unabhängige OEM-Fertigungspartner in Nanjing und Singapur bieten zusätzliche Möglichkeiten für produkt- und marktspezifische Anforderungen.",
+      "In Guangzhou verbinden wir Rezepturforschung und eigene Fertigung, um Muster zu entwickeln und die Produktion vorzubereiten.",
+      "Unser koreanisches Beauty- und Fertigungsnetzwerk hilft Marken, Optionen für Rezepturen, Verpackungen und Produktion zu prüfen."
+    ],
+    "hub": {
+      "location": "Singapur",
+      "title": "Internationale Geschäftstätigkeit",
+      "description": "Singapur ist unser internationales Geschäftszentrum für Kundenbeziehungen, Geschäftsentwicklung, Projektmanagement und grenzüberschreitende Zusammenarbeit.",
+      "functions": [
+        "Internationale Kundenbeziehungen",
+        "Geschäftsentwicklung",
+        "Projektmanagement",
+        "Grenzüberschreitende Zusammenarbeit"
+      ]
+    },
+    "offices": [
+      {
+        "location": "Guangzhou, China",
+        "title": "Eigene Forschung und Entwicklung",
+        "description": "Unser direkt geführtes Zentrum in Guangzhou konzentriert sich auf Kosmetikrezepturen, eigene Einzeldosentechnologie, BOBII BALL und Produktinnovation."
+      },
+      {
+        "location": "Südkorea",
+        "title": "Beauty- und Fertigungsnetzwerk",
+        "description": "Wir vernetzen Marken mit lokalen Fachleuten für Rezepturen, Verpackungen und Fertigung, um Optionen für das Produktbriefing und den Zielmarkt zu finden."
+      },
+      {
+        "location": "Nanjing, China",
+        "title": "Fertigungspartner",
+        "description": "Unser unabhängiger OEM-Partner in Nanjing unterstützt die Produktion ausgewählter Kosmetikanwendungen im kommerziellen Maßstab."
+      },
+      {
+        "location": "Singapur",
+        "title": "Fertigungspartner",
+        "description": "Unser unabhängiger OEM-Partner in Singapur bietet ergänzende Auftragsfertigung für spezifische Produkte und internationale Märkte."
+      }
+    ]
+  },
+  "manufacturing": {
+    "label": "Entwicklung von Einzeldosen",
+    "title": [
+      "Ein Format.",
+      "Gemeinsam entwickelt."
+    ],
+    "intro": "Das Entwicklungsbriefing verbindet Rezeptur, Verpackung, Musterprüfung und Produktionsanforderungen. Wir stimmen Teams und Fertigungsweg ab und bestätigen Spezifikationen, Verantwortlichkeiten und erforderliche Prüfungen vor Produktionsbeginn.",
+    "bobii": "BOBII BALL ist unser Einzeldosenbehälter für Kosmetik. Entdecken Sie den fünfschichtigen Materialaufbau, Farbkonzepte und Rezepturmöglichkeiten oder besprechen Sie ein Format für Ihre Marke.",
+    "technologyLink": "BOBII BALL entdecken",
+    "servicesLink": "OEM／ODM-Leistungen ansehen"
+  },
+  "approach": {
+    "label": "Zusammenarbeit",
+    "title": [
+      "Ein klares Briefing.",
+      "Ein durchdachter Ablauf."
+    ],
+    "intro": "Auf unserer OEM／ODM-Seite finden Sie Rezepturansätze, Individualisierungsoptionen und die Schritte vom ersten Briefing bis zur Produktionsvorbereitung.",
+    "link": "Entwicklungsablauf ansehen"
+  },
+  "markets": {
+    "label": "Partnerschaften in mehreren Märkten",
+    "title": [
+      "Für Beauty-Marken.",
+      "Über Grenzen hinweg."
+    ],
+    "regions": [
+      "Asien",
+      "Europa",
+      "USA"
+    ],
+    "customers": [
+      "Beauty-Marken",
+      "Importeure und Vertriebspartner",
+      "OEM-Hersteller"
+    ],
+    "summary": "Wir arbeiten mit Kunden in diesen Märkten: {markets}.",
+    "invitation": "Entdecken Sie BOBII BALL oder besprechen Sie Ihr Einzeldosenprojekt mit uns.",
+    "link": "BOBII BALL entdecken"
+  },
+  "contact": {
+    "title": [
+      "Entwickeln wir gemeinsam",
+      "Ihr nächstes Produkt."
+    ],
+    "quote": "Angebot anfragen"
+  },
+  "map": {
+    "label": "Geschäftliche Kontaktstandorte",
+    "title": [
+      "Finden Sie Ihr Team.",
+      "Kommen wir ins Gespräch."
+    ],
+    "intro": [
+      "Kontaktieren Sie unsere Teams in verschiedenen Regionen.",
+      "Entwicklungs- und Fertigungskompetenzen finden Sie weiter oben."
+    ],
+    "connected": "International vernetzt",
+    "count": "Kontaktstandorte",
+    "selected": "ausgewählt",
+    "cityScope": "Standort auf Stadtebene",
+    "countryScope": "Standort auf Länderebene",
+    "postcode": "Postleitzahl",
+    "email": "Bei Anfragen zu {city} schreiben Sie unserem Team.",
+    "seeCity": "In Google Maps ansehen",
+    "seeCountry": "Land in Google Maps ansehen",
+    "cityNames": {
+      "guangzhou": "Guangzhou",
+      "hong-kong": "Hongkong",
+      "singapore": "Singapur",
+      "south-korea": "Südkorea",
+      "nanjing": "Nanjing",
+      "london": "London"
+    }
+  }
+}

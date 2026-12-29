@@ -1,4 +1,6 @@
 import { notFound } from "next/navigation";
+import AboutContent from "../../../components/AboutContent";
+import LocalizedSite from "../../../components/LocalizedSite";
 import BlogView from "../../../components/BlogView";
 import LocalizedPage from "../../../components/LocalizedPage";
 import { articlePath, blogArticles, blogPath, getBlogArticle, isBlogArticleAvailable } from "../../../data/blog";
@@ -38,5 +40,10 @@ export async function generateMetadata({ params }: Props) {
 export default async function Page({ params }: Props) {
   const route = await resolvePage(params);
   if (route.kind === "blog") return <BlogView locale={route.locale} original={route.article} />;
+  if (route.page.id === "about") {
+    return <LocalizedSite locale={route.locale} id="about" path={route.page.path}>
+      <AboutContent locale={route.locale} oemLabel={dictionaries[route.locale].navigation.oem} />
+    </LocalizedSite>;
+  }
   return <LocalizedPage locale={route.locale} id={route.page.id} path={route.page.path} />;
 }

@@ -8,16 +8,17 @@ import LocalizedSite from "./LocalizedSite";
 import ProjectForm from "./ProjectForm";
 import { PackagingGrid } from "./SecondaryPackaging";
 
-const sectionsByPage: Record<PageId, readonly string[]> = {
+type GenericPageId = Exclude<PageId, "about">;
+
+const sectionsByPage: Record<GenericPageId, readonly string[]> = {
   home: ["capsules", "technology", "applications"],
   product: ["formula-compatibility", "five-layer-structure", "customizable-design", "portable-format", "material-options", "patents"],
   innovations: ["formula-compatibility", "product-concepts", "secondary-packaging"],
   oem: ["applications", "development-process", "manufacturing"],
-  about: ["company", "global-presence", "contact-information"],
 };
 const product = getProductById("bobii-ball");
 
-export default function LocalizedPage({ locale, id, path }: { locale: TranslatedSiteLocale; id: PageId; path: string }) {
+export default function LocalizedPage({ locale, id, path }: { locale: TranslatedSiteLocale; id: GenericPageId; path: string }) {
   const dictionary = dictionaries[locale];
   const page = dictionary.pages[id];
   const featureImages = product?.features.map(({ media }) => media.images[0]) ?? [];

@@ -1,0 +1,216 @@
+{
+  "intro": {
+    "label": "Tentang L COSMETIX",
+    "title": [
+      "Dipandu penyelidikan.",
+      "Berpaksikan pelanggan."
+    ],
+    "receptionAlt": "Ruang sambut tetamu L COSMETIX dengan logo syarikat pada dinding",
+    "introduction": "L COSMETIX ialah syarikat rantaian bekalan kosmetik yang menyokong pembangunan produk jenama kecantikan melalui penyelidikan dan pembangunan. Kami menghubungkan bahan, formulasi, pembungkusan dan pembuatan untuk penjagaan muka, badan, rambut dan intim, solekan serta peranti kecantikan.",
+    "positioning": "Kami menyatukan penyelidikan, reka bentuk dan penyelarasan rantaian bekalan supaya keperluan produk anda membimbing kerja teknikal.",
+    "established": "Ditubuhkan pada tahun {year}, syarikat kami bekerjasama dengan jenama kecantikan, pengimport, pengedar dan pengilang OEM di pasaran berikut: {markets}.",
+    "categories": "Kategori kecantikan",
+    "focusAreas": [
+      "Penjagaan muka",
+      "Penjagaan badan",
+      "Penjagaan rambut",
+      "Penjagaan intim",
+      "Solekan",
+      "Peranti kecantikan"
+    ],
+    "discuss": "Bincangkan projek anda"
+  },
+  "navigation": {
+    "label": "Pada halaman ini",
+    "mission": "Misi dan visi",
+    "milestones": "Pencapaian syarikat",
+    "story": "Keupayaan bersepadu",
+    "network": "Kehadiran global",
+    "manufacturing": "Pembangunan dos tunggal",
+    "locations": "Lokasi hubungan"
+  },
+  "mission": {
+    "title": "Misi dan visi kami",
+    "missionLabel": "Misi",
+    "mission": "Membantu jenama kecantikan melalui teknologi proprietari, pembangunan produk berasaskan sains dan penyelesaian pembuatan bersepadu.",
+    "visionLabel": "Visi",
+    "vision": "Menjadi rakan teknologi kecantikan antarabangsa yang dipercayai.",
+    "philosophyLabel": "Falsafah",
+    "statement": "Sains ialah asas. Inovasi membuka peluang.",
+    "philosophy": "Kami percaya teknologi harus memberi nilai kepada jenama dan pengalaman yang lebih baik kepada pengguna.",
+    "photoAlt": "Potret pengasas L COSMETIX, WENFEN NI dan TARA XU"
+  },
+  "timeline": {
+    "title": "Pencapaian syarikat",
+    "intro": "Perjalanan inovasi dan pengembangan antarabangsa kami.",
+    "label": "Sejarah syarikat",
+    "entries": [
+      {
+        "title": "Permulaan dalam penjenamaan",
+        "description": "Perundingan penjenamaan kecantikan Korea."
+      },
+      {
+        "title": "Rantaian bekalan",
+        "description": "Penyelidikan, pembangunan dan perkhidmatan OEM／ODM bersepadu."
+      },
+      {
+        "title": "Pengembangan antarabangsa",
+        "description": "Operasi di Singapura, Hong Kong dan London."
+      },
+      {
+        "title": "Inovasi teknologi",
+        "description": "Pelancaran teknologi dos tunggal BOBII BALL."
+      }
+    ]
+  },
+  "story": {
+    "label": "Keupayaan bersepadu kami",
+    "title": [
+      "Daripada penyelidikan",
+      "kepada produk kecantikan siap."
+    ],
+    "paragraphs": [
+      "Pembangunan bermula dengan mengenal pasti penggunaan, pelanggan dan pasaran. Kami membincangkan formulasi, pembungkusan dan pengalaman penggunaan sebelum menetapkan tugas pembangunan dan tanggungjawab.",
+      "Pasukan penyelidikan dan projek kami bekerjasama dengan fungsi bahan, perolehan, pembuatan dan eksport bagi menyokong projek daripada idea awal kepada reka bentuk, semakan sampel dan persediaan pengeluaran."
+    ],
+    "capabilities": [
+      {
+        "title": "Penyelidikan dan pembangunan",
+        "description": "Kami menilai formulasi, pembungkusan dan peranti kecantikan mengikut keperluan projek serta menetapkan syarat teknikal untuk penggunaan yang dimaksudkan."
+      },
+      {
+        "title": "Bahan dan perolehan",
+        "description": "Kami memadankan penyelidikan dan bekalan bahan mentah dengan keperluan formulasi dan pasaran sasaran."
+      },
+      {
+        "title": "Pembungkusan dan reka bentuk",
+        "description": "Kami mempertimbangkan format, rupa dan cara penggunaan bersama-sama dengan formulasi."
+      },
+      {
+        "title": "Pembuatan dan eksport",
+        "description": "Kami menyelaras kaedah pembuatan, pelaksanaan pesanan dan syarat eksport. Pasukan serta tanggungjawab dipersetujui bagi setiap projek."
+      }
+    ]
+  },
+  "network": {
+    "label": "Kehadiran global kami",
+    "title": [
+      "Kepakaran yang saling terhubung.",
+      "Tanggungjawab yang jelas."
+    ],
+    "paragraphs": [
+      "Pusat komersial antarabangsa kami di Singapura berhubung dengan kemudahan penyelidikan, pembangunan dan pembuatan yang kami kendalikan sendiri di Guangzhou.",
+      "Rakan pengilang OEM bebas di Nanjing dan Singapura memberi keupayaan tambahan untuk keperluan produk dan pasaran antarabangsa tertentu.",
+      "Guangzhou menggabungkan penyelidikan formulasi dan pembuatan dalaman untuk menyokong pembangunan sampel dan persediaan pengeluaran.",
+      "Rangkaian kecantikan dan pembuatan kami di Korea Selatan membantu jenama menilai pilihan formulasi, pembungkusan dan pengeluaran."
+    ],
+    "hub": {
+      "location": "Singapura",
+      "title": "Operasi perniagaan global",
+      "description": "Singapura ialah pusat komersial antarabangsa kami untuk hubungan pelanggan global, pembangunan perniagaan, pengurusan projek dan kerjasama merentas sempadan.",
+      "functions": [
+        "Hubungan pelanggan global",
+        "Pembangunan perniagaan",
+        "Pengurusan projek",
+        "Kerjasama merentas sempadan"
+      ]
+    },
+    "offices": [
+      {
+        "location": "Guangzhou, China",
+        "title": "Penyelidikan dan pembangunan dalaman",
+        "description": "Pusat yang kami kendalikan sendiri di Guangzhou memberi tumpuan pada formulasi kosmetik, teknologi dos tunggal proprietari, pembangunan BOBII BALL dan inovasi produk."
+      },
+      {
+        "location": "Korea Selatan",
+        "title": "Rangkaian kecantikan dan pembuatan",
+        "description": "Kami menghubungkan jenama dengan pakar tempatan dalam formulasi, pembungkusan dan pembuatan untuk mengenal pasti pilihan yang sesuai dengan produk dan pasaran sasaran."
+      },
+      {
+        "location": "Nanjing, China",
+        "title": "Rakan pembuatan",
+        "description": "Rakan pengilang OEM bebas kami di Nanjing menyokong pengeluaran berskala komersial bagi aplikasi kosmetik terpilih."
+      },
+      {
+        "location": "Singapura",
+        "title": "Rakan pembuatan",
+        "description": "Rakan pengilang OEM bebas kami di Singapura menyediakan keupayaan pembuatan kontrak tambahan untuk produk tertentu dan pasaran antarabangsa."
+      }
+    ]
+  },
+  "manufacturing": {
+    "label": "Pembangunan dos tunggal",
+    "title": [
+      "Satu format.",
+      "Dibangunkan bersama."
+    ],
+    "intro": "Ringkasan projek menghubungkan formulasi, pembungkusan, semakan sampel dan keperluan pengeluaran. Kami menyelaras pasukan dan kaedah pembuatan, kemudian mengesahkan spesifikasi, tanggungjawab dan pemeriksaan sebelum pengeluaran.",
+    "bobii": "BOBII BALL ialah bekas kosmetik dos tunggal kami. Terokai struktur bahan lima lapisan, konsep warna dan cadangan formulasi atau bincangkan format untuk jenama anda.",
+    "technologyLink": "Kenali BOBII BALL",
+    "servicesLink": "Lihat perkhidmatan OEM／ODM"
+  },
+  "approach": {
+    "label": "Cara kami bekerjasama",
+    "title": [
+      "Keperluan yang jelas.",
+      "Proses yang teratur."
+    ],
+    "intro": "Halaman OEM／ODM menghimpunkan cadangan formulasi, pilihan penyesuaian dan langkah daripada ringkasan awal hingga persediaan pengeluaran.",
+    "link": "Lihat proses pembangunan"
+  },
+  "markets": {
+    "label": "Kerjasama merentas pasaran",
+    "title": [
+      "Untuk jenama kecantikan.",
+      "Merentasi sempadan."
+    ],
+    "regions": [
+      "Asia",
+      "Eropah",
+      "Amerika Syarikat"
+    ],
+    "customers": [
+      "Jenama kecantikan",
+      "Pengimport dan pengedar",
+      "Pengilang OEM"
+    ],
+    "summary": "Kami bekerjasama dengan pelanggan di pasaran berikut: {markets}.",
+    "invitation": "Terokai BOBII BALL atau bincangkan projek dos tunggal anda dengan kami.",
+    "link": "Kenali BOBII BALL"
+  },
+  "contact": {
+    "title": [
+      "Mari bangunkan",
+      "produk anda yang seterusnya."
+    ],
+    "quote": "Minta sebut harga"
+  },
+  "map": {
+    "label": "Lokasi hubungan perniagaan",
+    "title": [
+      "Cari pasukan yang sesuai.",
+      "Mulakan perbincangan."
+    ],
+    "intro": [
+      "Hubungi pasukan kami di pelbagai rantau.",
+      "Keupayaan pembangunan dan pembuatan diterangkan di atas."
+    ],
+    "connected": "Terhubung merentas sempadan",
+    "count": "lokasi hubungan",
+    "selected": "dipilih",
+    "cityScope": "Lokasi peringkat bandar",
+    "countryScope": "Lokasi peringkat negara",
+    "postcode": "Poskod",
+    "email": "Untuk pertanyaan tentang {city}, e-mel pasukan kami.",
+    "seeCity": "Lihat di Google Maps",
+    "seeCountry": "Lihat negara di Google Maps",
+    "cityNames": {
+      "guangzhou": "Guangzhou",
+      "hong-kong": "Hong Kong",
+      "singapore": "Singapura",
+      "south-korea": "Korea Selatan",
+      "nanjing": "Nanjing",
+      "london": "London"
+    }
+  }
+}

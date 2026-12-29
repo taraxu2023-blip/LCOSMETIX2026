@@ -1,7 +1,6 @@
 import "../globals.css";
 import "../navigation.css";
 import "../information.css";
-import "../company-map.css";
 import "../single-dose-menu.css";
 import "../technology.css";
 import "../site-responsive.css";
