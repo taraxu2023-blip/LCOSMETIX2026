@@ -222,9 +222,32 @@
       {
         "heading": "Seleccione el modelo alrededor de lo que su marca está listo",
         "paragraphs": [
-          "Seleccione una conversación de OEM/ODM cuando necesitas un socio para coordinar el desarrollo de la fórmula, la ingeniería de embalaje y la producción. El relleno de contrato es un punto de partida útil cuando tu marca ya tiene una fórmula y necesita un proceso de relleno y relleno compatible. Una asociación de equipos y tecnologías es una conversación separada sobre la realización de la producción en tu propia o una instalación designada.",
-          "Pregúntale qué actividades el alcance propuesto incluye. dos citas pueden decir “contracto relleno” mientras asignan responsabilidad para los componentes, la preparación de la fórmula, la inspección y el lanzamiento de productos terminados de manera diferente."
-        ]
+          "Empieza por el estado de tu fórmula y dónde prevés realizar el llenado. Pregunta a cada proveedor quién suministra los componentes, prepara la fórmula, inspecciona las unidades llenas y aprueba el producto terminado."
+        ],
+        "table": {
+          "columns": [
+            "Modelo",
+            "Cuándo conviene",
+            "Qué confirmar antes del piloto"
+          ],
+          "rows": [
+            [
+              "OEM/ODM",
+              "Necesitas un socio que coordine la formulación, el envase y la producción.",
+              "Qué tareas de desarrollo se incluyen y quién aprueba la fórmula y el envase."
+            ],
+            [
+              "Llenado por contrato",
+              "Ya tienes una fórmula y necesitas un envase y un proceso de llenado adecuados.",
+              "Quién aporta la fórmula a granel y el envase, y cómo se validará el producto envasado."
+            ],
+            [
+              "Colaboración en equipos y tecnología",
+              "Prevés llenar en tus instalaciones o en una planta designada.",
+              "Quién aporta el equipo y los envases, y qué incluyen la instalación y la formación."
+            ]
+          ]
+        }
       },
       {
         "heading": "La responsabilidad ante el piloto",

@@ -84,9 +84,16 @@ export const bobiiDevelopmentArticles: BlogArticle[] = [
       {
         heading: "Choose the model around what your brand has ready",
         paragraphs: [
-          "Choose a turnkey OEM/ODM discussion when you need a partner to coordinate formula development, packaging engineering and production. Contract filling is a useful starting point when your brand already has a formula and needs a compatible pack and filling process. An equipment and technology partnership is a separate conversation about running production at your own or an appointed facility.",
-          "Ask which activities the proposed scope includes. Two quotes can both say ‘contract filling’ while assigning responsibility for components, formula preparation, inspection and finished-goods release differently.",
+          "Start with your formula status and where you plan to fill. Ask each supplier to specify who provides components, prepares the formula, inspects the filled units and approves the finished goods.",
         ],
+        table: {
+          columns: ["Model", "When to consider it", "What to confirm before the pilot"],
+          rows: [
+            ["OEM/ODM", "You need a partner to coordinate formulation, packaging and production.", "Which development tasks are included and who approves the formula and pack."],
+            ["Contract filling", "You have an existing formula and need a suitable pack and filling process.", "Who supplies the bulk formula and pack, and how the filled package will be validated."],
+            ["Equipment and technology partnership", "You plan to fill at your own or an appointed facility.", "Who supplies the equipment and packaging, and what installation and training cover."],
+          ],
+        },
       },
       {
         heading: "Set responsibilities before the pilot",

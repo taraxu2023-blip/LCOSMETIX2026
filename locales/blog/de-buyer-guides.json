@@ -222,9 +222,32 @@
       {
         "heading": "Wählen Sie das Modell um, was Ihre Marke bereit ist",
         "paragraphs": [
-          "Wählen Sie einen Schlüssel OEM / ODM Diskussion, wenn Sie einen Partner benötigen, um Formelentwicklung, Verpackungstechnik und Produktion zu koordinieren. Vertragsfüllung ist ein nützliches Ausgangspunkt, wenn Ihre Marke bereits eine Formel hat und einen kompatiblen Verpackungs- und Füllungsverfahren benötigt. Eine Ausrüstung und Technologie-Partnerschaft ist eine separate Gespräche über die Produktion in Ihrem eigenen oder einer bestimmten Anlage.",
-          "Fragen Sie, welche Aktivitäten das vorgeschlagene Umfang enthält.Zwei Zitate können beide sagen, „Verträge füllen“ während die Verantwortung für die Komponenten, Formel vorbereitet, Inspektion und fertig-Gewertung anders."
-        ]
+          "Gehen Sie vom Stand Ihrer Rezeptur und vom geplanten Abfüllort aus. Klären Sie mit jedem Anbieter, wer die Komponenten liefert, die Rezeptur vorbereitet, die abgefüllten Einheiten prüft und das Endprodukt freigibt."
+        ],
+        "table": {
+          "columns": [
+            "Modell",
+            "Wann es infrage kommt",
+            "Vor dem Pilotlauf klären"
+          ],
+          "rows": [
+            [
+              "OEM/ODM",
+              "Sie brauchen einen Partner, der Rezepturentwicklung, Verpackung und Produktion koordiniert.",
+              "Welche Entwicklungsaufgaben enthalten sind und wer Rezeptur und Verpackung freigibt."
+            ],
+            [
+              "Lohnabfüllung",
+              "Ihre Rezeptur steht bereits und Sie benötigen eine geeignete Verpackung und einen Abfüllprozess.",
+              "Wer die Bulkware und die Verpackung liefert und wie das abgefüllte Produkt validiert wird."
+            ],
+            [
+              "Anlagen- und Technologiepartnerschaft",
+              "Sie planen die Abfüllung im eigenen oder in einem beauftragten Werk.",
+              "Wer die Anlage und Verpackung liefert und was Installation und Schulung umfassen."
+            ]
+          ]
+        }
       },
       {
         "heading": "Verantwortung vor dem Pilot",

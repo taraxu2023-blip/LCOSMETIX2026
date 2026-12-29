@@ -222,9 +222,32 @@
       {
         "heading": "Choisissez le modèle autour de ce que votre marque est prête",
         "paragraphs": [
-          "Choisissez une discussion OEM/ODM lorsque vous avez besoin d'un partenaire pour coordonner le développement de la formule, l'ingénierie d'emballage et la production. La remplissage du contrat est un point de départ utile lorsque votre marque a déjà une formule et a besoin d'un processus de remplissage et d'emballage compatibles. Un partenariat d'équipement et de technologie est une conversation séparée sur la production à votre propre ou à une installation désignée.",
-          "Les deux citations peuvent dire « remplir le contrat » tout en assignant la responsabilité pour les composants, la préparation de la formule, l'inspection et la livraison des produits terminés différemment."
-        ]
+          "Partez de l’état d’avancement de la formule et du lieu de remplissage prévu. Demandez à chaque fournisseur qui fournit les composants, prépare la formule, contrôle les unités remplies et valide les produits finis."
+        ],
+        "table": {
+          "columns": [
+            "Modèle",
+            "Quand l’envisager",
+            "À confirmer avant le pilote"
+          ],
+          "rows": [
+            [
+              "OEM/ODM",
+              "Vous cherchez un partenaire pour coordonner la formulation, le conditionnement et la production.",
+              "Les tâches de développement incluses et la responsabilité de la validation de la formule et de l’emballage."
+            ],
+            [
+              "Remplissage à façon",
+              "Votre formule existe déjà et vous cherchez un contenant et un procédé de remplissage adaptés.",
+              "Qui fournit le vrac et l’emballage, et comment le produit conditionné sera validé."
+            ],
+            [
+              "Partenariat équipement et technologie",
+              "Vous prévoyez le remplissage sur votre propre site ou sur un site désigné.",
+              "Qui fournit le matériel et les emballages, et ce que couvrent l’installation et la formation."
+            ]
+          ]
+        }
       },
       {
         "heading": "Déterminer les responsabilités devant le pilote",

@@ -1,5 +1,5 @@
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
-import { articleDate, articlePath, blogArticles, blogPath, isBlogArticleAvailable, type BlogArticle } from "../data/blog";
+import { articleDate, articlePath, blogArticles, blogPath, isBlogArticleAvailable, relatedBlogSlugs, type BlogArticle } from "../data/blog";
 import { blogCopy, blogInquiryCopy, localizeBlogArticle } from "../lib/blog-content";
 import { languages, localizedPath, type Locale } from "../lib/i18n";
 import { dictionaries, english } from "../lib/locale-pages";
@@ -21,6 +21,10 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
     return { ...localizeBlogArticle(article, articleLocale), articleLocale, href: localizedPath(articleLocale, articlePath(article)) };
   });
   const published = original && localizeBlogArticle(original, locale);
+  const relatedArticles = published ? (relatedBlogSlugs[published.slug] ?? []).flatMap((slug) => {
+    const article = articles.find((candidate) => candidate.slug === slug);
+    return article ? [article] : [];
+  }) : [];
   const bodyInquiry = published?.bodyInquiry;
   const bodyInquiryCopy = bodyInquiry && (bodyInquiry.copy ?? blogInquiryCopy[locale][bodyInquiry.intent]);
   const content = <main id="content" className={locale === "en" ? "inner-page blog-page" : "blog-page localized-blog-page"}>
@@ -75,10 +79,10 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
           <div><h2>{copy.articleCta}</h2><a href={localizedPath(locale, published.next.href)}>{published.next.label} <ArrowUpRight size="1rem" /></a></div>
           <a className="pill dark-pill" href={quoteLink}>{quote} <ArrowUpRight size="1rem" /></a>
         </aside>
-        <nav className="blog-reading" aria-label={copy.related}>
+        {relatedArticles.length > 0 && <nav className="blog-reading" aria-label={copy.related}>
           <h2>{copy.related}</h2>
-          <ul>{articles.filter(({ slug }) => slug !== published.slug).map((article) => <li key={article.slug}><a href={article.href} lang={languages[article.articleLocale].tag} dir={languages[article.articleLocale].dir}>{article.title}{article.articleLocale !== locale && " · English"}</a></li>)}</ul>
-        </nav>
+          <ul>{relatedArticles.map((article) => <li key={article.slug}><a href={article.href} lang={languages[article.articleLocale].tag} dir={languages[article.articleLocale].dir}>{article.title}{article.articleLocale !== locale && " · English"}</a></li>)}</ul>
+        </nav>}
       </div>
     </article> : <div className="inner-container">
       <header className="blog-intro"><h1>{copy.heading}</h1><p>{copy.description}</p></header>

@@ -101,6 +101,7 @@ export const blogArticles: BlogArticle[] = [
         paragraphs: [
           "A light water-based serum may flow before the user positions the opening. A thicker emulsion may need a wider opening or a wall the customer can squeeze comfortably. Evaluate the same formula with different opening designs and collect feedback on control, ease of use and residue.",
           "If the formula is sensitive to oxygen or light, explain which characteristics matter in the project brief. Barrier properties are one part of the assessment. The closure, seal, filling process and stability in the final container also affect the result.",
+          "For your first sample request, specify the formula type and texture, target fill weight or volume, and the amount you want the customer to dispense. Add the target market, units per kit and number of samples needed. This gives your team a common brief for comparing opening, dispensing and residue.",
         ],
       },
       {
@@ -188,6 +189,70 @@ export const blogArticles: BlogArticle[] = [
     sources: [{ href: "https://multipacksolutions.com/packaging-capabilities/cosmetic-sample-packaging-beauty-products/", label: "Multi-Pack Solutions · Cosmetic sample packaging formats" }],
   },
 ];
+
+
+export const relatedBlogSlugs: Readonly<Record<string, readonly string[]>> = {
+  "single-dose-skincare-packaging-serum-launch-formats": [
+    "single-dose-serum-packaging",
+    "cosmetic-sample-packaging-buyers-guide",
+    "secondary-packaging-single-dose-cosmetics",
+  ],
+  "custom-single-dose-cosmetic-capsules-brand-colors-shapes": [
+    "twist-open-cosmetic-capsule-dispensing-test",
+    "cosmetic-packaging-rfq-moq-tooling-checklist",
+    "secondary-packaging-single-dose-cosmetics",
+  ],
+  "twist-open-cosmetic-capsule-dispensing-test": [
+    "single-dose-serum-packaging",
+    "cosmetic-packaging-compatibility-testing",
+    "single-dose-cosmetic-oem-odm-contract-filling",
+  ],
+  "single-dose-skincare-regimen-kit-design": [
+    "single-dose-skincare-packaging-serum-launch-formats",
+    "secondary-packaging-single-dose-cosmetics",
+    "cosmetic-sample-packaging-buyers-guide",
+  ],
+  "single-dose-cosmetic-oem-odm-contract-filling": [
+    "cosmetic-packaging-rfq-moq-tooling-checklist",
+    "single-dose-serum-packaging",
+    "cosmetic-packaging-compatibility-testing",
+  ],
+  "fragrance-sample-packaging-spray-vial-single-dose": [
+    "cosmetic-sample-packaging-buyers-guide",
+    "cosmetic-packaging-compatibility-testing",
+    "secondary-packaging-single-dose-cosmetics",
+  ],
+  "secondary-packaging-single-dose-cosmetics": [
+    "single-dose-skincare-regimen-kit-design",
+    "cosmetic-sample-packaging-buyers-guide",
+    "cosmetic-packaging-rfq-moq-tooling-checklist",
+  ],
+  "cosmetic-packaging-rfq-moq-tooling-checklist": [
+    "single-dose-cosmetic-oem-odm-contract-filling",
+    "custom-single-dose-cosmetic-capsules-brand-colors-shapes",
+    "secondary-packaging-single-dose-cosmetics",
+  ],
+  "single-dose-cosmetic-packaging-guide": [
+    "single-dose-serum-packaging",
+    "cosmetic-sample-packaging-buyers-guide",
+    "cosmetic-packaging-rfq-moq-tooling-checklist",
+  ],
+  "single-dose-serum-packaging": [
+    "twist-open-cosmetic-capsule-dispensing-test",
+    "cosmetic-packaging-compatibility-testing",
+    "single-dose-cosmetic-oem-odm-contract-filling",
+  ],
+  "cosmetic-packaging-compatibility-testing": [
+    "single-dose-serum-packaging",
+    "twist-open-cosmetic-capsule-dispensing-test",
+    "single-dose-cosmetic-oem-odm-contract-filling",
+  ],
+  "cosmetic-sample-packaging-buyers-guide": [
+    "single-dose-skincare-packaging-serum-launch-formats",
+    "secondary-packaging-single-dose-cosmetics",
+    "fragrance-sample-packaging-spray-vial-single-dose",
+  ],
+};
 
 export function getBlogArticle(slug: string) {
   return blogArticles.find((article) => article.slug === slug);

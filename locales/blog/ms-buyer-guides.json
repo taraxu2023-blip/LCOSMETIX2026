@@ -222,9 +222,32 @@
       {
         "heading": "Pilih model di sekitar apa jenama anda telah bersedia",
         "paragraphs": [
-          "Pilih kunci perbincangan OEM/ODM apabila anda memerlukan rakan kongsi untuk menyelaraskan pembangunan formula, kejuruteraan pembungkusan dan pengeluaran. pengisian kontrak adalah titik permulaan yang berguna apabila jenama anda sudah mempunyai formula dan memerlukan proses pengisian dan pengisian yang kompatibel.",
-          "Dua kutipan boleh kedua-duanya mengatakan 'pengisian kontrak' sambil memperuntukkan tanggungjawab untuk komponen, persiapan formula, pemeriksaan dan pelepasan barang-barang selesai berbeza."
-        ]
+          "Mulakan dengan status formula dan lokasi pengisian yang dirancang. Tanya setiap pembekal siapa yang membekalkan komponen, menyediakan formula, memeriksa unit yang diisi dan meluluskan produk siap."
+        ],
+        "table": {
+          "columns": [
+            "Model",
+            "Bila sesuai dipertimbangkan",
+            "Perkara yang perlu disahkan sebelum percubaan"
+          ],
+          "rows": [
+            [
+              "OEM/ODM",
+              "Anda memerlukan rakan kongsi untuk menyelaraskan pembangunan formula, pembungkusan dan pengeluaran.",
+              "Skop pembangunan yang disertakan dan pihak yang meluluskan formula serta pembungkusan."
+            ],
+            [
+              "Pengisian secara kontrak",
+              "Anda sudah mempunyai formula dan memerlukan bekas serta proses pengisian yang sesuai.",
+              "Pihak yang membekalkan formula pukal dan bekas serta cara produk yang diisi akan disahkan."
+            ],
+            [
+              "Perkongsian peralatan dan teknologi",
+              "Anda merancang untuk mengisi produk di fasiliti sendiri atau fasiliti yang dilantik.",
+              "Pihak yang membekalkan peralatan dan bekas serta skop pemasangan dan latihan."
+            ]
+          ]
+        }
       },
       {
         "heading": "Menetapkan tanggungjawab kepada juruterbang",
