@@ -13,11 +13,11 @@ type NewsItem = {
 
 // The exact date describes the actual website update, not a product launch.
 // Other supplied materials establish a year only; no day/month is inferred.
-export function getLatestNews(): NewsItem[] {
+export function getLatestNews(translations?: Record<string, Pick<NewsItem, "category" | "title" | "summary">>): NewsItem[] {
   const product = getProductById("bobii-ball");
   const collections = product ? getPublishedConceptCollections(product.id) : [];
   const conceptCount = collections.reduce((total, collection) => total + collection.productNames.length, 0);
-  return [
+  const news: NewsItem[] = [
     {
       id: "single-dose-technology-hub",
       category: "Website update",
@@ -45,4 +45,9 @@ export function getLatestNews(): NewsItem[] {
       dateLabel: null,
     }] : []),
   ];
+  return news.map((item) => {
+    const translation = translations?.[item.id];
+    if (!translation) return item;
+    return { ...item, ...translation, title: translation.title.replace("{collections}", String(collections.length)).replace("{concepts}", String(conceptCount)) };
+  });
 }

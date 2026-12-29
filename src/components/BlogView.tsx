@@ -1,8 +1,8 @@
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { articleDate, articlePath, blogArticles, blogPath, isBlogArticleAvailable, type BlogArticle } from "../data/blog";
 import { blogCopy, blogInquiryCopy, localizeBlogArticle } from "../lib/blog-content";
-import { languages, localizedPath, siteLocaleFor, type Locale } from "../lib/i18n";
-import { dictionaries, english, traditionalBlogNavigation } from "../lib/locale-pages";
+import { languages, localizedPath, type Locale } from "../lib/i18n";
+import { dictionaries, english } from "../lib/locale-pages";
 import { siteUrl } from "../lib/seo";
 import Footer from "./Footer";
 import LanguageSwitcher from "./LanguageSwitcher";
@@ -13,11 +13,13 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
   const copy = blogCopy(locale);
   const language = languages[locale].tag;
   const path = original ? articlePath(original) : blogPath;
-  const quote = locale === "en" ? english.inquiry.submit : locale === "zh-hant" ? traditionalBlogNavigation.quote : dictionaries[locale].quote;
-  const siteLocale = siteLocaleFor(locale);
-  const contactPath = localizedPath(siteLocale, "/");
+  const quote = locale === "en" ? english.inquiry.submit : dictionaries[locale].quote;
+  const contactPath = localizedPath(locale, "/");
   const quoteLink = contactPath + "#contact";
-  const articles = blogArticles.filter((article) => isBlogArticleAvailable(article, locale)).map((article) => localizeBlogArticle(article, locale));
+  const articles = blogArticles.map((article) => {
+    const articleLocale = isBlogArticleAvailable(article, locale) ? locale : "en";
+    return { ...localizeBlogArticle(article, articleLocale), articleLocale, href: localizedPath(articleLocale, articlePath(article)) };
+  });
   const published = original && localizeBlogArticle(original, locale);
   const bodyInquiry = published?.bodyInquiry;
   const bodyInquiryCopy = bodyInquiry && (bodyInquiry.copy ?? blogInquiryCopy[locale][bodyInquiry.intent]);
@@ -32,8 +34,8 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
         datePublished: published.publishedAt,
         inLanguage: language,
         mainEntityOfPage: siteUrl + localizedPath(locale, path),
-        author: { "@type": "Organization", name: "L COSMETIX", url: siteUrl + localizedPath(siteLocale, "/about") },
-        publisher: { "@type": "Organization", name: "L COSMETIX", url: siteUrl + localizedPath(siteLocale, "/") },
+        author: { "@type": "Organization", name: "L COSMETIX", url: siteUrl + localizedPath(locale, "/about") },
+        publisher: { "@type": "Organization", name: "L COSMETIX", url: siteUrl + localizedPath(locale, "/") },
       }).replace(/</g, "\\u003c") }} />
       <header className="blog-intro blog-article-intro">
         <a href={localizedPath(locale, blogPath)} className="blog-back"><span aria-hidden="true">{languages[locale].dir === "rtl" ? "→" : "←"}</span> {copy.back}</a>
@@ -70,21 +72,21 @@ export default function BlogView({ locale, original }: { locale: Locale; origina
           )}
         </section>)}
         <aside className="blog-cta">
-          <div><h2>{copy.articleCta}</h2><a href={localizedPath(siteLocale, published.next.href)}>{published.next.label} <ArrowUpRight size="1rem" /></a></div>
+          <div><h2>{copy.articleCta}</h2><a href={localizedPath(locale, published.next.href)}>{published.next.label} <ArrowUpRight size="1rem" /></a></div>
           <a className="pill dark-pill" href={quoteLink}>{quote} <ArrowUpRight size="1rem" /></a>
         </aside>
         <nav className="blog-reading" aria-label={copy.related}>
           <h2>{copy.related}</h2>
-          <ul>{articles.filter(({ slug }) => slug !== published.slug).map((article) => <li key={article.slug}><a href={localizedPath(locale, articlePath(article))}>{article.title}</a></li>)}</ul>
+          <ul>{articles.filter(({ slug }) => slug !== published.slug).map((article) => <li key={article.slug}><a href={article.href} lang={languages[article.articleLocale].tag} dir={languages[article.articleLocale].dir}>{article.title}{article.articleLocale !== locale && " · English"}</a></li>)}</ul>
         </nav>
       </div>
     </article> : <div className="inner-container">
       <header className="blog-intro"><h1>{copy.heading}</h1><p>{copy.description}</p></header>
       <div className="blog-grid">
         {articles.map((article) => <article className="blog-card" key={article.slug}>
-          <a href={localizedPath(locale, articlePath(article))}>
+          <a href={article.href} hrefLang={languages[article.articleLocale].tag} lang={languages[article.articleLocale].tag} dir={languages[article.articleLocale].dir}>
             <div className="blog-card-image"><img {...(article.cardImage ?? article.image)} alt={article.image.alt} loading="lazy" decoding="async" /></div>
-            <p className="blog-meta">{article.category} <span aria-hidden="true">·</span> <time dateTime={article.publishedAt}>{articleDate(article.publishedAt, language)}</time></p>
+            <p className="blog-meta">{article.category}{article.articleLocale !== locale && " · English"} <span aria-hidden="true">·</span> <time dateTime={article.publishedAt}>{articleDate(article.publishedAt, language)}</time></p>
             <h2>{article.title} <ArrowUpRight size="1.25rem" aria-hidden="true" /></h2>
             <p>{article.description}</p>
           </a>

@@ -2,11 +2,12 @@ import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { bobiiPatents } from "../data/patents";
 import PatentGallery from "./PatentGallery";
 
-export default function BobiiPatents() {
+export default function BobiiPatents({ heading, introduction }: { heading?: string; introduction?: string }) {
   return <section className="inner-container bobii-patents" id="patents" aria-labelledby="bobii-patents-heading">
     <p className="eyebrow">BOBII BALL / PATENTS</p>
-    <h2 id="bobii-patents-heading">Innovation.<br /><span>Protected by patents.</span></h2>
-    <div className="bobii-patents-layout">
+    <h2 id="bobii-patents-heading" lang={heading ? undefined : "en"}>{heading ?? <>Innovation.<br /><span>Protected by patents.</span></>}</h2>
+    {introduction && <p>{introduction}</p>}
+    <div className="bobii-patents-layout" lang="en">
       <PatentGallery patents={bobiiPatents} />
       <div className="bobii-patents-summary">
         <p className="eyebrow">PATENT NUMBERS</p>

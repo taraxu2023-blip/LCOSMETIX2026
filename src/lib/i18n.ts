@@ -13,15 +13,10 @@ export const languages = {
 } as const;
 export type Locale = keyof typeof languages;
 export type TranslatedLocale = Exclude<Locale, "en">;
-export type TranslatedSiteLocale = Exclude<TranslatedLocale, "zh-hant">;
 export const locales = Object.keys(languages) as Locale[];
-export const siteLocales = locales.filter((locale) => locale !== "zh-hant");
 export function isLocale(value: string): value is Locale {
   return Object.hasOwn(languages, value);
 }
 export function localizedPath(locale: Locale, path: string) {
   return locale === "en" ? path : `/${locale}${path === "/" ? "" : path}`;
-}
-export function siteLocaleFor(locale: Locale) {
-  return locale === "zh-hant" ? "zh" : locale;
 }

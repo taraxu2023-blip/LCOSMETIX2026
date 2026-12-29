@@ -7,7 +7,7 @@ const developmentLabels = {
   validated: "Development validated",
 } as const;
 
-export default function ConceptLibrary({ productId }: { productId: string }) {
+export default function ConceptLibrary({ productId, section }: { productId: string; section?: { heading: string; body: string } }) {
   const collections = getPublishedConceptCollections(productId);
   if (collections.length === 0) return null;
   const productCount = collections.reduce((count, collection) => count + collection.productNames.length, 0);
@@ -16,15 +16,16 @@ export default function ConceptLibrary({ productId }: { productId: string }) {
     <div className="inner-split concept-library-intro">
       <div>
         <p className="eyebrow">PRODUCT INNOVATIONS</p>
-        <h2 id="concept-library-heading">A starting point.<br /><span>Made to develop.</span></h2>
+        <h2 id="concept-library-heading" lang={section ? undefined : "en"}>{section?.heading ?? <>A starting point.<br /><span>Made to develop.</span></>}</h2>
       </div>
       <div>
-        <p>{collections.length} collections. {productCount} product concepts. Explore formulation directions across skincare, facial oils, cleansing, hybrid makeup and sun care.</p>
-        <p>Each concept is a starting point for brand-specific development. Formula compatibility, ingredients, claims, samples and manufacturing readiness are confirmed for your project.</p>
+        {section && <p>{section.body}</p>}
+        <p lang="en">{collections.length} collections. {productCount} product concepts. Explore formulation directions across skincare, facial oils, cleansing, hybrid makeup and sun care.</p>
+        <p lang="en">Each concept is a starting point for brand-specific development. Formula compatibility, ingredients, claims, samples and manufacturing readiness are confirmed for your project.</p>
       </div>
     </div>
     <p className="concept-illustration-note">Illustrative container colors. Final formulation and packaging specifications are agreed per project.</p>
-    <div className="concept-collection-grid">
+    <div className="concept-collection-grid" lang="en">
       {collections.map((collection, index) => <article className="concept-collection-card" id={`concept-${collection.id}`} key={collection.id}>
         <div className="concept-card-top">
           <span className="concept-card-index">{String(index + 1).padStart(2, "0")}</span>
@@ -45,7 +46,7 @@ export default function ConceptLibrary({ productId }: { productId: string }) {
         </details>
       </article>)}
     </div>
-    <div className="concept-library-footer">
+    <div className="concept-library-footer" lang="en">
       <p>Choose a collection in the inquiry form and tell us your target market, preferred format and estimated volume.</p>
       <a className="text-link" href="#inquiry">Discuss a product concept <ArrowUpRight size="1.1875rem" /></a>
     </div>

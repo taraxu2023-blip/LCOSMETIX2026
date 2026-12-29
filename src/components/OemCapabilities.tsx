@@ -14,12 +14,12 @@ function ProductionPhoto({
   </figure>;
 }
 
-export default function OemCapabilities() {
+export default function OemCapabilities({ collaboration, manufacturing }: { collaboration?: { heading: string; body: string }; manufacturing?: { heading: string; body: string } }) {
   return <>
     <section className="inner-container oem-section" id="collaboration" aria-labelledby="oem-collaboration-heading">
       <p className="eyebrow">TWO WAYS TO WORK TOGETHER</p>
-      <div className="inner-split oem-section-lead"><h2 id="oem-collaboration-heading">Your starting point.<br /><span>A route of its own.</span></h2><div><p>Bring an established formula or an idea for something new. We define the development scope around your brand, target market and project stage.</p></div></div>
-      <div className="oem-collaboration-grid">{oemCollaboration.map((route) => <article key={route.name}>
+      <div className="inner-split oem-section-lead"><h2 id="oem-collaboration-heading">{collaboration?.heading ?? <>Your starting point.<br /><span>A route of its own.</span></>}</h2><div><p>{collaboration?.body ?? "Bring an established formula or an idea for something new. We define the development scope around your brand, target market and project stage."}</p></div></div>
+      <div className="oem-collaboration-grid" lang="en">{oemCollaboration.map((route) => <article key={route.name}>
         <p className="eyebrow">{route.name}</p><h3>{route.title}</h3><p>{route.description}</p>
         <ul>{route.scope.map((item) => <li key={item}>{item}</li>)}</ul>
         <a className="text-link" href="#inquiry">Discuss your {route.name} project <ArrowUpRight size="1.125rem" /></a>
@@ -28,15 +28,16 @@ export default function OemCapabilities() {
 
     <section className="inner-container oem-section" id="manufacturing" aria-labelledby="oem-manufacturing-heading">
       <p className="eyebrow">MANUFACTURING / SINGLE-DOSE EXPERTISE</p>
-      <h2 className="oem-section-lead" id="oem-manufacturing-heading">Beyond the concept.<br /><span>Into production.</span></h2>
+      <h2 className="oem-section-lead" id="oem-manufacturing-heading">{manufacturing?.heading ?? <>Beyond the concept.<br /><span>Into production.</span></>}</h2>
       <div className="inner-split oem-manufacturing-layout">
         <ProductionPhoto photo={oemMedia.factory} sizes="auto, (max-width: 360px) calc(100vw - 40px), (max-width: 760px) 320px, 420px" />
         <div>
-          <p>BOBII BALL development connects packaging design, formulation innovation and automated filling. The container, formula and production process are developed as one connected system.</p>
-          <p>Our directly operated Guangzhou capabilities work with independent manufacturing partners in Nanjing and Singapore to define the right production route for each project.</p>
+          {manufacturing && <p>{manufacturing.body}</p>}
+          <p lang="en">BOBII BALL development connects packaging design, formulation innovation and automated filling. The container, formula and production process are developed as one connected system.</p>
+          <p lang="en">Our directly operated Guangzhou capabilities work with independent manufacturing partners in Nanjing and Singapore to define the right production route for each project.</p>
         </div>
       </div>
-      <article className="oem-certificates-panel" aria-labelledby="oem-certificates-heading">
+      <article className="oem-certificates-panel" lang="en" aria-labelledby="oem-certificates-heading">
         <div>
           <p className="eyebrow">CERTIFICATES</p>
           <h3 id="oem-certificates-heading">Quality references</h3>
@@ -48,12 +49,12 @@ export default function OemCapabilities() {
           </figure>)}
         </div>
       </article>
-      <div className="oem-capability-roles">
+      <div className="oem-capability-roles" lang="en">
         {oemCapabilityRoles.map((role) => <article key={role.title}><p className="eyebrow">{role.location}</p><h3>{role.title}</h3><p>{role.description}</p></article>)}
       </div>
     </section>
 
-    <section className="inner-container oem-section" id="quality" aria-labelledby="oem-quality-heading">
+    <section className="inner-container oem-section" id="quality" lang="en" aria-labelledby="oem-quality-heading">
       <div className="inner-split oem-quality-layout">
         <div>
           <p className="eyebrow">PROJECT EVALUATION / QUALITY COORDINATION</p>

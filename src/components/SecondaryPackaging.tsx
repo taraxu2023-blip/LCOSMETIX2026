@@ -1,13 +1,13 @@
 import { secondaryPackaging } from "../data/secondary-packaging";
 
-export default function SecondaryPackaging() {
+export default function SecondaryPackaging({ labels, section, quote }: { labels?: string[]; section?: { heading: string; body: string }; quote?: string }) {
   return <section className="inner-container secondary-packaging" id="secondary-packaging" aria-labelledby="secondary-packaging-heading">
     <header className="packaging-heading">
-      <div><p className="eyebrow">SECONDARY PACKAGING / {secondaryPackaging.length} DIRECTIONS</p><h2 id="secondary-packaging-heading">Beyond the capsule.<br /><span>Designed for your brand.</span></h2></div>
-      <p>Explore {secondaryPackaging.length} outer-packaging formats for single-dose beauty.</p>
+      <div><p className="eyebrow">SECONDARY PACKAGING / {secondaryPackaging.length} DIRECTIONS</p><h2 id="secondary-packaging-heading" lang={section ? undefined : "en"}>{section?.heading ?? <>Beyond the capsule.<br /><span>Designed for your brand.</span></>}</h2></div>
+      <p lang={section ? undefined : "en"}>{section?.body ?? ("Explore " + secondaryPackaging.length + " outer-packaging formats for single-dose beauty.")}</p>
     </header>
-    <PackagingGrid />
-    <div className="packaging-project"><a className="text-link" href="#inquiry">Discuss your packaging <span aria-hidden="true">↗</span></a></div>
+    <PackagingGrid labels={labels} />
+    <div className="packaging-project"><a className="text-link" href="#inquiry">{quote ?? "Discuss your packaging"} <span aria-hidden="true">↗</span></a></div>
   </section>;
 }
 

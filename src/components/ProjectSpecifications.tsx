@@ -8,7 +8,7 @@ export default function ProjectSpecifications({ product }: { product: Pick<Produ
     ["Minimum order", specifications.moq === null ? "Request a quotation" : `${specifications.moq}`],
     ["Lead time", specifications.leadTimeDays === null ? "Confirm with our team" : `${specifications.leadTimeDays} days`],
   ];
-  return <section className="inner-container product-specifications" id="project-specifications" aria-labelledby="project-specifications-heading">
+  return <section className="inner-container product-specifications" id="project-specifications" lang="en" aria-labelledby="project-specifications-heading">
     <p className="eyebrow">PROJECT SPECIFICATIONS</p>
     <div className="inner-split">
       <h2 id="project-specifications-heading">Defined together.<br /><span>Made for your formula.</span></h2>

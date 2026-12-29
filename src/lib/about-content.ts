@@ -2,7 +2,7 @@ import { aboutMedia } from "../data/about-media";
 import { aboutProfile } from "../data/about-profile";
 import { companyMilestones } from "../data/company-milestones";
 import { company } from "../data/company";
-import type { Locale, TranslatedSiteLocale } from "./i18n";
+import type { Locale, TranslatedLocale } from "./i18n";
 import fr from "../../locales/about/fr.json";
 import es from "../../locales/about/es.json";
 import ja from "../../locales/about/ja.json";
@@ -11,6 +11,7 @@ import ru from "../../locales/about/ru.json";
 import ar from "../../locales/about/ar.json";
 import ms from "../../locales/about/ms.json";
 import zh from "../../locales/about/zh.json";
+import zhHant from "../../locales/about/zh-hant.json";
 import ko from "../../locales/about/ko.json";
 
 const englishAbout = {
@@ -120,8 +121,8 @@ type LocalizedText<T> = T extends string ? string
 type AboutCopy = LocalizedText<typeof englishAbout>;
 export type AboutMapCopy = AboutCopy["map"];
 
-const aboutTranslations: Record<TranslatedSiteLocale, AboutCopy> = { fr, es, ja, de, ru, ar, ms, zh, ko };
+const aboutTranslations: Record<TranslatedLocale, AboutCopy> = { fr, es, ja, de, ru, ar, ms, zh, "zh-hant": zhHant, ko };
 
-export function aboutCopy(locale: Exclude<Locale, "zh-hant">): AboutCopy {
+export function aboutCopy(locale: Locale): AboutCopy {
   return locale === "en" ? englishAbout : aboutTranslations[locale];
 }

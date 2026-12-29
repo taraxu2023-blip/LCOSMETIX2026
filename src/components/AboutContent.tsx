@@ -11,7 +11,7 @@ import "../app/(english)/about/about-content.css";
 import "../app/(english)/about/about-editorial.css";
 import "../app/company-map.css";
 
-export default function AboutContent({ locale, oemLabel }: { locale: Exclude<Locale, "zh-hant">; oemLabel: string }) {
+export default function AboutContent({ locale, oemLabel }: { locale: Locale; oemLabel: string }) {
   const copy = aboutCopy(locale);
   const language = languages[locale].tag;
   const product = getPublishedProducts()[0];
@@ -139,7 +139,7 @@ export default function AboutContent({ locale, oemLabel }: { locale: Exclude<Loc
       <p className="eyebrow">{copy.approach.label}</p>
       <div className="inner-split">
         <h2 id="about-approach-heading">{copy.approach.title[0]}<br /><span>{copy.approach.title[1]}</span></h2>
-        <div><p>{copy.approach.intro}</p><a className="text-link" href={oemPath + (locale === "en" ? "#approach" : "#development-process")}>{copy.approach.link} <ArrowUpRight size="1.1875rem" /></a></div>
+        <div><p>{copy.approach.intro}</p><a className="text-link" href={oemPath + "#approach"}>{copy.approach.link} <ArrowUpRight size="1.1875rem" /></a></div>
       </div>
     </section>
 

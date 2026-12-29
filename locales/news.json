@@ -1,0 +1,212 @@
+{
+  "zh": {
+    "eyebrow": "L COSMETIX 动态",
+    "heading": "最新动态",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "网站更新",
+        "title": "探索我们的单剂量技术中心",
+        "summary": "技术页面汇集五层结构、材料原理、配方相容性和样品申请。"
+      },
+      "bobii-ball-format": {
+        "category": "产品新闻",
+        "title": "推出 BOBII BALL 单剂量包装",
+        "summary": "BOBII BALL 于 2026 年推出，将容器设计、配方开发和单剂量灌装结合起来。"
+      },
+      "formulation-collections": {
+        "category": "产品创新",
+        "title": "{collections} 个系列，{concepts} 个开发构想",
+        "summary": "探索护肤、面部精油、清洁、混合彩妆和防晒产品的开发方向。"
+      }
+    }
+  },
+  "zh-hant": {
+    "eyebrow": "L COSMETIX 動態",
+    "heading": "最新動態",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "網站更新",
+        "title": "探索我們的單次用量技術中心",
+        "summary": "技術頁面彙整五層結構、材料原理、配方相容性和樣品申請。"
+      },
+      "bobii-ball-format": {
+        "category": "產品新聞",
+        "title": "推出 BOBII BALL 單次用量包裝",
+        "summary": "BOBII BALL 於 2026 年推出，結合容器設計、配方開發與單次用量充填。"
+      },
+      "formulation-collections": {
+        "category": "產品創新",
+        "title": "{collections} 個系列，{concepts} 個開發構想",
+        "summary": "探索保養、臉部精華油、清潔、混合彩妝與防曬產品的開發方向。"
+      }
+    }
+  },
+  "fr": {
+    "eyebrow": "Actualités L COSMETIX",
+    "heading": "Dernières actualités",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "Mise à jour du site",
+        "title": "Découvrez notre espace technique unidose",
+        "summary": "Retrouvez les cinq couches, les matériaux, la compatibilité des formules et les demandes d’échantillons."
+      },
+      "bobii-ball-format": {
+        "category": "Actualité produit",
+        "title": "Lancement du format unidose BOBII BALL",
+        "summary": "Lancé en 2026, BOBII BALL réunit la conception du contenant, le développement de formules et le remplissage unidose."
+      },
+      "formulation-collections": {
+        "category": "Innovations produits",
+        "title": "{collections} collections et {concepts} concepts de développement",
+        "summary": "Des pistes de développement pour les soins, les huiles pour le visage, le nettoyage, le maquillage hybride et la protection solaire."
+      }
+    }
+  },
+  "es": {
+    "eyebrow": "Noticias de L COSMETIX",
+    "heading": "Últimas noticias",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "Actualización del sitio",
+        "title": "Conoce nuestro espacio de tecnología monodosis",
+        "summary": "Consulta la estructura de cinco capas, los materiales, la compatibilidad de fórmulas y las solicitudes de muestras."
+      },
+      "bobii-ball-format": {
+        "category": "Noticias de producto",
+        "title": "Presentamos el formato monodosis BOBII BALL",
+        "summary": "Presentado en 2026, BOBII BALL integra diseño del envase, formulación y llenado monodosis."
+      },
+      "formulation-collections": {
+        "category": "Innovación de productos",
+        "title": "{collections} colecciones y {concepts} conceptos de desarrollo",
+        "summary": "Descubre ideas para cuidado facial, aceites faciales, limpieza, maquillaje híbrido y protección solar."
+      }
+    }
+  },
+  "ja": {
+    "eyebrow": "L COSMETIXから",
+    "heading": "最新情報",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "サイト更新",
+        "title": "単回使用技術の詳細ページ",
+        "summary": "5層構造、材料の特性、処方の適合性、サンプルのお申し込みをご案内します。"
+      },
+      "bobii-ball-format": {
+        "category": "製品ニュース",
+        "title": "BOBII BALL単回使用容器のご紹介",
+        "summary": "2026年に発表したBOBII BALLは、容器設計、処方開発、単回使用容器への充填をつなぎます。"
+      },
+      "formulation-collections": {
+        "category": "製品イノベーション",
+        "title": "{collections}シリーズ、{concepts}の開発コンセプト",
+        "summary": "スキンケア、フェイスオイル、洗浄、ハイブリッドメイク、UVケアの開発方向をご覧ください。"
+      }
+    }
+  },
+  "de": {
+    "eyebrow": "Von L COSMETIX",
+    "heading": "Aktuelles",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "Website-Update",
+        "title": "Unsere Technikseite für Einzeldosen",
+        "summary": "Die Technikseite bündelt Informationen zum Fünfschichtaufbau, zu Materialien, Rezepturverträglichkeit und Musteranfragen."
+      },
+      "bobii-ball-format": {
+        "category": "Produktnachrichten",
+        "title": "Das Einzeldosenformat BOBII BALL",
+        "summary": "BOBII BALL wurde 2026 vorgestellt und verbindet Behälterdesign, Rezepturentwicklung und Einzeldosenabfüllung."
+      },
+      "formulation-collections": {
+        "category": "Produktinnovationen",
+        "title": "{collections} Kollektionen mit {concepts} Entwicklungskonzepten",
+        "summary": "Entwicklungsansätze für Hautpflege, Gesichtsöle, Reinigung, Hybrid-Make-up und Sonnenschutz."
+      }
+    }
+  },
+  "ru": {
+    "eyebrow": "Новости L COSMETIX",
+    "heading": "Последние новости",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "Обновление сайта",
+        "title": "Раздел об однодозовой технологии",
+        "summary": "Информация о пяти слоях, материалах, совместимости с рецептурами и запросах образцов собрана на одной странице."
+      },
+      "bobii-ball-format": {
+        "category": "Новости продукта",
+        "title": "Однодозовый формат BOBII BALL",
+        "summary": "Представленный в 2026 году BOBII BALL объединяет дизайн контейнера, разработку рецептуры и однодозовое фасование."
+      },
+      "formulation-collections": {
+        "category": "Инновации",
+        "title": "Коллекции: {collections}. Концепции разработки: {concepts}.",
+        "summary": "Направления разработки для ухода за кожей, масел для лица, очищения, гибридного макияжа и солнцезащиты."
+      }
+    }
+  },
+  "ar": {
+    "eyebrow": "من L COSMETIX",
+    "heading": "آخر الأخبار",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "تحديث الموقع",
+        "title": "تعرّف على مركز تقنية الجرعة الأحادية",
+        "summary": "تجمع صفحة التقنية هيكل الطبقات الخمس والمواد وتوافق الصيغ وطلبات العينات."
+      },
+      "bobii-ball-format": {
+        "category": "أخبار المنتجات",
+        "title": "تقديم عبوة BOBII BALL أحادية الجرعة",
+        "summary": "أُطلق BOBII BALL عام 2026 ليجمع تصميم العبوة وتطوير الصيغة والتعبئة أحادية الجرعة."
+      },
+      "formulation-collections": {
+        "category": "ابتكار المنتجات",
+        "title": "{collections} مجموعة و{concepts} فكرة تطوير",
+        "summary": "استكشف اتجاهات تطوير العناية بالبشرة وزيوت الوجه والتنظيف والمكياج الهجين والوقاية من الشمس."
+      }
+    }
+  },
+  "ms": {
+    "eyebrow": "Daripada L COSMETIX",
+    "heading": "Berita terkini",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "Kemas kini laman",
+        "title": "Terokai pusat teknologi dos tunggal kami",
+        "summary": "Halaman teknologi menghimpunkan struktur lima lapisan, prinsip bahan, keserasian formulasi dan permintaan sampel."
+      },
+      "bobii-ball-format": {
+        "category": "Berita produk",
+        "title": "Memperkenalkan format dos tunggal BOBII BALL",
+        "summary": "Dilancarkan pada 2026, BOBII BALL menyatukan reka bentuk bekas, pembangunan formulasi dan pengisian dos tunggal."
+      },
+      "formulation-collections": {
+        "category": "Inovasi produk",
+        "title": "{collections} koleksi dan {concepts} konsep pembangunan",
+        "summary": "Terokai arah pembangunan untuk penjagaan kulit, minyak muka, pembersihan, solekan hibrid dan perlindungan matahari."
+      }
+    }
+  },
+  "ko": {
+    "eyebrow": "L COSMETIX 소식",
+    "heading": "최신 소식",
+    "articles": {
+      "single-dose-technology-hub": {
+        "category": "웹사이트 업데이트",
+        "title": "1회분 기술 페이지 살펴보기",
+        "summary": "5층 구조, 소재 원리, 제형 적합성, 샘플 요청을 한 페이지에서 확인합니다."
+      },
+      "bobii-ball-format": {
+        "category": "제품 소식",
+        "title": "BOBII BALL 1회분 용기 소개",
+        "summary": "2026년 선보인 BOBII BALL은 용기 디자인, 제형 개발, 1회분 충전을 연결합니다."
+      },
+      "formulation-collections": {
+        "category": "제품 혁신",
+        "title": "{collections}개 컬렉션과 {concepts}개 개발 콘셉트",
+        "summary": "스킨케어, 페이셜 오일, 클렌징, 하이브리드 메이크업 및 자외선 차단 제품의 개발 방향입니다."
+      }
+    }
+  }
+}
