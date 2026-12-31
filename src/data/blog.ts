@@ -1,3 +1,4 @@
+import { sampleCardAndKitArticles } from "./blog-2026-12-31";
 import { launchAndDesignArticles } from "./blog-2026-12-29";
 import { bobiiDevelopmentArticles } from "./blog-2026-12-26";
 import { decemberArticles } from "./blog-2026-12-25";
@@ -36,6 +37,7 @@ export const blogPath = "/blog";
 export const articlePath = (article: Pick<BlogArticle, "slug">) => `${blogPath}/${article.slug}`;
 
 export const blogArticles: BlogArticle[] = [
+  ...sampleCardAndKitArticles,
   ...launchAndDesignArticles,
   ...bobiiDevelopmentArticles,
   ...decemberArticles,
@@ -192,6 +194,16 @@ export const blogArticles: BlogArticle[] = [
 
 
 export const relatedBlogSlugs: Readonly<Record<string, readonly string[]>> = {
+  "single-dose-skincare-sample-card-design": [
+    "single-dose-skincare-packaging-serum-launch-formats",
+    "twist-open-cosmetic-capsule-dispensing-test",
+    "single-dose-cosmetic-kit-insert-testing",
+  ],
+  "single-dose-cosmetic-kit-insert-testing": [
+    "single-dose-skincare-regimen-kit-design",
+    "secondary-packaging-single-dose-cosmetics",
+    "single-dose-skincare-sample-card-design",
+  ],
   "single-dose-skincare-packaging-serum-launch-formats": [
     "single-dose-serum-packaging",
     "cosmetic-sample-packaging-buyers-guide",
@@ -210,7 +222,7 @@ export const relatedBlogSlugs: Readonly<Record<string, readonly string[]>> = {
   "single-dose-skincare-regimen-kit-design": [
     "single-dose-skincare-packaging-serum-launch-formats",
     "secondary-packaging-single-dose-cosmetics",
-    "cosmetic-sample-packaging-buyers-guide",
+    "single-dose-cosmetic-kit-insert-testing",
   ],
   "single-dose-cosmetic-oem-odm-contract-filling": [
     "cosmetic-packaging-rfq-moq-tooling-checklist",
@@ -248,7 +260,7 @@ export const relatedBlogSlugs: Readonly<Record<string, readonly string[]>> = {
     "single-dose-cosmetic-oem-odm-contract-filling",
   ],
   "cosmetic-sample-packaging-buyers-guide": [
-    "single-dose-skincare-packaging-serum-launch-formats",
+    "single-dose-skincare-sample-card-design",
     "secondary-packaging-single-dose-cosmetics",
     "fragrance-sample-packaging-spray-vial-single-dose",
   ],

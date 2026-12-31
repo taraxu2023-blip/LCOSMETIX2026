@@ -1,4 +1,157 @@
 {
+  "single-dose-skincare-sample-card-design": {
+    "title": "Carte échantillon de soin unidose : fixer la capsule et faciliter son retrait",
+    "description": "Pour une distribution en magasin ou un envoi avec une commande, comparez les calages, les volets détachables et les cartes pliantes. Testez le retrait et la lisibilité du mode d’emploi.",
+    "category": "Échantillonnage cosmétique",
+    "alt": "Carte pliante avec pied, trou de suspension et capsules unidoses",
+    "action": "Lire le guide d’achat des emballages pour échantillons cosmétiques",
+    "imageCaption": "Exemple de carte à suspendre ou à poser sur un comptoir. Vérifiez le trou, le pied et l’espace pour les doigts.",
+    "bodyInquiryCopy": {
+      "note": "Vous hésitez entre deux cartes ? Communiquez les dimensions de la capsule, le nombre de doses par carte et le canal prévu pour définir les essais du premier prototype.",
+      "label": "Demander une maquette de carte"
+    },
+    "sections": [
+      {
+        "heading": "Suivre les trois premiers gestes de la personne qui reçoit la carte",
+        "paragraphs": [
+          "En boutique, une conseillère peut montrer comment retirer l’échantillon. Dans un colis, la carte doit se suffire à elle-même. Testez les deux situations avec le même échantillon BOBII BALL. La personne reconnaît-elle le produit ? Arrive-t-elle à détacher une dose et à retrouver les instructions ensuite ? Essayez ces trois gestes sur une maquette en blanc avant de valider la structure et la mise en page.",
+          "La carte maintient et présente un contenant scellé individuellement. Éloignez si possible les points de fixation de l’embout à tourner et de la zone de scellage. Laissez les doigts saisir le corps de la capsule et testez le maintien avec un échantillon rempli représentatif."
+        ]
+      },
+      {
+        "heading": "Choisir la fixation en fonction du canal de distribution",
+        "table": {
+          "columns": [
+            "Structure",
+            "Premier usage à tester",
+            "Questions à poser sur le prototype"
+          ],
+          "rows": [
+            [
+              "Carte avec logement ou clip",
+              "Distribution au comptoir, avec la capsule bien en vue.",
+              "Peut-on saisir le corps de la capsule du côté prévu ? Le clip comprime-t-il l’embout ?"
+            ],
+            [
+              "Carte prédécoupée en volets individuels",
+              "Remise de plusieurs échantillons à emporter un par un.",
+              "Le retrait d’un volet déloge-t-il les capsules voisines ? Le volet détaché conserve-t-il le nom du produit et les instructions utiles ?"
+            ],
+            [
+              "Carte pliante avec pied",
+              "Présentation sur un comptoir ou insertion dans un colis.",
+              "La carte reste-t-elle stable une fois dépliée ? Une fois repliée, appuie-t-elle sur les capsules ?"
+            ]
+          ]
+        },
+        "figures": [
+          {
+            "src": "/assets/blog/bobii-ball-detachable-sample-panel.webp",
+            "width": 1160,
+            "height": 820,
+            "alt": "Capsules sur une carte fleurie et emplacement détaché avec sa capsule",
+            "caption": "Exemple de volet détachable. Après le premier retrait, on doit pouvoir identifier les doses restantes et retrouver le mode d’emploi."
+          }
+        ]
+      },
+      {
+        "heading": "Faire trois essais sur une maquette en blanc",
+        "points": [
+          "Confiez-la à une personne qui découvre la carte. Notez où elle pose les doigts, si elle demande de l’aide et si elle essaie de tourner l’embout avant de sortir la capsule.",
+          "Après le premier retrait, redressez ou repliez la carte. Vérifiez la tenue des autres doses, l’état des bords et les instructions qui auraient pu partir avec la découpe.",
+          "Reproduisez la distribution réelle. Utilisez le comptoir ou le crochet prévu, ou placez la carte dans un colis avec la commande. Relevez les déformations, les déplacements et les difficultés de remontage."
+        ]
+      },
+      {
+        "heading": "Préciser le geste de retrait dans la demande de maquette",
+        "paragraphs": [
+          "Indiquez les dimensions du contenant rempli, le nombre de capsules par carte, le canal de distribution et la quantité prévue. Montrez où détacher la dose et quelles informations doivent rester avec elle. Faites valider le sens du retrait et la mise en page sur la même maquette par les équipes de marque et d’achats avant l’essai imprimé."
+        ]
+      }
+    ]
+  },
+  "single-dose-cosmetic-kit-insert-testing": {
+    "title": "Coffrets cosmétiques unidoses : cinq contrôles avant de valider le calage",
+    "description": "Testez un coffret rempli pour vérifier l’ajustement des capsules, leur retrait, la tenue après usage partiel, le jeu sous le couvercle et l’état à la livraison.",
+    "category": "Prototypage des coffrets unidoses",
+    "alt": "Coffret L COSMETIX ouvert avec plusieurs rangées de capsules et une barrette amovible",
+    "action": "Consulter la liste de contrôle pour demander un devis d’emballage cosmétique",
+    "imageCaption": "Exemple d’agencement. Testez séparément le retrait de la barrette du coffret et celui d’une capsule de la barrette.",
+    "bodyInquiryCopy": {
+      "note": "Vous avez un croquis ? Précisez le nombre de doses, la quantité prévue et le mode d’expédition. Nous pourrons discuter d’un calage seul ou d’une première maquette complète.",
+      "label": "Décrire le calage à tester"
+    },
+    "sections": [
+      {
+        "heading": "Commencer par des capsules remplies et un coffret complet",
+        "paragraphs": [
+          "Le plan indique la place de chaque dose. La maquette montée permet de vérifier la mise en boîte et l’utilisation. Assemblez un coffret avec une boîte, un calage, une notice et des capsules remplies représentatifs de la série. Relevez la hauteur, la largeur et l’orientation des embouts. Demandez les tolérances au fournisseur et, si possible, testez des capsules proches des deux limites.",
+          "Déterminez si l’utilisateur prend une dose directement dans la boîte ou retire une barrette avant de libérer une capsule. Dans le second cas, évaluez les deux gestes séparément."
+        ]
+      },
+      {
+        "heading": "Consigner les résultats des cinq contrôles",
+        "table": {
+          "columns": [
+            "Point à vérifier",
+            "Essai",
+            "Observations à noter"
+          ],
+          "rows": [
+            [
+              "Ajustement et tolérances",
+              "Placez des capsules remplies de tailles représentatives dans chaque type de logement, dans le sens prévu.",
+              "Effort d’insertion, pression sur l’embout et risque de montage à l’envers."
+            ],
+            [
+              "Prise en main",
+              "Demandez à une personne extérieure à la conception de sortir une capsule du bord puis du milieu.",
+              "Place pour les doigts, soulèvement de la barrette ou déplacement des unités voisines."
+            ],
+            [
+              "Maintien après usage partiel",
+              "Enlevez la première dose puis quelques unités d’une rangée. Ouvrez, refermez et manipulez le coffret normalement.",
+              "Déplacements, inclinaison, chocs entre capsules et correspondance entre les repères et les doses."
+            ],
+            [
+              "Fermeture et jeu",
+              "Ajoutez la notice prévue, fermez la boîte dans le sens d’usage et rouvrez-la.",
+              "Couvercle bombé ou marques de pression sur la notice, le couvercle ou le calage."
+            ],
+            [
+              "État après transport",
+              "Préparez un colis représentatif du canal de vente et ouvrez-le après l’essai de transport convenu.",
+              "Déformation de la boîte, déplacement du calage et signes de fuite. Précisez les emplacements et les quantités touchés."
+            ]
+          ]
+        },
+        "figures": [
+          {
+            "src": "/assets/blog/bobii-ball-kit-carton-and-capsules.webp",
+            "width": 1160,
+            "height": 820,
+            "alt": "Boîte L COSMETIX, calage intérieur et capsules jaunes",
+            "caption": "Évaluez ensemble la boîte et le calage. Contrôlez l’espace entre le couvercle fermé et les embouts à tourner."
+          }
+        ]
+      },
+      {
+        "heading": "Définir une modification que l’on peut tester à nouveau",
+        "paragraphs": [
+          "Si la capsule du bord sort facilement mais que celle du milieu entraîne toute la barrette, observez le passage des doigts et les zones de contact avec le logement. Vous pourrez alors choisir entre une encoche, un autre point de maintien ou une nouvelle orientation. Répétez le geste avec des échantillons équivalents pour comparer les résultats.",
+          "Conservez comme référence le calage, la notice, la boîte et la spécification des capsules validés ensemble. Pour comparer les devis sur la même base, précisez qui prend en charge la boîte, le calage, l’assemblage et les essais de transport."
+        ]
+      },
+      {
+        "heading": "Résumer la demande de prototype sur une page",
+        "points": [
+          "Nombre de doses par coffret, répartition par rangée et orientation des embouts.",
+          "Ordre d’utilisation et mode de retrait, à l’unité, par barrette ou avec tout le plateau.",
+          "Nombre de coffrets prévu, circuits de vente et d’expédition, conditions d’emballage à reproduire dès le premier essai."
+        ]
+      }
+    ]
+  },
   "single-dose-skincare-packaging-serum-launch-formats": {
     "title": "Emballage unidose : trois façons de lancer le même sérum",
     "description": "Comparez l’échantillon d’une dose, le coffret découverte de trois doses et le coffret de sept doses. Calculez les quantités du premier lot.",

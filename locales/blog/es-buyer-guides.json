@@ -1,4 +1,157 @@
 {
+  "single-dose-skincare-sample-card-design": {
+    "title": "Tarjetas de muestras de cuidado facial en monodosis: cómo sujetar y extraer la cápsula",
+    "description": "Compara alojamientos, secciones separables y tarjetas plegables para tienda y comercio electrónico. Comprueba que sea fácil extraer la dosis y consultar las instrucciones.",
+    "category": "Muestras de cosmética",
+    "alt": "Tarjeta plegable con pie, orificio para colgar y cápsulas monodosis",
+    "action": "Leer la guía de compra de envases para muestras cosméticas",
+    "imageCaption": "Ejemplo de tarjeta para colgar o colocar en el mostrador. Comprueba el orificio, el soporte trasero y el espacio para los dedos.",
+    "bodyInquiryCopy": {
+      "note": "¿Quieres comparar dos tarjetas? Indícanos las dimensiones de la cápsula, el número de dosis por tarjeta y el canal para definir las pruebas del primer prototipo.",
+      "label": "Solicitar muestras de tarjetas"
+    },
+    "sections": [
+      {
+        "heading": "Observa los tres primeros pasos del cliente",
+        "paragraphs": [
+          "En una tienda, el personal puede explicar cómo sacar una muestra. En un pedido en línea, la tarjeta suele tener que explicarlo por sí sola. Prueba ambas situaciones con la misma muestra BOBII BALL. ¿Puede el cliente identificar el producto, retirar una dosis y encontrar después las instrucciones? Ensaya los tres pasos con una maqueta sin imprimir antes de aprobar la estructura y la distribución del texto.",
+          "La tarjeta presenta y sujeta un envase sellado individualmente. Procura alejar las sujeciones del extremo de apertura por torsión y de la zona de sellado. Deja espacio para agarrar el cuerpo de la cápsula y prueba el soporte con una muestra llena representativa."
+        ]
+      },
+      {
+        "heading": "Elige la sujeción según el canal de distribución",
+        "table": {
+          "columns": [
+            "Estructura",
+            "Dónde probarla",
+            "Qué comprobar en la maqueta"
+          ],
+          "rows": [
+            [
+              "Tarjeta con alojamiento o clip",
+              "Entrega en mostrador con la cápsula a la vista.",
+              "¿Se puede agarrar el cuerpo por el lado previsto? ¿Presiona el clip el extremo de apertura?"
+            ],
+            [
+              "Tarjeta con secciones precortadas",
+              "Entrega de varias dosis para llevarlas de una en una.",
+              "¿Al separar una sección se aflojan las cápsulas contiguas? ¿La parte separada conserva la identificación y las instrucciones necesarias?"
+            ],
+            [
+              "Tarjeta plegable con pie",
+              "Exposición en mostrador o inclusión en un pedido en línea.",
+              "¿Se mantiene en pie? ¿Al plegarla se ejerce presión sobre las cápsulas?"
+            ]
+          ]
+        },
+        "figures": [
+          {
+            "src": "/assets/blog/bobii-ball-detachable-sample-panel.webp",
+            "width": 1160,
+            "height": 820,
+            "alt": "Tarjeta floral con una fila de cápsulas y una sección individual separada",
+            "caption": "Ejemplo de sección separable. Tras retirar la primera, las demás dosis y las indicaciones de uso deben poder identificarse con facilidad."
+          }
+        ]
+      },
+      {
+        "heading": "Haz tres pruebas con una maqueta sin imprimir",
+        "points": [
+          "Entrégala a alguien que no conozca el diseño. Observa por dónde empieza, si necesita indicaciones o si intenta girar la punta antes de sacar la cápsula.",
+          "Tras retirar la primera dosis, vuelve a colocar la tarjeta de pie o a plegarla. Comprueba si se aflojan otras dosis, se dañan los bordes o se pierde parte de las instrucciones al rasgarla.",
+          "Reproduce la entrega real. Coloca la tarjeta de tienda en su mostrador o gancho. Embala la versión de comercio electrónico con los artículos del pedido. Anota deformaciones, desplazamientos y dificultades para volver a montarla."
+        ]
+      },
+      {
+        "heading": "Explica cómo retirar la dosis en la solicitud de prototipo",
+        "paragraphs": [
+          "Indica las dimensiones del envase lleno, las cápsulas por tarjeta, el canal y la cantidad prevista. Señala por dónde se debe retirar la dosis y qué información debe acompañarla. Pide a los equipos de marca y compras que validen el sentido de extracción y la distribución gráfica en la misma maqueta antes de imprimir una muestra."
+        ]
+      }
+    ]
+  },
+  "single-dose-cosmetic-kit-insert-testing": {
+    "title": "Bandejas para kits de cosmética monodosis: cinco controles antes de aprobar la muestra",
+    "description": "Evalúa el ajuste de las cápsulas llenas, la extracción, la sujeción tras un uso parcial, el espacio bajo la tapa y el estado del kit al llegar a destino.",
+    "category": "Prototipos de envases monodosis",
+    "alt": "Kit abierto de L COSMETIX con varias filas de cápsulas y una tira extraíble",
+    "action": "Consultar la lista para pedir presupuestos de envases cosméticos",
+    "imageCaption": "Ejemplo de distribución. Comprueba por separado cómo sacar la tira de la caja y cómo retirar una cápsula de la tira.",
+    "bodyInquiryCopy": {
+      "note": "¿Tienes un boceto del kit? Indícanos las dosis por caja, el volumen previsto y el método de envío. Podemos valorar si conviene empezar por la bandeja o por una muestra completa.",
+      "label": "Solicitar un prototipo de bandeja"
+    },
+    "sections": [
+      {
+        "heading": "Empieza con cápsulas llenas y una caja completa",
+        "paragraphs": [
+          "El plano muestra la posición de cada dosis. El prototipo montado permite comprobar el envasado y el uso. Monta un kit con una caja, una bandeja, una tarjeta de instrucciones y cápsulas llenas representativas de la producción. Anota la altura y anchura de las cápsulas y la orientación de la punta. Pide al proveedor las tolerancias y, si es posible, prueba unidades próximas a ambos límites.",
+          "Decide si el cliente sacará una dosis directamente de la caja o retirará una tira antes de extraer una cápsula. Si la tira es extraíble, evalúa ambos movimientos por separado."
+        ]
+      },
+      {
+        "heading": "Registra los resultados de los cinco controles",
+        "table": {
+          "columns": [
+            "Control",
+            "Cómo probarlo",
+            "Qué anotar"
+          ],
+          "rows": [
+            [
+              "Ajuste y tolerancias",
+              "Coloca cápsulas llenas de tamaños representativos en cada tipo de hueco y en la orientación indicada.",
+              "Si hace falta forzarlas, si la pared presiona la punta y si pueden colocarse al revés."
+            ],
+            [
+              "Extracción",
+              "Pide a alguien ajeno al diseño que saque una dosis del borde y otra del centro.",
+              "Espacio para los dedos, levantamiento accidental de la tira o desplazamiento de cápsulas vecinas."
+            ],
+            [
+              "Sujeción tras el uso parcial",
+              "Retira la primera dosis y parte de una fila. Abre, cierra y manipula el kit con normalidad.",
+              "Si las cápsulas restantes se mueven, se inclinan o chocan y si las instrucciones siguen alineadas."
+            ],
+            [
+              "Cierre y holgura",
+              "Incluye la tarjeta de instrucciones prevista, cierra la caja en la posición de uso y vuelve a abrirla.",
+              "Abombamiento de la tapa o marcas de presión en la tarjeta, la tapa o la bandeja."
+            ],
+            [
+              "Estado tras el envío",
+              "Prepara un envío representativo del canal de venta y ábrelo tras la prueba de transporte acordada.",
+              "Deformaciones de la caja, desplazamiento de la bandeja e indicios de fugas. Registra la posición y la cantidad de unidades afectadas."
+            ]
+          ]
+        },
+        "figures": [
+          {
+            "src": "/assets/blog/bobii-ball-kit-carton-and-capsules.webp",
+            "width": 1160,
+            "height": 820,
+            "alt": "Caja de L COSMETIX con bandeja interior y cápsulas amarillas",
+            "caption": "Evalúa la bandeja junto con la caja. Comprueba el espacio entre la tapa cerrada y las puntas de apertura por torsión."
+          }
+        ]
+      },
+      {
+        "heading": "Define un cambio que puedas volver a probar",
+        "paragraphs": [
+          "Imagina que la cápsula del borde sale sin problemas, pero la central levanta toda la tira. Comprueba el acceso de los dedos y las zonas de contacto. Valora si conviene añadir una muesca, mover una sujeción o cambiar la orientación de la tira. Repite el mismo movimiento con muestras equivalentes para comparar el resultado.",
+          "Guarda juntos la bandeja, las instrucciones, la caja y la especificación de las cápsulas aprobadas. Al solicitar presupuestos, define quién se ocupa de la caja, la bandeja, el montaje y las pruebas de transporte. Pide a todos los proveedores el precio de la misma configuración."
+        ]
+      },
+      {
+        "heading": "Resume la solicitud de prototipo en una página",
+        "points": [
+          "Dosis por caja, distribución por filas y orientación de las puntas.",
+          "Orden de uso y forma de extracción, por cápsula, por tira o por bandeja completa.",
+          "Cantidad prevista de kits, canales de venta y envío, y condiciones que debe reproducir la primera muestra montada."
+        ]
+      }
+    ]
+  },
   "single-dose-skincare-packaging-serum-launch-formats": {
     "title": "Envases monodosis para el cuidado de la piel: tres formas de lanzar un mismo sérum",
     "description": "Compara la muestra de una dosis, el estuche de prueba de tres dosis y el set de siete dosis. Calcula cuántos envases preparar para el primer lote.",

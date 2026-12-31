@@ -23,6 +23,8 @@ import zhBobiiDevelopment from "../../locales/blog/zh-2026-12-26.json";
 import traditionalBobiiDevelopment from "../../locales/blog/zh-hant-2026-12-26.json";
 import zhLaunchAndDesign from "../../locales/blog/zh-2026-12-29.json";
 import traditionalLaunchAndDesign from "../../locales/blog/zh-hant-2026-12-29.json";
+import zhSampleCardsAndKits from "../../locales/blog/zh-2026-12-31.json";
+import traditionalSampleCardsAndKits from "../../locales/blog/zh-hant-2026-12-31.json";
 import ko from "../../locales/blog/ko.json";
 import koBuyerGuides from "../../locales/blog/ko-buyer-guides.json";
 import inquiryCopy from "../../locales/blog/inquiry-cta.json";
@@ -57,8 +59,8 @@ const localizedBlog: Record<TranslatedLocale, typeof englishBlog & { articles: R
   ru: { ...ru, articles: { ...ru.articles, ...ruBuyerGuides } },
   ar: { ...ar, articles: { ...ar.articles, ...arBuyerGuides } },
   ms: { ...ms, articles: { ...ms.articles, ...msBuyerGuides } },
-  zh: { ...zh, articles: { ...zh.articles, ...zhDecember, ...zhBobiiDevelopment, ...zhLaunchAndDesign } },
-  "zh-hant": { ...traditionalChinese, articles: { ...traditionalChinese.articles, ...traditionalBobiiDevelopment, ...traditionalLaunchAndDesign } },
+  zh: { ...zh, articles: { ...zh.articles, ...zhDecember, ...zhBobiiDevelopment, ...zhLaunchAndDesign, ...zhSampleCardsAndKits } },
+  "zh-hant": { ...traditionalChinese, articles: { ...traditionalChinese.articles, ...traditionalBobiiDevelopment, ...traditionalLaunchAndDesign, ...traditionalSampleCardsAndKits } },
   ko: { ...ko, articles: { ...ko.articles, ...koBuyerGuides } },
 };
 

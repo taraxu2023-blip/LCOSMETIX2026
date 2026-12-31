@@ -1,4 +1,157 @@
 {
+  "single-dose-skincare-sample-card-design": {
+    "title": "Musterkarten für Hautpflege in Einzeldosen: Kapseln befestigen und leicht entnehmen",
+    "description": "Vergleichen Sie Halterungen, abtrennbare Felder und Faltkarten für den Handel und den Paketversand. Prüfen Sie Entnahme, Lesbarkeit der Anleitung und Montage.",
+    "category": "Verpackungen für Kosmetikproben",
+    "alt": "Faltkarte mit Aufsteller, Aufhängeloch und Einzeldosiskapseln",
+    "action": "Einkaufsleitfaden für Kosmetikproben lesen",
+    "imageCaption": "Eine Karte zum Aufhängen oder Aufstellen auf dem Tresen. Prüfen Sie die Aufhängung, die rückseitige Stütze und den Platz zum Greifen einzeln.",
+    "bodyInquiryCopy": {
+      "note": "Sie vergleichen zwei Musterkarten? Teilen Sie uns Kapselmaße, Stückzahl pro Karte und Vertriebsweg mit. Gemeinsam legen wir fest, was das erste Muster zeigen soll.",
+      "label": "Kartenmuster anfragen"
+    },
+    "sections": [
+      {
+        "heading": "Die ersten drei Handgriffe der Kundschaft beobachten",
+        "paragraphs": [
+          "Im Geschäft kann eine Fachkraft zeigen, wie man die Probe entnimmt. Als Paketbeilage muss sich die Karte meist von selbst erklären. Testen Sie beide Situationen mit derselben BOBII BALL-Probe. Ist das Produkt erkennbar? Lässt sich eine Dosis entnehmen und die Anleitung danach wiederfinden? Probieren Sie diese drei Schritte an einem unbedruckten Weißmuster aus, bevor Sie Aufbau und Drucklayout festlegen.",
+          "Die Karte hält und präsentiert den einzeln versiegelten Behälter. Halten Sie die Befestigungspunkte möglichst vom Abdrehverschluss und der Siegelnaht fern. Lassen Sie Platz zum Greifen des Kapselkörpers und prüfen Sie die Halterung mit einer repräsentativen gefüllten Probe."
+        ]
+      },
+      {
+        "heading": "Die Halterung nach dem Vertriebsweg auswählen",
+        "table": {
+          "columns": [
+            "Aufbau",
+            "Erster Einsatztest",
+            "Fragen zum Muster"
+          ],
+          "rows": [
+            [
+              "Karte mit Mulde oder Clip",
+              "Ausgabe am Tresen mit gut sichtbarer Kapsel.",
+              "Lässt sich die Kapsel von der vorgesehenen Seite greifen? Drückt der Clip auf den Abdrehverschluss?"
+            ],
+            [
+              "Perforierte Karte mit Einzelfeldern",
+              "Mehrere Proben werden zusammen ausgegeben und einzeln mitgenommen.",
+              "Lockern sich benachbarte Kapseln beim Abtrennen? Bleiben Produktbezeichnung und nötige Hinweise am Einzelfeld?"
+            ],
+            [
+              "Faltkarte mit Aufsteller",
+              "Aufstellung am Tresen oder Beilage im Versandpaket.",
+              "Steht die Karte stabil? Drückt sie zusammengeklappt auf die Kapseln?"
+            ]
+          ]
+        },
+        "figures": [
+          {
+            "src": "/assets/blog/bobii-ball-detachable-sample-panel.webp",
+            "width": 1160,
+            "height": 820,
+            "alt": "Kapselreihe auf einer floral bedruckten Karte mit einem abgetrennten Einzelfeld",
+            "caption": "Beispiel für ein abtrennbares Feld. Nach dem Abtrennen sollen die übrigen Dosen und die Anwendungshinweise weiter gut erkennbar sein."
+          }
+        ]
+      },
+      {
+        "heading": "Drei Entnahmeprüfungen am Weißmuster durchführen",
+        "points": [
+          "Geben Sie die Karte einer Person, die den Entwurf noch nicht kennt. Beobachten Sie, wo sie zuerst zugreift, ob sie Hilfe braucht und ob sie vor der Entnahme am Verschluss dreht.",
+          "Stellen oder falten Sie die Karte nach der ersten Entnahme erneut. Prüfen Sie den Halt der übrigen Kapseln, die Kanten und mögliche Verluste von Anwendungshinweisen an der Perforation.",
+          "Spielen Sie den tatsächlichen Einsatz durch. Nutzen Sie den vorgesehenen Tresen oder Haken und packen Sie die Versandversion mit den bestellten Produkten ein. Erfassen Sie Verformungen, verrutschte Kapseln und Probleme beim erneuten Bestücken."
+        ]
+      },
+      {
+        "heading": "Die Entnahmerichtung in die Musteranfrage aufnehmen",
+        "paragraphs": [
+          "Nennen Sie die Maße des gefüllten Behälters, die Kapselzahl pro Karte, den Vertriebsweg und die geplante Menge. Markieren Sie, wo die Entnahme erfolgt und welche Hinweise an der Einzeldosis bleiben sollen. Lassen Sie Markenverantwortliche und Einkauf die Entnahmerichtung und das Layout am selben Weißmuster freigeben, bevor Sie einen Probedruck bestellen."
+        ]
+      }
+    ]
+  },
+  "single-dose-cosmetic-kit-insert-testing": {
+    "title": "Einlagen für Kosmetiksets mit Einzeldosen: fünf Prüfungen vor der Freigabe",
+    "description": "Prüfen Sie am befüllten Set die Passform, die Entnahme, den Halt nach Teilentnahme, den Abstand zum Deckel und den Zustand nach dem Versand.",
+    "category": "Verpackungsmuster für Einzeldosen",
+    "alt": "Offenes Set von L COSMETIX mit mehreren Kapselreihen und herausnehmbarem Streifen",
+    "action": "Checkliste für Angebotsanfragen zu Kosmetikverpackungen lesen",
+    "imageCaption": "Beispiel einer Kapselanordnung. Prüfen Sie die Entnahme des Streifens aus der Schachtel und die der Kapsel aus dem Streifen getrennt.",
+    "bodyInquiryCopy": {
+      "note": "Sie haben eine Skizze? Nennen Sie uns Dosen pro Set, geplante Bestellmenge und Versandart. Wir besprechen, ob sich zuerst eine einzelne Einlage oder ein komplettes Muster anbietet.",
+      "label": "Einlagenmuster anfragen"
+    },
+    "sections": [
+      {
+        "heading": "Mit gefüllten Kapseln und vollständiger Schachtel beginnen",
+        "paragraphs": [
+          "Der Belegungsplan zeigt, wo jede Kapsel sitzt. Ein montiertes Muster zeigt, ob sich das Set wie vorgesehen bestücken und benutzen lässt. Stellen Sie es mit seriennaher Schachtel, Einlage, Anleitung und gefüllten Kapseln zusammen. Erfassen Sie Höhe, Breite und Ausrichtung der Verschlüsse. Fragen Sie nach den Maßtoleranzen und testen Sie möglichst auch Exemplare an beiden Toleranzgrenzen.",
+          "Klären Sie, ob eine einzelne Dosis direkt aus der Schachtel oder zunächst ein ganzer Streifen entnommen wird. Bei einem herausnehmbaren Streifen prüfen Sie beide Handgriffe einzeln."
+        ]
+      },
+      {
+        "heading": "Fünf Prüfergebnisse festhalten",
+        "table": {
+          "columns": [
+            "Prüfpunkt",
+            "Vorgehen",
+            "Beobachtungen"
+          ],
+          "rows": [
+            [
+              "Passform und Toleranzen",
+              "Setzen Sie unterschiedlich große, repräsentative Füllmuster in der vorgesehenen Richtung in jede Muldenform ein.",
+              "Nötiger Kraftaufwand, Druck auf die Verschlüsse und Gefahr einer verkehrten Bestückung."
+            ],
+            [
+              "Entnahme",
+              "Lassen Sie eine am Entwurf unbeteiligte Person je eine Kapsel am Rand und in der Mitte entnehmen.",
+              "Platz zum Greifen, unbeabsichtigtes Anheben des Streifens und gelockerte Nachbarkapseln."
+            ],
+            [
+              "Halt nach Teilentnahme",
+              "Entnehmen Sie die erste Kapsel und einen Teil einer Reihe. Öffnen, schließen und bewegen Sie die Packung wie im Alltag.",
+              "Verrutschen, Kippen oder Zusammenstoßen der übrigen Dosen und Zuordnung der Hinweise."
+            ],
+            [
+              "Verschluss und Spielraum",
+              "Legen Sie die geplante Anleitung ein. Schließen und öffnen Sie die Schachtel in der üblichen Lage.",
+              "Aufwölbung des Deckels oder Druckstellen an Anleitung, Deckel und Einlage."
+            ],
+            [
+              "Zustand nach Versand",
+              "Packen Sie ein typisches Versandstück für den jeweiligen Vertriebsweg und öffnen Sie es nach der vereinbarten Transportprüfung.",
+              "Schäden an der Schachtel, verrutschte Einlagen und Anzeichen für Undichtigkeiten. Lage und Anzahl betroffener Einheiten festhalten."
+            ]
+          ]
+        },
+        "figures": [
+          {
+            "src": "/assets/blog/bobii-ball-kit-carton-and-capsules.webp",
+            "width": 1160,
+            "height": 820,
+            "alt": "Schachtel von L COSMETIX mit Einlage und gelben Einzeldosiskapseln",
+            "caption": "Beurteilen Sie Schachtel und Einlage zusammen. Prüfen Sie den Abstand zwischen geschlossenem Deckel und Abdrehverschlüssen."
+          }
+        ]
+      },
+      {
+        "heading": "Änderungen so festlegen, dass sie sich nachprüfen lassen",
+        "paragraphs": [
+          "Die Randkapsel lässt sich leicht entnehmen, die mittlere hebt den gesamten Streifen an. Prüfen Sie zuerst den Platz für die Finger und die Kontaktstellen in der Mulde. Entscheiden Sie dann, ob Sie eine Griffmulde ergänzen, einen Haltepunkt versetzen oder den Streifen drehen. Wiederholen Sie denselben Handgriff mit vergleichbaren Mustern.",
+          "Bewahren Sie die freigegebene Einlage, Anleitung, Schachtel und Kapselspezifikation gemeinsam als Referenz auf. Legen Sie für die Angebotsanfrage die Zuständigkeiten für Schachtel, Einlage, Montage und Transportprüfung fest. Bitten Sie alle Anbieter um ein Angebot für dieselbe Ausführung."
+        ]
+      },
+      {
+        "heading": "Die Musteranfrage auf einer Seite zusammenfassen",
+        "points": [
+          "Dosen pro Schachtel, Reihenaufteilung und Ausrichtung der Abdrehverschlüsse.",
+          "Reihenfolge der Anwendung und Entnahme als Einzeldosis, Streifen oder komplettes Tablett.",
+          "Geplante Setmenge, Vertriebs- und Versandwege und Bedingungen, die das erste montierte Muster abbilden soll."
+        ]
+      }
+    ]
+  },
   "single-dose-skincare-packaging-serum-launch-formats": {
     "title": "Einzeldosen für die Hautpflege: Drei Formate für die Einführung eines Serums",
     "description": "Vergleichen Sie eine Einzeldosis als Probe, ein Testset mit drei Dosen und ein Verkaufsset mit sieben Dosen. Planen Sie die Stückzahlen der ersten Charge.",

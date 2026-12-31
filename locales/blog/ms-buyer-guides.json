@@ -1,4 +1,157 @@
 {
+  "single-dose-skincare-sample-card-design": {
+    "title": "Reka bentuk kad sampel penjagaan kulit dos tunggal yang memudahkan kapsul ditanggalkan",
+    "description": "Bandingkan ruang pemegang, panel boleh tanggal dan kad lipat untuk edaran di kedai atau sisipan pesanan dalam talian. Uji cara mengambil kapsul dan membaca arahan selepas itu.",
+    "category": "Pembungkusan sampel kecantikan",
+    "alt": "Kad lipat dengan kaki sokongan, lubang gantung dan kapsul dos tunggal",
+    "action": "Baca panduan pembelian pembungkusan sampel kosmetik",
+    "imageCaption": "Contoh kad untuk digantung atau diletakkan di kaunter. Periksa lubang gantung, sokongan belakang dan ruang untuk jari secara berasingan.",
+    "bodyInquiryCopy": {
+      "note": "Sedang membandingkan dua jenis kad? Berikan dimensi kapsul, bilangan dos setiap kad dan saluran edaran supaya kita boleh menentukan perkara yang perlu diuji pada prototaip pertama.",
+      "label": "Minta prototaip kad sampel"
+    },
+    "sections": [
+      {
+        "heading": "Perhatikan tiga tindakan pertama pelanggan",
+        "paragraphs": [
+          "Di kedai, kakitangan boleh menunjukkan cara mengambil sampel. Bagi pesanan dalam talian, pelanggan biasanya bergantung pada kad itu sendiri. Uji kedua-dua situasi dengan sampel BOBII BALL yang sama. Bolehkah pelanggan mengenal pasti produk, mengeluarkan satu dos dan mencari semula arahannya? Cuba ketiga-tiga langkah pada prototaip tanpa cetakan sebelum memuktamadkan struktur dan susun atur grafik.",
+          "Kad memegang dan mempamerkan bekas yang dimeterai secara individu. Jika boleh, jauhkan titik pegangan daripada hujung yang dipulas dan bahagian bermeterai. Sediakan ruang untuk memegang badan kapsul dan uji kad dengan sampel berisi yang mewakili produk sebenar."
+        ]
+      },
+      {
+        "heading": "Pilih pemegang mengikut saluran edaran",
+        "table": {
+          "columns": [
+            "Struktur",
+            "Situasi untuk diuji",
+            "Perkara yang perlu disahkan"
+          ],
+          "rows": [
+            [
+              "Kad dengan lekuk atau klip",
+              "Edaran di kaunter supaya kapsul mudah dilihat.",
+              "Bolehkah badan kapsul dipegang dari sisi yang dirancang? Adakah klip menekan hujung yang dipulas?"
+            ],
+            [
+              "Kad dengan garisan koyak bagi setiap panel",
+              "Beberapa dos diberi serentak untuk dibawa satu demi satu.",
+              "Adakah kapsul bersebelahan menjadi longgar apabila satu panel ditanggalkan? Adakah nama produk dan arahan penting kekal pada panel itu?"
+            ],
+            [
+              "Kad lipat dengan kaki sokongan",
+              "Paparan di kaunter atau sisipan pesanan dalam talian.",
+              "Adakah kad berdiri dengan stabil? Apabila dilipat, adakah kad menekan kapsul?"
+            ]
+          ]
+        },
+        "figures": [
+          {
+            "src": "/assets/blog/bobii-ball-detachable-sample-panel.webp",
+            "width": 1160,
+            "height": 820,
+            "alt": "Deretan kapsul pada kad bercorak bunga dengan satu panel yang telah ditanggalkan",
+            "caption": "Contoh panel boleh tanggal. Selepas satu panel ditanggalkan, baki dos dan arahan penggunaan perlu kekal mudah dikenal pasti."
+          }
+        ]
+      },
+      {
+        "heading": "Jalankan tiga ujian dengan prototaip tanpa cetakan",
+        "points": [
+          "Serahkan kad kepada seseorang yang belum pernah melihat reka bentuknya. Catat bahagian yang dipegang dahulu, sama ada bantuan diperlukan dan sama ada pengguna cuba memulas hujung kapsul sebelum mengeluarkannya.",
+          "Selepas dos pertama dikeluarkan, dirikan atau lipat semula kad. Periksa kapsul lain yang longgar, tepi yang rosak dan arahan yang terkoyak bersama panel.",
+          "Ulangi dalam keadaan edaran sebenar. Letakkan kad kedai di kaunter atau cangkuk yang dirancang. Bungkus versi dalam talian bersama barang pesanan. Catat kad yang bengkok, kapsul yang beralih dan kesukaran memasang semula kad."
+        ]
+      },
+      {
+        "heading": "Nyatakan cara mengambil sampel dalam permintaan prototaip",
+        "paragraphs": [
+          "Sertakan dimensi bekas berisi, bilangan kapsul setiap kad, saluran edaran dan kuantiti jangkaan. Tandakan tempat dos perlu ditanggalkan dan maklumat yang mesti kekal bersamanya. Minta pasukan jenama dan perolehan menyemak arah pengeluaran kapsul serta susun atur pada prototaip yang sama sebelum mencetak sampel."
+        ]
+      }
+    ]
+  },
+  "single-dose-cosmetic-kit-insert-testing": {
+    "title": "Dulang dalaman kit kosmetik dos tunggal: lima semakan sebelum meluluskan sampel",
+    "description": "Uji kesesuaian saiz, cara mengeluarkan kapsul, pegangan selepas sebahagian dos digunakan, ruang di bawah penutup dan keadaan kit selepas penghantaran.",
+    "category": "Prototaip pembungkusan dos tunggal",
+    "alt": "Kit L COSMETIX terbuka dengan beberapa baris kapsul dan jalur boleh tanggal",
+    "action": "Baca senarai semak permintaan sebut harga pembungkusan kosmetik",
+    "imageCaption": "Contoh susunan kapsul. Uji cara mengeluarkan jalur daripada kotak dan cara menanggalkan satu kapsul daripada jalur secara berasingan.",
+    "bodyInquiryCopy": {
+      "note": "Ada lakaran kit? Kongsikan bilangan dos setiap kotak, kuantiti jangkaan dan cara penghantaran. Kita boleh membincangkan sama ada hendak bermula dengan dulang sahaja atau sampel kit lengkap.",
+      "label": "Kongsi keperluan prototaip dulang"
+    },
+    "sections": [
+      {
+        "heading": "Mulakan dengan kapsul berisi dan kotak yang lengkap",
+        "paragraphs": [
+          "Pelan susun atur menunjukkan kedudukan setiap dos. Prototaip yang dipasang membolehkan pasukan mencuba cara membungkus dan menggunakan kit. Gunakan kotak, dulang, kad arahan dan kapsul berisi yang mewakili spesifikasi pengeluaran. Catat tinggi, lebar dan arah hujung kapsul. Minta pembekal menyatakan toleransi dimensi dan, jika boleh, sertakan sampel berhampiran kedua-dua had saiz.",
+          "Tentukan sama ada pelanggan mengambil satu dos terus daripada kotak atau mengeluarkan jalur dahulu sebelum menanggalkan kapsul. Jika jalur boleh dikeluarkan, nilai kedua-dua tindakan secara berasingan."
+        ]
+      },
+      {
+        "heading": "Rekod hasil lima semakan",
+        "table": {
+          "columns": [
+            "Semakan",
+            "Cara menguji",
+            "Perkara yang dicatat"
+          ],
+          "rows": [
+            [
+              "Saiz dan toleransi",
+              "Letakkan sampel berisi yang mewakili variasi saiz ke dalam setiap jenis lekuk mengikut arah yang ditetapkan.",
+              "Sama ada perlu menekan kuat, dinding lekuk menekan hujung kapsul atau kapsul boleh dipasang terbalik."
+            ],
+            [
+              "Pengambilan kapsul",
+              "Minta seseorang yang tidak terlibat dalam reka bentuk mengambil kapsul dari tepi dan tengah.",
+              "Ruang untuk jari, jalur yang terangkat tanpa sengaja atau kapsul bersebelahan yang longgar."
+            ],
+            [
+              "Pegangan selepas penggunaan",
+              "Keluarkan dos pertama dan beberapa kapsul dalam satu baris. Buka, tutup dan angkat kit seperti biasa.",
+              "Sama ada baki kapsul beralih, condong atau berlaga, dan sama ada petunjuk masih sepadan dengan kedudukan dos."
+            ],
+            [
+              "Penutupan dan ruang bebas",
+              "Masukkan kad arahan seperti yang akan digunakan. Tutup dan buka semula kotak mengikut arah sebenar.",
+              "Penutup yang membonjol atau kesan tekanan pada kad, penutup atau dulang."
+            ],
+            [
+              "Keadaan selepas penghantaran",
+              "Sediakan bungkusan mengikut saluran jualan dan buka selepas ujian pengangkutan yang dipersetujui.",
+              "Perubahan bentuk kotak, dulang yang beralih dan tanda kebocoran. Catat lokasi dan jumlah unit yang terjejas."
+            ]
+          ]
+        },
+        "figures": [
+          {
+            "src": "/assets/blog/bobii-ball-kit-carton-and-capsules.webp",
+            "width": 1160,
+            "height": 820,
+            "alt": "Kotak L COSMETIX dengan dulang dalaman dan kapsul kuning",
+            "caption": "Nilai kotak dan dulang sebagai satu set. Periksa ruang antara penutup kotak yang ditutup dengan hujung kapsul yang dipulas."
+          }
+        ]
+      },
+      {
+        "heading": "Tentukan perubahan yang boleh diuji semula",
+        "paragraphs": [
+          "Contohnya, kapsul di tepi mudah diambil tetapi seluruh jalur terangkat apabila kapsul tengah ditarik. Periksa ruang untuk jari dan titik sentuhan antara kapsul dengan lekuk. Tentukan sama ada perlu menambah takuk jari, mengubah titik pegangan atau menukar arah jalur. Ulangi gerakan yang sama dengan sampel setara untuk membandingkan hasilnya.",
+          "Simpan dulang, kad arahan, kotak dan spesifikasi kapsul yang diluluskan sebagai satu set rujukan. Semasa meminta sebut harga, nyatakan pihak yang menguruskan kotak, dulang, pemasangan dan ujian penghantaran. Minta setiap pembekal memberikan harga bagi konfigurasi yang sama."
+        ]
+      },
+      {
+        "heading": "Ringkaskan keperluan prototaip dalam satu halaman",
+        "points": [
+          "Bilangan dos setiap kotak, susunan setiap baris dan arah hujung kapsul yang dipulas.",
+          "Urutan penggunaan dan sama ada pelanggan mengambil satu dos, satu jalur atau seluruh dulang setiap kali.",
+          "Jangkaan bilangan kit, saluran jualan dan penghantaran serta keadaan pembungkusan yang perlu ditiru pada sampel pertama."
+        ]
+      }
+    ]
+  },
   "single-dose-skincare-packaging-serum-launch-formats": {
     "title": "Pembungkusan penjagaan kulit dos tunggal: tiga cara melancarkan serum yang sama",
     "description": "Bandingkan sampel satu dos, pek percubaan tiga dos dan set jualan tujuh dos. Kira bilangan pek untuk pengeluaran pertama.",
